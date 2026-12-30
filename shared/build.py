@@ -2,13 +2,14 @@
 """Static school-calendar site generator. Usage: python3 build.py <country-dir>
 Reads <country>/site.json, <country>/data/<slug>__<year>.json, <country>/pages/*.html,
 <country>/static/*; writes <country>/dist/."""
-import calendar, html, json, re, shutil, sys
+import calendar, html, json, os, re, shutil, sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(sys.argv[1]).resolve()
 SHARED = Path(__file__).resolve().parent
 SITE = json.loads((ROOT / "site.json").read_text())
+SITE["base_url"] = os.environ.get("SC_BASE_URL") or SITE["base_url"]   # export_subpath.py serves a site under another domain
 DIST = ROOT / "dist"
 TODAY = date.today()
 esc = html.escape
