@@ -1,0 +1,130 @@
+{
+ "slug": "saskatoon-public-schools",
+ "name": "Saskatoon Public Schools",
+ "kind": "school-board",
+ "parent": "Saskatchewan",
+ "year": "2026-27",
+ "source_url": "https://media.spsd.sk.ca/media/Default/medialib/2026-27-sps-elementary-academic-calendar.6fb54b7819.pdf",
+ "source_title": "Saskatoon Public Schools – 2026-2027 School Year Calendar, PreK-8 Academic Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year (PreK-8)",
+   "start": "2026-09-02",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "National Day for Truth and Reconciliation (no school)",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "February break",
+   "start": "2027-02-16",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-03-30",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-27",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2026-08-28",
+   "note": "STA Convention – no students"
+  },
+  {
+   "date": "2026-08-31",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2026-09-01",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2026-10-09",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2026-10-23",
+   "note": "Student conferences – no school"
+  },
+  {
+   "date": "2026-11-27",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2027-03-19",
+   "note": "Student conferences – no school"
+  },
+  {
+   "date": "2027-04-19",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2027-05-21",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2027-06-14",
+   "note": "PD/Planning/Operations – no students"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "PD/Planning/Operations – no students"
+  }
+ ],
+ "notes": "Dates are read from the colour-coded PreK-8 calendar; students attend the morning only on September 2, 2026. The collegiate (high school) calendar is published separately and differs in PD and assessment days."
+}

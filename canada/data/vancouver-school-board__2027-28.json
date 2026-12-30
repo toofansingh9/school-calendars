@@ -1,0 +1,106 @@
+{
+ "slug": "vancouver-school-board",
+ "name": "Vancouver School Board",
+ "kind": "school-board",
+ "parent": "British Columbia",
+ "year": "2027-28",
+ "source_url": "https://media.vsb.bc.ca/media/Default/medialib/compact-vsb-calendar-2027-2028-final.67522587559.pdf",
+ "source_title": "Vancouver School Board – 2027-2028 District School Calendar (final)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2027-09-07",
+   "end": "2028-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2027-09-06",
+   "end": "2027-09-06"
+  },
+  {
+   "name": "National Day for Truth & Reconciliation",
+   "start": "2027-09-30",
+   "end": "2027-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2027-10-11",
+   "end": "2027-10-11"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2027-11-11",
+   "end": "2027-11-11"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2027-12-20",
+   "end": "2027-12-31"
+  },
+  {
+   "name": "New Year's Day (observed)",
+   "start": "2028-01-03",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "Family Day",
+   "start": "2028-02-21",
+   "end": "2028-02-21"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2028-03-13",
+   "end": "2028-03-24"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2028-04-14",
+   "end": "2028-04-14"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2028-04-17",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2028-05-22",
+   "end": "2028-05-22"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-10-01",
+   "note": "Professional Development Day (school, not moveable)"
+  },
+  {
+   "date": "2027-10-22",
+   "note": "Professional Development Day (provincial)"
+  },
+  {
+   "date": "2027-11-12",
+   "note": "Professional Development Day (district)"
+  },
+  {
+   "date": "2028-02-18",
+   "note": "Professional Development Day (district)"
+  },
+  {
+   "date": "2028-04-24",
+   "note": "Non-Instructional Day"
+  },
+  {
+   "date": "2028-05-19",
+   "note": "Professional Development Day (school, not moveable)"
+  },
+  {
+   "date": "2028-06-30",
+   "note": "Administrative Day"
+  }
+ ],
+ "notes": "Part of the three-year calendar approved February 25, 2026. School reopens January 4, 2028 after winter break; June 30 is an administrative day."
+}

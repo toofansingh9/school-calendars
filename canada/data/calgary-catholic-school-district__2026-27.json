@@ -1,0 +1,140 @@
+{
+ "slug": "calgary-catholic-school-district",
+ "name": "Calgary Catholic School District",
+ "kind": "school-board",
+ "parent": "Alberta",
+ "year": "2026-27",
+ "source_url": "https://www.cssd.ab.ca/calendar",
+ "source_title": "Calgary Catholic School District – 2026-2027 Regular District Calendar (revised April 15, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Semester 1",
+   "start": "2026-08-31",
+   "end": "2027-01-29"
+  },
+  {
+   "name": "Semester 2",
+   "start": "2027-02-01",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "National Day for Truth and Reconciliation",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Fall Break (Well-Being), incl. Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-15"
+  },
+  {
+   "name": "Christmas Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Easter Break (incl. Good Friday and Easter Monday)",
+   "start": "2027-03-26",
+   "end": "2027-04-04"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-25",
+   "note": "Professional Growth Day"
+  },
+  {
+   "date": "2026-08-26",
+   "note": "Professional Growth Day"
+  },
+  {
+   "date": "2026-08-27",
+   "note": "District Mass Day"
+  },
+  {
+   "date": "2026-08-28",
+   "note": "Professional Growth Day"
+  },
+  {
+   "date": "2026-09-18",
+   "note": "Parent/Teacher Conferences K-9 (no classes K-9)"
+  },
+  {
+   "date": "2026-10-19",
+   "note": "Professional Growth Day K-12"
+  },
+  {
+   "date": "2026-10-30",
+   "note": "District Faith Day"
+  },
+  {
+   "date": "2026-11-27",
+   "note": "Parent/Teacher Conferences K-12"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Professional Growth Day K-12"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "Parent/Teacher Conferences K-9"
+  },
+  {
+   "date": "2027-02-11",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2027-03-05",
+   "note": "School-Based Faith Day"
+  },
+  {
+   "date": "2027-03-19",
+   "note": "Parent/Teacher Conferences K-12"
+  },
+  {
+   "date": "2027-04-19",
+   "note": "Professional Growth Day K-12"
+  },
+  {
+   "date": "2027-05-21",
+   "note": "Professional Growth Day K-12"
+  },
+  {
+   "date": "2027-06-21",
+   "note": "Professional Growth Day K-12 (National Indigenous Peoples Day)"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "Professional Growth Day K-12; last day for staff"
+  }
+ ],
+ "notes": "Staggered entry days are August 31 and September 1, 2026; the last day of classes for students is June 29, 2027. Schools re-open after Christmas on January 5 and after Easter on April 5."
+}

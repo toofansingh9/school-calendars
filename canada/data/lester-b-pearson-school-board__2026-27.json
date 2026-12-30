@@ -1,0 +1,131 @@
+{
+ "slug": "lester-b-pearson-school-board",
+ "name": "Lester B. Pearson School Board",
+ "kind": "school-board",
+ "parent": "Quebec",
+ "year": "2026-27",
+ "source_url": "https://www.lbpsb.qc.ca/wp-content/uploads/2026/08/2026-2027-Youth-Calendar-2026-08-17.pdf",
+ "source_title": "Lester B. Pearson School Board – 2026-2027 Annual Calendar, Youth Sector (updated 2026-08-17)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-31",
+   "end": "2027-06-23"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-03-01",
+   "end": "2027-03-05"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  },
+  {
+   "name": "Saint-Jean-Baptiste Day",
+   "start": "2027-06-24",
+   "end": "2027-06-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-25",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2026-08-26",
+   "note": "Teacher-driven ped day"
+  },
+  {
+   "date": "2026-08-27",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2026-08-28",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2026-09-25",
+   "note": "Fixed board-wide ped day (IEP)"
+  },
+  {
+   "date": "2026-10-05",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2026-10-16",
+   "note": "Teacher/IASS Conventions"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Teacher-driven ped day"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "All Regions ped day"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Fixed board-wide ped day (SNPC)"
+  },
+  {
+   "date": "2027-03-30",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2027-04-23",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2027-05-14",
+   "note": "Teacher-driven ped day"
+  },
+  {
+   "date": "2027-06-25",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2027-06-28",
+   "note": "Fixed board-wide ped day"
+  },
+  {
+   "date": "2027-06-29",
+   "note": "Fixed board-wide ped day"
+  }
+ ],
+ "notes": "Students start August 31, 2026 and finish June 23, 2027 (180 pupil days). Schools add three locally chosen ped days and their own interview and report-card dates."
+}

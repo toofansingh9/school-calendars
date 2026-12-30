@@ -1,0 +1,135 @@
+{
+ "slug": "halifax-regional-centre-for-education",
+ "name": "Halifax Regional Centre for Education",
+ "kind": "school-board",
+ "parent": "Nova Scotia",
+ "year": "2026-27",
+ "source_url": "https://www.hrce.ca/sites/default/files/2026-05/2026-2027-Year-at-a-Glance%20Calendar.pdf",
+ "source_title": "HRCE – 2026-27 Calendar, Nova Scotia Regional Centres for Education (Year-at-a-Glance)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1 (Elementary/Middle/Junior)",
+   "start": "2026-09-01",
+   "end": "2026-11-20"
+  },
+  {
+   "name": "Term 2 (Elementary/Middle/Junior)",
+   "start": "2026-11-23",
+   "end": "2027-03-05"
+  },
+  {
+   "name": "Term 3 (Elementary/Middle/Junior)",
+   "start": "2027-03-08",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "National Day for Truth & Reconciliation",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Holiday Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Nova Scotia Heritage Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-08",
+   "end": "2027-03-12"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-01",
+   "note": "School Organization Day (no classes)"
+  },
+  {
+   "date": "2026-09-02",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2026-09-25",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2026-10-23",
+   "note": "NSTU Conference Day"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "Assessment & Evaluation Day (Elem/Middle/Jr only)"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Progress Conferences / Teacher Professional Practice"
+  },
+  {
+   "date": "2026-12-21",
+   "note": "Teacher Professional Practice Day"
+  },
+  {
+   "date": "2027-02-01",
+   "note": "Assessment & Evaluation Day (High School only)"
+  },
+  {
+   "date": "2027-03-05",
+   "note": "Assessment & Evaluation Day (Elem/Middle/Jr only)"
+  },
+  {
+   "date": "2027-04-02",
+   "note": "Progress Conferences / Professional Development"
+  },
+  {
+   "date": "2027-04-30",
+   "note": "Professional Development / Progress Conferences"
+  },
+  {
+   "date": "2027-06-28",
+   "note": "Assessment & Evaluation Day (High School only)"
+  },
+  {
+   "date": "2027-06-29",
+   "note": "Assessment & Evaluation Day (all schools)"
+  }
+ ],
+ "notes": "First day of school for students is September 3, 2026 and the last day of school is June 30, 2027. High school runs two semesters: September 1 – February 1 and February 2 – June 30."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "nl-schools",
+ "name": "Newfoundland and Labrador Schools",
+ "kind": "school-board",
+ "parent": "Newfoundland and Labrador",
+ "year": "2026-27",
+ "source_url": "https://www.nlschools.ca/schools/schoolcalendar.jsp",
+ "source_title": "NL Schools – School Calendar 2026-2027 (page unreachable)",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "The NL Schools calendar page and its 2026-2027 PDF could not be reached on 2026-12-30 (connection refused on four attempts), so no dates are recorded."
+}

@@ -1,0 +1,113 @@
+{
+ "slug": "anglophone-south-school-district",
+ "name": "Anglophone South School District",
+ "kind": "school-board",
+ "parent": "New Brunswick",
+ "year": "2026-27",
+ "source_url": "https://asds.nbed.ca/wp-content/uploads/2026/05/ASD-S-FAMILY-School-Calendar-2026-2027-.pdf",
+ "source_title": "Anglophone South School District – School Calendar 2026-2027 (as of May 20, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "National Day for Truth and Reconciliation",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "March Break",
+   "start": "2027-03-01",
+   "end": "2027-03-05"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-18",
+   "note": "School Improvement Planning Day"
+  },
+  {
+   "date": "2026-11-02",
+   "note": "EECD Professional Learning Day"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "K-8 report card preparation; 9-12 parent/teacher interviews / professional learning"
+  },
+  {
+   "date": "2026-12-11",
+   "note": "K-8 parent/teacher interviews / professional learning (K-8 only)"
+  },
+  {
+   "date": "2027-02-01",
+   "note": "9-12 turnaround day (9-12 only)"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "9-12 turnaround day (9-12 only)"
+  },
+  {
+   "date": "2027-03-12",
+   "note": "K-8 report card preparation (K-8 only)"
+  },
+  {
+   "date": "2027-04-09",
+   "note": "K-12 parent/teacher interviews / professional learning"
+  },
+  {
+   "date": "2027-05-07",
+   "note": "NBTA Council Day"
+  },
+  {
+   "date": "2027-05-10",
+   "note": "NBTA Branch Day"
+  }
+ ],
+ "notes": "Grades 1-5 start September 8 and grades 7-8 and 10-12 start September 9, 2026; grades 9-12 finish June 18 and K-8 finish June 25, 2027. Four pilot schools follow a separate pilot calendar."
+}

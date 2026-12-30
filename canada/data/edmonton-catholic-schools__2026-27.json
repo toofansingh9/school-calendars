@@ -1,0 +1,92 @@
+{
+ "slug": "edmonton-catholic-schools",
+ "name": "Edmonton Catholic Schools",
+ "kind": "school-board",
+ "parent": "Alberta",
+ "year": "2026-27",
+ "source_url": "https://www.ecsd.net/documents/4c240611-5c39-49f4-abe3-6195f973c47e/2026-2027-Division-Calendar-Apr-2026-FINAL.pdf",
+ "source_title": "Edmonton Catholic Schools – ECSD School Calendar 2026-2027 (April 2026, final)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-02",
+   "end": "2027-06-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Truth & Reconciliation Day",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Election Day (no school)",
+   "start": "2026-10-19",
+   "end": "2026-10-19"
+  },
+  {
+   "name": "Remembrance Day weekend",
+   "start": "2026-11-11",
+   "end": "2026-11-13"
+  },
+  {
+   "name": "Christmas Vacation",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break (incl. Good Friday and Easter Monday)",
+   "start": "2027-03-26",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Victoria Day weekend",
+   "start": "2027-05-20",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-31",
+   "note": "First Day of Operation (no students)"
+  },
+  {
+   "date": "2027-02-24",
+   "note": "Faith Development Day / PD"
+  },
+  {
+   "date": "2027-02-25",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2027-02-26",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2027-03-25",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2027-06-29",
+   "note": "Last Day of Operation (no students)"
+  }
+ ],
+ "notes": "Regular Division calendar: 190 operational and 183 instructional days. Year-round schools (St. Teresa of Calcutta, St. Alphonsus, St. Catherine) follow a separate calendar."
+}

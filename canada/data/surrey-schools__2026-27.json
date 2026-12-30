@@ -1,0 +1,101 @@
+{
+ "slug": "surrey-schools",
+ "name": "Surrey Schools",
+ "kind": "school-board",
+ "parent": "British Columbia",
+ "year": "2026-27",
+ "source_url": "https://media.surreyschools.ca/media/Default/medialib/2026-2027-district-calendar.ed0b0a197210.pdf",
+ "source_title": "Surrey Schools – 2026-2027 District Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Truth and Reconciliation Day",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "School closure days",
+   "start": "2027-03-22",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-25",
+   "note": "Non-instructional day"
+  },
+  {
+   "date": "2026-10-23",
+   "note": "Non-instructional day"
+  },
+  {
+   "date": "2026-11-06",
+   "note": "Non-instructional day"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "Non-instructional day"
+  },
+  {
+   "date": "2027-05-07",
+   "note": "Non-instructional day"
+  },
+  {
+   "date": "2027-05-21",
+   "note": "Non-instructional day"
+  },
+  {
+   "date": "2027-06-25",
+   "note": "Administrative day / schools close"
+  }
+ ],
+ "notes": "Schools open September 8, 2026, reopen January 4 and March 30, 2027, and close on the June 25, 2027 administrative day. Individual schools publish their own last day for students."
+}

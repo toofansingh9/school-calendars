@@ -1,0 +1,100 @@
+{
+ "slug": "winnipeg-school-division",
+ "name": "Winnipeg School Division",
+ "kind": "school-board",
+ "parent": "Manitoba",
+ "year": "2026-27",
+ "source_url": "https://media.winnipegsd.ca/media/Default/medialib/wsd-school-calendar-2026-27.21548436919.pdf",
+ "source_title": "Winnipeg School Division – 2026/27 School Calendar (revised April 15, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-09",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "National Day for Truth & Reconciliation",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Louis Riel Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-29",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-08",
+   "note": "School opens – non-instructional"
+  },
+  {
+   "date": "2026-10-06",
+   "note": "Non-instructional – Divisional In-service"
+  },
+  {
+   "date": "2026-10-23",
+   "note": "Non-instructional – MTS PD Day"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "Non-instructional"
+  },
+  {
+   "date": "2027-02-05",
+   "note": "Non-instructional"
+  },
+  {
+   "date": "2027-03-19",
+   "note": "Non-instructional"
+  },
+  {
+   "date": "2027-04-16",
+   "note": "Non-instructional"
+  },
+  {
+   "date": "2027-05-07",
+   "note": "Non-instructional"
+  }
+ ],
+ "notes": "School opens September 8 (non-instructional) with the first day of classes September 9, 2026; schools reopen January 4 and April 5, 2027. Each school adds two more non-instructional days of its own."
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "burnaby-schools",
+ "name": "Burnaby Schools",
+ "kind": "school-board",
+ "parent": "British Columbia",
+ "year": "2026-27",
+ "source_url": "https://burnabyschools.ca/wp-content/uploads/2026/04/School-Calendar-26-27-to-28-29-1.pdf",
+ "source_title": "Burnaby School District 41 – School Calendar 2026/27 (board-approved 2026–2029 calendar)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "National Day for Truth & Reconciliation",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Winter Vacation (Dec 18 is a school closure day)",
+   "start": "2026-12-18",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Vacation (Mar 22–25 are school closure days)",
+   "start": "2027-03-15",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-25",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2026-10-23",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2027-04-26",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2027-05-31",
+   "note": "Professional Development Day"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "Administrative day"
+  }
+ ],
+ "notes": "185 days in session, 178 days of instruction, 6 Pro-D days; schools reopen January 4, 2027. Pro-D dates are read from the colour-coded grid."
+}

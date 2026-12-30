@@ -1,0 +1,99 @@
+{
+ "slug": "english-montreal-school-board",
+ "name": "English Montreal School Board",
+ "kind": "school-board",
+ "parent": "Quebec",
+ "year": "2026-27",
+ "source_url": "https://cdn.aglty.io/emsb/emsb-website/common/annual-calendars/youth-calendar.pdf",
+ "source_title": "English Montreal School Board – 2026-2027 School Calendar, Youth Sector",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-01",
+   "end": "2027-06-23"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Spring (March) Break",
+   "start": "2027-03-01",
+   "end": "2027-03-05"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  },
+  {
+   "name": "Saint-Jean-Baptiste Day",
+   "start": "2027-06-24",
+   "end": "2027-06-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-26",
+   "note": "Fixed professional day"
+  },
+  {
+   "date": "2026-08-27",
+   "note": "Fixed professional day"
+  },
+  {
+   "date": "2026-08-28",
+   "note": "Fixed professional day"
+  },
+  {
+   "date": "2026-08-31",
+   "note": "Fixed professional day"
+  },
+  {
+   "date": "2026-10-16",
+   "note": "Fixed professional day (QPAT Convention)"
+  },
+  {
+   "date": "2027-06-25",
+   "note": "Fixed professional day"
+  },
+  {
+   "date": "2027-06-28",
+   "note": "Fixed professional day"
+  },
+  {
+   "date": "2027-06-29",
+   "note": "Fixed professional day"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "Fixed professional day"
+  }
+ ],
+ "notes": "School year runs August 26, 2026 to June 30, 2027 with 180 teaching days. Board-wide and moveable professional days (2+1 and 8) are set later by the board and schools and are not dated on this calendar."
+}

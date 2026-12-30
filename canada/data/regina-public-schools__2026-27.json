@@ -1,0 +1,102 @@
+{
+ "slug": "regina-public-schools",
+ "name": "Regina Public Schools",
+ "kind": "school-board",
+ "parent": "Saskatchewan",
+ "year": "2026-27",
+ "source_url": "https://www.reginapublicschools.ca/node/990",
+ "source_title": "Regina Public Schools – The 2026-27 School Year (Elementary and High School calendars, set March 17, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-02",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Day of Truth & Reconciliation",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Winter Vacation",
+   "start": "2026-12-21",
+   "end": "2026-12-31"
+  },
+  {
+   "name": "New Year's Day",
+   "start": "2027-01-01",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "February break (no school for students and teachers)",
+   "start": "2027-02-16",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Spring Vacation",
+   "start": "2027-03-29",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-27",
+   "note": "Teacher planning, orientation and PD day"
+  },
+  {
+   "date": "2026-08-28",
+   "note": "Teacher planning, orientation and PD day"
+  },
+  {
+   "date": "2026-08-31",
+   "note": "Teacher planning, orientation and PD day"
+  },
+  {
+   "date": "2026-09-01",
+   "note": "PD Day"
+  },
+  {
+   "date": "2026-10-26",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2027-06-29",
+   "note": "Last day of school for teachers"
+  }
+ ],
+ "notes": "Set by the Regina Board of Education on March 17, 2026; elementary and high school calendars list the same dates. Early dismissal at 2:30 p.m. on December 18, 2026 and June 25, 2027; the Kindergarten A/B calendar is separate."
+}
