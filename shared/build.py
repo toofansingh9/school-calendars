@@ -97,7 +97,7 @@ def auth(r): return V.get("authority_by_kind", {}).get(r["kind"], V["authority"]
 SW = V["dates_word"] if "school" in V["dates_word"] else "school " + V["dates_word"]
 def layout(title, desc, path, body, extra_head=""):
     url = SITE["base_url"].rstrip("/") + path
-    nav = "".join(f'<a href="{esc(n["href"])}">{esc(n["label"])}</a>' for n in SITE["nav"])
+    nav = "".join(f'<a href="{esc(n["href"])}">{esc(n["label"])}</a>' for n in SITE["nav"] + [{"label": "Tools", "href": "/tools/"}])
     return f"""<!doctype html>
 <html lang="{SITE['lang']}">
 <head>
@@ -227,6 +227,7 @@ def region_body(r, rec, as_group=False):
 <section><h2>{esc(cap(V['break']))}s</h2>{hols_t}</section>
 <section><h2>{esc(cap(V['training']))}s</h2>{train_t}</section>
 {month_grid(rec)}
+<section class="well"><h2>Plan around these dates</h2><p class="links"><a href="/childcare-days/?r={r['slug']}">Childcare days to cover</a> <a href="/holiday-planner/?r={r['slug']}">When can we go away?</a> <a href="/compare/?r={r['slug']}">Compare with another {esc(V['region_singular'])}</a></p></section>
 <section class="source"><h2>Source</h2><p>{esc(rec.get('notes','').replace('–', ' to ').replace(' - ', ' to '))}</p><p>Dates taken from <a href="{esc(rec['source_url'])}" rel="noopener">{esc((rec.get('source_title') or rec['source_url']).replace(' – ', ': ').replace('–', ' to '))}</a>, checked {fmt(rec['checked'])}. Weekday counts are ours and do not subtract public holidays.</p></section>
 {neighbours}"""
 
@@ -235,6 +236,7 @@ if DIST.exists(): shutil.rmtree(DIST)
 (DIST / "assets").mkdir(parents=True)
 for f in (ROOT / "static").glob("*"): shutil.copy(f, DIST / "assets" / f.name)
 shutil.copy(SHARED / "site.css", DIST / "assets" / "site.css")
+shutil.copy(SHARED / "tools.js", DIST / "assets" / "tools.js")
 (DIST / "favicon.svg").write_text(SITE["favicon_svg"])
 urls = []
 def write(path, html_text):
@@ -302,6 +304,41 @@ for topic in SITE["topics"]:
 <section>{table([cap(V['region_singular']), cap(V['group_singular']) if V.get('group_singular') else 'Type', 'From', 'To', 'Weekdays*'], [r for _, r in rows], 'wide')}</section>"""
         write(path, layout(f"{topic['title']} {y} · {SITE['name']}", f"{topic['title']} {y} for every {V['region_singular']}: dates and weekdays off, from each {V['authority']}.", path, body, ld))
 
+# tools: one data file + three client-side tool pages
+def off_list(rec):
+    o = [[h["start"], h["end"], h["name"]] for h in rec["holidays"]]
+    o += [[t["half_term"]["start"], t["half_term"]["end"], t["name"] + " half term"] for t in rec["terms"] if t.get("half_term")]
+    o += [[t["date"], t["date"], cap(V["training"]) + (": " + t["note"] if t.get("note") and t["note"].lower() != V["training"].lower() else "")] for t in rec["training_days"]]
+    return sorted(o)
+tool_data = {"years": all_years, "cur": site_cur, "regions": [
+    {"s": r["slug"], "n": r["name"], "g": r["parent"], "u": f"/{r['slug']}/", "cur": current_year(r),
+     "y": {y: dict(zip(("f", "l"), first_last(rec)), off=off_list(rec)) for y, rec in r["years"].items()}}
+    for r in sorted(regions.values(), key=lambda r: (order.index(r["parent"]) if r["parent"] in order else len(order), r["name"]))]}
+(DIST / "tools").mkdir(parents=True, exist_ok=True)
+(DIST / "tools" / "data.json").write_text(json.dumps(tool_data, ensure_ascii=False, separators=(",", ":")))
+RS, RP = V["region_singular"], V["region_plural"]
+TOOLS = [
+    ("childcare-days", "childcare", "Childcare days", "How many school days off do you need to cover?",
+     f"Pick your {RS} to count every weekday the schools are closed during the {V['year_label']}: one-off days, longer {V['break']}s and the longest stretch."),
+    ("compare", "compare", f"Compare two {RP}", "Two schools, one family",
+     f"Children at schools in different {RP}? See the weekdays one is off and the other is not, and the days both are off."),
+    ("holiday-planner", "planner", "Holiday planner", "When can we actually go away?",
+     f"Pick your {RS} to see every stretch of four days or more with no school missed, and short trips that cost only one or two school days."),
+]
+words = json.dumps({k: V[k] for k in ("region_singular", "region_plural", "year_label", "authority", "dates_word", "break")})
+for slug, kind, title, h1, lead in TOOLS:
+    path = f"/{slug}/"
+    crumbs, ld = breadcrumb([("Home", "/"), ("Tools", "/tools/"), (title, path)])
+    body = f"""{crumbs}<header class="page-head"><h1>{esc(h1)}</h1><p class="lead">{esc(lead)}</p></header>
+<div data-tool="{kind}" data-words="{esc(words)}"><form id="pick" class="pick" onsubmit="return false"><p>Loading…</p></form><div id="out" aria-live="polite"></div></div>
+<noscript><p class="note">This tool needs JavaScript. Every {esc(RS)} page lists the same dates as tables.</p></noscript>
+<script src="/assets/tools.js" defer></script>"""
+    write(path, layout(f"{title} · {SITE['name']}", lead, path, body, ld))
+crumbs, ld = breadcrumb([("Home", "/"), ("Tools", "/tools/")])
+cards_html = "".join(f'<div class="browse"><h3><a href="/{s}/">{esc(t)}</a></h3><p>{esc(l)}</p></div>' for s, _, t, _, l in TOOLS)
+write("/tools/", layout(f"Planning tools · {SITE['name']}", f"Free tools built on the {SW} of every {RS}: childcare days, comparing two {RP}, and a holiday planner.", "/tools/",
+      f'{crumbs}<header class="page-head"><h1>Planning tools</h1><p class="lead">Built on the same official dates as the rest of the site.</p></header>{cards_html}', ld))
+
 # static pages
 for f in sorted((ROOT / "pages").glob("*.html")):
     raw = f.read_text(); m = re.match(r"<!--meta (.*?)-->", raw, re.S); meta = json.loads(m.group(1)); body = raw[m.end():]
@@ -326,6 +363,7 @@ home = f"""<section class="hero">
 </section>
 <section><h2>Browse by {esc(V['group_singular']) if V.get('group_singular') else V['region_singular']}</h2>{browse}</section>
 <section><h2>Across every {esc(V['region_singular'])}</h2><p class="links">{topics_html}</p></section>
+<section><h2>Plan around the dates</h2><p class="links"><a href="/childcare-days/">Childcare days</a> <a href="/compare/">Compare two {esc(V['region_plural'])}</a> <a href="/holiday-planner/">Holiday planner</a></p></section>
 <section class="well"><h2>How we check</h2><p>{esc(SITE['check_line'])} <a href="/how-we-check/">Read how we check</a></p></section>
 <script id="idx" type="application/json">{json.dumps(search, ensure_ascii=False)}</script>
 <script>
