@@ -1,0 +1,142 @@
+{
+ "name": "Dutch School Holidays",
+ "tagline": "Schoolvakanties for North, Central and South",
+ "lang": "en-NL",
+ "base_url": "https://netherlands-school-holidays.netlify.app",
+ "description": "School holidays in the Netherlands for Region North, Central and South: autumn, Christmas, spring, May and summer, from the government's official schedule.",
+ "hero_h1": "School holidays in the Netherlands, by region",
+ "hero_line": "Autumn, Christmas, spring, May and summer holidays for the three regions, from Rijksoverheid.",
+ "search_example": "North, Central, South",
+ "check_line": "Every date on this site was read on the official page of the Dutch government (Rijksoverheid), and each page names its source and the day we checked it.",
+ "footer_line": "School holidays for every region, from the official sources.",
+ "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Inter+Tight:wght@400;500&family=Martian+Mono:wght@400&display=swap",
+ "favicon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><rect width=\"32\" height=\"32\" fill=\"#3b3f9e\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"17\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"5\" fill=\"#fff\"/></svg>",
+ "vocab": {
+  "region_singular": "region",
+  "region_plural": "regions",
+  "group_singular": "",
+  "authority": "Dutch government",
+  "break": "holiday",
+  "training": "training day",
+  "year_label": "school year",
+  "dates_word": "school holidays",
+  "sets_training": "schools"
+ },
+ "group_columns": [],
+ "topics": [
+  {
+   "slug": "autumn-holiday",
+   "title": "Autumn holiday",
+   "match": [
+    "autumn"
+   ],
+   "months": [
+    10,
+    11
+   ],
+   "lead": "Autumn holiday dates for every region, sorted by start date."
+  },
+  {
+   "slug": "christmas-holiday",
+   "title": "Christmas holiday",
+   "match": [
+    "christmas"
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "lead": "Christmas holiday dates for every region, sorted by start date."
+  },
+  {
+   "slug": "spring-holiday",
+   "title": "Spring holiday",
+   "match": [
+    "spring"
+   ],
+   "months": [
+    2,
+    3
+   ],
+   "lead": "Spring holiday dates for every region, sorted by start date."
+  },
+  {
+   "slug": "may-holiday",
+   "title": "May holiday",
+   "match": [
+    "may"
+   ],
+   "months": [
+    4,
+    5
+   ],
+   "lead": "May holiday dates for every region, sorted by start date."
+  },
+  {
+   "slug": "summer-holiday",
+   "title": "Summer holiday",
+   "match": [
+    "summer"
+   ],
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "lead": "Summer holiday dates for every region, sorted by start date."
+  },
+  {
+   "slug": "first-day-of-school",
+   "title": "First day of school",
+   "type": "first_day",
+   "lead": "When the school year starts in every region, sorted by date."
+  },
+  {
+   "slug": "last-day-of-school",
+   "title": "Last day of school",
+   "type": "last_day",
+   "lead": "When the school year ends in every region, sorted by date."
+  }
+ ],
+ "nav": [
+  {
+   "label": "North",
+   "href": "/north/"
+  },
+  {
+   "label": "Central",
+   "href": "/central/"
+  },
+  {
+   "label": "South",
+   "href": "/south/"
+  },
+  {
+   "label": "Summer holiday",
+   "href": "/summer-holiday/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  }
+ ],
+ "footer_nav": [
+  {
+   "label": "About",
+   "href": "/about/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact/"
+  },
+  {
+   "label": "Privacy",
+   "href": "/privacy/"
+  }
+ ]
+}

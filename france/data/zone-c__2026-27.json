@@ -1,0 +1,47 @@
+{
+ "slug": "zone-c",
+ "name": "Zone C",
+ "kind": "zone",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.education.gouv.fr/calendrier-scolaire-toutes-les-dates-des-cours-et-des-vacances-100148",
+ "source_title": "Ministère de l'Éducation nationale – Calendrier scolaire 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-01",
+   "end": "2027-07-03"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2026-10-18",
+   "end": "2026-11-01"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2026-12-20",
+   "end": "2027-01-03"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-02-07",
+   "end": "2027-02-21"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-04-04",
+   "end": "2027-04-18"
+  },
+  {
+   "name": "Ascension bridge",
+   "start": "2027-05-07",
+   "end": "2027-05-07"
+  }
+ ],
+ "training_days": [],
+ "notes": "Académies: Créteil, Montpellier, Paris, Toulouse and Versailles. Holidays are stored as first and last day off: the official calendar gives the day classes end (holidays start after class) and the morning classes resume. Classes end after class on Saturday 3 July 2027 (Friday for pupils with no Saturday class), and there are no classes on Friday 7 May 2027."
+}

@@ -1,0 +1,4 @@
+[build]
+  base = "germany"
+  command = "python3 ../shared/build.py ."
+  publish = "dist"

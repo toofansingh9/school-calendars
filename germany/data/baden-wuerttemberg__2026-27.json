@@ -1,0 +1,57 @@
+{
+ "slug": "baden-wuerttemberg",
+ "name": "Baden-Württemberg",
+ "kind": "state",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.kmk.org/fileadmin/Dateien/pdf/Ferienkalender/FER2026_27.pdf",
+ "source_title": "Kultusministerkonferenz (KMK) – Ferien im Schuljahr 2026/2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-14",
+   "end": "2027-07-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Bridge day",
+   "start": "2026-10-31",
+   "end": "2026-10-31"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-09"
+  },
+  {
+   "name": "Bridge day",
+   "start": "2027-03-25",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Easter holidays",
+   "start": "2027-03-30",
+   "end": "2027-04-03"
+  },
+  {
+   "name": "Whitsun holidays",
+   "start": "2027-05-18",
+   "end": "2027-05-29"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-07-29",
+   "end": "2027-09-11"
+  }
+ ],
+ "training_days": [],
+ "notes": "German states do not publish term dates; the first and last school days here are the weekdays either side of the official summer holidays. Dates are the first and last holiday day as given in the KMK overview (Stand 01.12.2026); the first school day follows the previous summer holidays in the KMK 2025/26 table."
+}

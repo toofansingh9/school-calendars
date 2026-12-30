@@ -1,0 +1,47 @@
+{
+ "slug": "central",
+ "name": "Region Central (Midden)",
+ "kind": "region",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.rijksoverheid.nl/themas/onderwijs/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2026-2027",
+ "source_title": "Rijksoverheid – Overzicht schoolvakanties 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-31",
+   "end": "2027-07-16"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2026-10-17",
+   "end": "2026-10-25"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-19",
+   "end": "2027-01-03"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2027-02-20",
+   "end": "2027-02-28"
+  },
+  {
+   "name": "May holiday",
+   "start": "2027-04-24",
+   "end": "2027-05-02"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-17",
+   "end": "2027-08-29"
+  }
+ ],
+ "training_days": [],
+ "notes": "Region Central covers Zuid-Holland, Utrecht except Eemnes and former Abcoude, Zeewolde in Flevoland, Altena in Noord-Brabant (except Hank and Dussen) and a list of Gelderland municipalities including Apeldoorn, Ede, Doetinchem, Tiel and Zutphen. The ministry (OCW) gives advisory dates for the autumn and spring holidays and schools may set their own; the school-year dates here are the weekdays either side of the official summer holidays. The previous summer holiday's end date is from the Staatscourant 2024, 19237 (Regeling vaststelling schoolvakanties 2025–2030)."
+}

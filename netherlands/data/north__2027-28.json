@@ -1,0 +1,47 @@
+{
+ "slug": "north",
+ "name": "Region North (Noord)",
+ "kind": "region",
+ "parent": "",
+ "year": "2027-28",
+ "source_url": "https://www.rijksoverheid.nl/themas/onderwijs/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2027-2028",
+ "source_title": "Rijksoverheid – Overzicht schoolvakanties 2027-2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2027-08-23",
+   "end": "2028-07-14"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2027-10-16",
+   "end": "2027-10-24"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-25",
+   "end": "2028-01-09"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-02-19",
+   "end": "2028-02-27"
+  },
+  {
+   "name": "May holiday",
+   "start": "2028-04-29",
+   "end": "2028-05-07"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-15",
+   "end": "2028-08-27"
+  }
+ ],
+ "training_days": [],
+ "notes": "Region North covers Drenthe, Friesland, Groningen, Noord-Holland and Overijssel, Flevoland except Zeewolde, Hattem in Gelderland, and Eemnes and former Abcoude in Utrecht. The ministry (OCW) gives advisory dates for the autumn and spring holidays and schools may set their own; the school-year dates here are the weekdays either side of the official summer holidays."
+}

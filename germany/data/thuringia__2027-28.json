@@ -1,0 +1,52 @@
+{
+ "slug": "thuringia",
+ "name": "Thuringia (Thüringen)",
+ "kind": "state",
+ "parent": "",
+ "year": "2027-28",
+ "source_url": "https://www.kmk.org/fileadmin/Dateien/pdf/Ferienkalender/FER2027_28.pdf",
+ "source_title": "Kultusministerkonferenz (KMK) – Ferien im Schuljahr 2027/2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2027-08-23",
+   "end": "2028-07-21"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-10-09",
+   "end": "2027-10-23"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2027-12-23",
+   "end": "2027-12-31"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2028-02-07",
+   "end": "2028-02-12"
+  },
+  {
+   "name": "Easter holidays",
+   "start": "2028-04-03",
+   "end": "2028-04-15"
+  },
+  {
+   "name": "Bridge day",
+   "start": "2028-05-26",
+   "end": "2028-05-26"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2028-07-22",
+   "end": "2028-09-01"
+  }
+ ],
+ "training_days": [],
+ "notes": "German states do not publish term dates; the first and last school days here are the weekdays either side of the official summer holidays. Dates are the first and last holiday day as given in the KMK overview (Stand 01.12.2026); the first school day follows the previous summer holidays in the KMK 2026/27 table."
+}

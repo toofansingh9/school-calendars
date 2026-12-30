@@ -1,0 +1,156 @@
+{
+ "name": "Germany School Holidays",
+ "tagline": "School holidays for all 16 states",
+ "lang": "en-DE",
+ "base_url": "https://germany-school-holidays.netlify.app",
+ "description": "School holidays in all 16 German states: autumn, Christmas, winter, Easter, Whitsun and summer, from the official KMK and state ministry tables.",
+ "hero_h1": "School holidays in Germany, state by state",
+ "hero_line": "Every Ferien date for all 16 Länder, from the official KMK table.",
+ "search_example": "Bavaria, Berlin, NRW",
+ "check_line": "Every date on this site was read on the official page of the Standing Conference of Education Ministers (KMK) and the state ministries, and each page names its source and the day we checked it.",
+ "footer_line": "School holidays for every state, from the official sources.",
+ "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wght@700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Space+Mono&display=swap",
+ "favicon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><rect width=\"32\" height=\"32\" fill=\"#2f6b4f\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"17\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"5\" fill=\"#fff\"/></svg>",
+ "vocab": {
+  "region_singular": "state",
+  "region_plural": "states",
+  "group_singular": "",
+  "authority": "education ministry",
+  "break": "holiday",
+  "training": "training day",
+  "year_label": "school year",
+  "dates_word": "school holidays",
+  "sets_training": "schools"
+ },
+ "group_columns": [],
+ "topics": [
+  {
+   "slug": "autumn-holidays",
+   "title": "Autumn holidays",
+   "match": [
+    "autumn"
+   ],
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "lead": "Autumn holidays dates for every state, sorted by start date."
+  },
+  {
+   "slug": "christmas-holidays",
+   "title": "Christmas holidays",
+   "match": [
+    "christmas"
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "lead": "Christmas holidays dates for every state, sorted by start date."
+  },
+  {
+   "slug": "winter-holidays",
+   "title": "Winter holidays",
+   "match": [
+    "winter"
+   ],
+   "months": [
+    1,
+    2,
+    3
+   ],
+   "lead": "Winter holidays dates for every state, sorted by start date."
+  },
+  {
+   "slug": "easter-holidays",
+   "title": "Easter holidays",
+   "match": [
+    "easter"
+   ],
+   "months": [
+    3,
+    4
+   ],
+   "lead": "Easter holidays dates for every state, sorted by start date."
+  },
+  {
+   "slug": "whitsun-holidays",
+   "title": "Whitsun holidays",
+   "match": [
+    "whitsun"
+   ],
+   "months": [
+    5,
+    6
+   ],
+   "lead": "Whitsun holidays dates for every state, sorted by start date."
+  },
+  {
+   "slug": "summer-holidays",
+   "title": "Summer holidays",
+   "match": [
+    "summer"
+   ],
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "lead": "Summer holidays dates for every state, sorted by start date."
+  },
+  {
+   "slug": "first-day-of-school",
+   "title": "First day of school",
+   "type": "first_day",
+   "lead": "When the school year starts in every state, sorted by date."
+  },
+  {
+   "slug": "last-day-of-school",
+   "title": "Last day of school",
+   "type": "last_day",
+   "lead": "When the school year ends in every state, sorted by date."
+  }
+ ],
+ "nav": [
+  {
+   "label": "Bavaria",
+   "href": "/bavaria/"
+  },
+  {
+   "label": "NRW",
+   "href": "/north-rhine-westphalia/"
+  },
+  {
+   "label": "Berlin",
+   "href": "/berlin/"
+  },
+  {
+   "label": "Summer holidays",
+   "href": "/summer-holidays/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  }
+ ],
+ "footer_nav": [
+  {
+   "label": "About",
+   "href": "/about/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact/"
+  },
+  {
+   "label": "Privacy",
+   "href": "/privacy/"
+  }
+ ]
+}

@@ -122,7 +122,7 @@ def layout(title, desc, path, body, extra_head=""):
 <footer class="foot container">
 <div class="foot__mast"><a class="wordmark" href="/">{esc(SITE['name'])}</a><p>{esc(SITE['footer_line'])}</p></div>
 <nav class="foot__links" aria-label="Footer">{"".join(f'<a href="{esc(n["href"])}">{esc(n["label"])}</a>' for n in SITE["footer_nav"])}</nav>
-<p class="foot__small">Dates come from each {esc(V['authority'])}’s own published calendar and are checked against it. Always confirm with your school before booking.</p>
+<p class="foot__small">Dates come from the official published calendars and are checked against them. Always confirm with your school before booking.</p>
 </footer>
 </body>
 </html>"""

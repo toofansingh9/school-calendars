@@ -1,0 +1,57 @@
+{
+ "slug": "brandenburg",
+ "name": "Brandenburg",
+ "kind": "state",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.kmk.org/fileadmin/Dateien/pdf/Ferienkalender/FER2026_27.pdf",
+ "source_title": "Kultusministerkonferenz (KMK) – Ferien im Schuljahr 2026/2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-24",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2026-10-19",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-02"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-02-01",
+   "end": "2027-02-06"
+  },
+  {
+   "name": "Easter holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-03"
+  },
+  {
+   "name": "Bridge day",
+   "start": "2027-05-07",
+   "end": "2027-05-07"
+  },
+  {
+   "name": "Bridge day",
+   "start": "2027-05-18",
+   "end": "2027-05-18"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-07-01",
+   "end": "2027-08-14"
+  }
+ ],
+ "training_days": [],
+ "notes": "German states do not publish term dates; the first and last school days here are the weekdays either side of the official summer holidays. Dates are the first and last holiday day as given in the KMK overview (Stand 01.12.2026); the first school day follows the previous summer holidays in the KMK 2025/26 table. KMK notes that 7 May 2027 / 26 May 2028 is a holiday unless the school conference decides otherwise."
+}

@@ -1,0 +1,9 @@
+/* theme: Violet: blue-grey paper, violet accent, italic display serif */
+@import url("./tokens.css");
+@import url("./base.css");
+@import url("./site.css");
+.card strong { color: var(--color-accent); }
+.note { background: var(--color-accent-soft); }
+.page-head h1, .hero h1 { font-style: italic; font-size: calc(var(--text-display) * 1.08); }
+.card { border-left: 3px solid var(--color-accent); padding-left: var(--space-md); }
+.well { background: var(--color-accent-soft); }

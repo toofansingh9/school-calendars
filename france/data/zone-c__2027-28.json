@@ -1,0 +1,47 @@
+{
+ "slug": "zone-c",
+ "name": "Zone C",
+ "kind": "zone",
+ "parent": "",
+ "year": "2027-28",
+ "source_url": "https://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/",
+ "source_title": "Ministère de l'Éducation nationale – Le calendrier scolaire (open data), 2027-2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2027-09-02",
+   "end": "2028-07-04"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-10-24",
+   "end": "2027-11-07"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2027-12-19",
+   "end": "2028-01-02"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2028-02-13",
+   "end": "2028-02-27"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2028-04-16",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "Ascension bridge",
+   "start": "2028-05-26",
+   "end": "2028-05-28"
+  }
+ ],
+ "training_days": [],
+ "notes": "Académies: Créteil, Montpellier, Paris, Toulouse and Versailles. Holidays are stored as first and last day off: the official calendar gives the day classes end (holidays start after class) and the morning classes resume. Dates follow the arrêté of 21 July 2026 fixing the 2027-2028 calendar (métropole except Corsica), as listed in the ministry's open data; summer holidays begin after class on Tuesday 4 July 2028."
+}

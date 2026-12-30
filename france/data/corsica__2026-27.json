@@ -1,0 +1,47 @@
+{
+ "slug": "corsica",
+ "name": "Corsica",
+ "kind": "zone",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.education.gouv.fr/calendrier-scolaire-toutes-les-dates-des-cours-et-des-vacances-100148",
+ "source_title": "Ministère de l'Éducation nationale – Calendrier scolaire 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-03",
+   "end": "2027-07-03"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2026-10-18",
+   "end": "2026-11-01"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2026-12-20",
+   "end": "2027-01-03"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-02-14",
+   "end": "2027-02-28"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-04-11",
+   "end": "2027-04-25"
+  },
+  {
+   "name": "Ascension bridge",
+   "start": "2027-05-07",
+   "end": "2027-05-07"
+  }
+ ],
+ "training_days": [],
+ "notes": "Académie: Corse. Holidays are stored as first and last day off: the official calendar gives the day classes end (holidays start after class) and the morning classes resume. Classes end after class on Saturday 3 July 2027 (Friday for pupils with no Saturday class), and there are no classes on Friday 7 May 2027. The ministry page gives a single rentrée of Tuesday 1 September 2026; Corsica's pupil return of Thursday 3 September 2026 comes from the ministry's open-data calendar."
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "bavaria",
+ "name": "Bavaria (Bayern)",
+ "kind": "state",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.kmk.org/fileadmin/Dateien/pdf/Ferienkalender/FER2026_27.pdf",
+ "source_title": "Kultusministerkonferenz (KMK) – Ferien im Schuljahr 2026/2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-15",
+   "end": "2027-07-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2026-11-02",
+   "end": "2026-11-06"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2026-12-24",
+   "end": "2027-01-08"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-02-08",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Easter holidays",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Whitsun holidays",
+   "start": "2027-05-18",
+   "end": "2027-05-28"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-08-02",
+   "end": "2027-09-13"
+  }
+ ],
+ "training_days": [],
+ "notes": "German states do not publish term dates; the first and last school days here are the weekdays either side of the official summer holidays. Dates are the first and last holiday day as given in the KMK overview (Stand 01.12.2026); the first school day follows the previous summer holidays in the KMK 2025/26 table. The KMK table prints the autumn holidays in italics, its marking for school-free days; Bavaria's February break is listed in the Easter/spring column and is given here as winter holidays."
+}
