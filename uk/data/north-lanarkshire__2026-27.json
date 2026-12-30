@@ -1,0 +1,114 @@
+{
+ "slug": "north-lanarkshire",
+ "name": "North Lanarkshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.northlanarkshire.gov.uk/schools-and-learning/school-holidays-and-term-dates",
+ "source_title": "North Lanarkshire Council – School holidays and term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-12",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-16"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-01-05",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-16"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-04-19",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend",
+   "start": "2026-09-25",
+   "end": "2026-09-28"
+  },
+  {
+   "name": "October week",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "February mid-term break",
+   "start": "2027-02-15",
+   "end": "2027-02-16"
+  },
+  {
+   "name": "Easter holiday (Good Friday and Easter Monday)",
+   "start": "2027-03-26",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-04-05",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "May public holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "May weekend",
+   "start": "2027-05-28",
+   "end": "2027-05-31"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-06-28",
+   "end": "2027-08-13"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-10",
+   "note": "In-service (teachers return)"
+  },
+  {
+   "date": "2026-08-11",
+   "note": "In-service"
+  },
+  {
+   "date": "2026-11-16",
+   "note": "In-service"
+  },
+  {
+   "date": "2027-02-17",
+   "note": "In-service"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "In-service – Scottish Government elections"
+  },
+  {
+   "date": "2027-05-27",
+   "note": "In-service"
+  },
+  {
+   "date": "2027-06-01",
+   "note": "In-service"
+  }
+ ],
+ "notes": "Schools close at 2.30pm on 18 December 2026 and at 1pm on 25 June 2027. Summer holiday end taken from the 2027-28 pupil return (16 August 2027) on the same page."
+}

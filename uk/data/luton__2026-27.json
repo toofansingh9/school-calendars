@@ -1,0 +1,74 @@
+{
+ "slug": "luton",
+ "name": "Luton",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.luton.gov.uk/schools-education/schools-colleges/school-terms-holidays",
+ "source_title": "Luton Borough Council – School terms and holidays (2026 and 2027 pages)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-01",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-26",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-12",
+   "end": "2027-07-21",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Half term",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Half term",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter holidays",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "Half term",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-07-22",
+   "end": "2027-08-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "Agreed for community schools only; academies, free, foundation and voluntary aided schools set their own dates. Spring and summer 2027 are on the council's linked '2027 school term dates' page; community schools add their own training days."
+}

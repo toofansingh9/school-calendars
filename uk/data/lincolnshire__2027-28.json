@@ -1,0 +1,69 @@
+{
+ "slug": "lincolnshire",
+ "name": "Lincolnshire",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.lincolnshire.gov.uk/school-attendance/school-term-times",
+ "source_title": "Lincolnshire County Council – School term times 2027 to 2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-06",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-23",
+    "end": "2027-10-31"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-12",
+    "end": "2028-02-20"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-19",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-27",
+    "end": "2028-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn half term",
+   "start": "2027-10-23",
+   "end": "2027-10-31"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-18",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "Spring half term",
+   "start": "2028-02-12",
+   "end": "2028-02-20"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-01",
+   "end": "2028-04-18"
+  },
+  {
+   "name": "Summer half term",
+   "start": "2028-05-27",
+   "end": "2028-06-04"
+  }
+ ],
+ "training_days": [],
+ "notes": "Dates apply to Lincolnshire community and voluntary controlled schools, published as Terms 1 to 6 (merged here into three terms); other schools may differ. Holidays are weekend-to-weekend ranges and the summer holiday end date is 'to be confirmed'."
+}

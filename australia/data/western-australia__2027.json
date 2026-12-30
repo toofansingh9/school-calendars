@@ -1,0 +1,57 @@
+{
+ "slug": "western-australia",
+ "name": "Western Australia",
+ "kind": "state",
+ "parent": "",
+ "year": "2027",
+ "source_url": "https://www.education.wa.edu.au/future-term-dates",
+ "source_title": "WA Department of Education – Term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-02-01",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-04-27",
+   "end": "2027-07-02"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-07-19",
+   "end": "2027-09-24"
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-10-11",
+   "end": "2027-12-16"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-04-10",
+   "end": "2027-04-25"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-07-03",
+   "end": "2027-07-18"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-09-25",
+   "end": "2027-10-10"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-12-17",
+   "end": "2028-02-01"
+  }
+ ],
+ "training_days": [],
+ "notes": "Public school student dates. School development days (pupil-free) are set by each school, so none are listed state-wide. Catholic and independent schools may use different dates. Summer holiday range is derived from the published term dates."
+}

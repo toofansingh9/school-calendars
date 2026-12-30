@@ -1,0 +1,96 @@
+{
+ "slug": "north-lanarkshire",
+ "name": "North Lanarkshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.northlanarkshire.gov.uk/schools-and-learning/school-holidays-and-term-dates",
+ "source_title": "North Lanarkshire Council – School holidays and term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-08-16",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-11",
+    "end": "2027-10-15"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-15"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-04-18",
+   "end": "2028-06-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend",
+   "start": "2027-09-24",
+   "end": "2027-09-27"
+  },
+  {
+   "name": "October week",
+   "start": "2027-10-11",
+   "end": "2027-10-15"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-20",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "February mid-term break",
+   "start": "2028-02-14",
+   "end": "2028-02-15"
+  },
+  {
+   "name": "Spring break (incl. Good Friday 14 April and Easter Monday 17 April)",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May public holiday",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "May weekend",
+   "start": "2028-05-26",
+   "end": "2028-05-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-12",
+   "note": "In-service (teachers return)"
+  },
+  {
+   "date": "2027-08-13",
+   "note": "In-service"
+  },
+  {
+   "date": "2027-11-15",
+   "note": "In-service"
+  },
+  {
+   "date": "2028-02-16",
+   "note": "In-service"
+  },
+  {
+   "date": "2028-05-02",
+   "note": "In-service"
+  }
+ ],
+ "notes": "Schools close at 2.30pm on 17 December 2027 and at 1pm on 28 June 2028. Summer holiday end not published."
+}

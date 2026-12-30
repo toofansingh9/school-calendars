@@ -1,0 +1,79 @@
+{
+ "slug": "east-sussex",
+ "name": "East Sussex",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.eastsussex.gov.uk/media/m2sgpgc5/east-sussex-school-term-and-holiday-dates-2026-2027-final.pdf",
+ "source_title": "East Sussex County Council – School Term and Holiday Dates 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-02",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-26",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-12",
+   "end": "2027-07-22",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February half term",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May half term",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-23",
+   "end": "2027-08-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-02",
+   "note": "Staff training (INSET) day"
+  }
+ ],
+ "notes": "Applies to community and voluntary controlled schools; the council runs six terms (Term 1-6) which are grouped here into three. Wednesday 2 September 2026 is a county INSET day, so pupils start on 3 September; transition week is 28 June to 2 July 2027."
+}

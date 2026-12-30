@@ -1,0 +1,66 @@
+{
+ "slug": "tasmania",
+ "name": "Tasmania",
+ "kind": "state",
+ "parent": "",
+ "year": "2027",
+ "source_url": "https://www.decyp.tas.gov.au/learning/term-dates/",
+ "source_title": "Tasmanian Department for Education, Children and Young People – School terms and holidays",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-02-04",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-04-26",
+   "end": "2027-07-02"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-07-19",
+   "end": "2027-09-24"
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-10-11",
+   "end": "2027-12-16"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-04-10",
+   "end": "2027-04-25"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-07-03",
+   "end": "2027-07-18"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-09-25",
+   "end": "2027-10-10"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-12-17",
+   "end": "2028-02-09"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-06-11",
+   "note": "Professional learning day, K-12, statewide"
+  },
+  {
+   "date": "2027-07-19",
+   "note": "Professional learning day, K-10, statewide"
+  }
+ ],
+ "notes": "Government school and college student dates; teachers start Monday 1 February. Regional professional learning days: Friday 22 October (South only) and Friday 29 October (North only), K-10. Summer holiday range is derived from the published term dates."
+}

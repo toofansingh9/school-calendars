@@ -1,0 +1,74 @@
+{
+ "slug": "bristol",
+ "name": "Bristol",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.bristol.gov.uk/schools-learning-early-years/school-term-and-holiday-dates",
+ "source_title": "Bristol City Council – School term and holiday dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "February half term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-24",
+   "end": null
+  }
+ ],
+ "training_days": [],
+ "notes": "Bristol City Council publishes six terms (Term 1: 1 Sep–22 Oct 2027, Term 2: 1 Nov–17 Dec 2027, Term 3: 4 Jan–11 Feb 2028, Term 4: 21 Feb–31 Mar 2028, Term 5: 18 Apr–26 May 2028, Term 6: 5 Jun–21 Jul 2028), shown here as three terms with half-term breaks. Academies and voluntary aided schools may differ, and each school chooses its five INSET days."
+}

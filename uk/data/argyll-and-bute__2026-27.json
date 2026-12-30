@@ -1,0 +1,104 @@
+{
+ "slug": "argyll-and-bute",
+ "name": "Argyll and Bute",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.argyll-bute.gov.uk/education-and-learning/schools/school-holidays-2026-2027",
+ "source_title": "Argyll and Bute Council – School holidays 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-17",
+   "end": "2026-10-02"
+  },
+  {
+   "name": "Term 2",
+   "start": "2026-10-19",
+   "end": "2026-12-22"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-01-05",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-08",
+    "end": "2027-02-12"
+   }
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-04-19",
+   "end": "2027-07-02",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-05-31"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October holiday",
+   "start": "2026-10-05",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-23",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "February holiday",
+   "start": "2027-02-08",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Easter weekend",
+   "start": "2027-03-26",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-04-05",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "May holiday",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-13",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-08-14",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-11-23",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-03",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-28",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "The council publishes last-day-before-break and reopening dates; holiday ranges here are the school days between them. Monday 3 May 2027 is listed as a teachers' in-service day, not a holiday."
+}

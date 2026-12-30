@@ -1,0 +1,114 @@
+{
+ "slug": "west-dunbartonshire",
+ "name": "West Dunbartonshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.west-dunbarton.gov.uk/schools-and-learning/schools/term-dates/term-date-202627",
+ "source_title": "West Dunbartonshire Council – Term dates 2026/27",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-08-17",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-16"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-05",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-17"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-19",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend",
+   "start": "2026-09-25",
+   "end": "2026-09-28"
+  },
+  {
+   "name": "October break",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Christmas/New Year break",
+   "start": "2026-12-21",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "Mid-term break",
+   "start": "2027-02-15",
+   "end": "2027-02-16"
+  },
+  {
+   "name": "Easter public holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-04-05",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "May Day",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "May weekend",
+   "start": "2027-05-28",
+   "end": "2027-05-31"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-01",
+   "end": "2027-08-16"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-13",
+   "note": "Teachers return (in-service day)"
+  },
+  {
+   "date": "2026-08-14",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-11-09",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-04",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-05",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Schools close at 2.30pm on 18 December and 2 April and at 1pm on 30 June. The council notes some in-service days coincide with parliamentary elections and are subject to change; summer holiday end taken from the 2027/28 pupils' return."
+}

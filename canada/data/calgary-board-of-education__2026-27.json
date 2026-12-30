@@ -1,0 +1,123 @@
+{
+ "slug": "calgary-board-of-education",
+ "name": "Calgary Board of Education",
+ "kind": "school-board",
+ "parent": "Alberta",
+ "year": "2026-27",
+ "source_url": "https://www.cbe.ab.ca/registration/calendars/Documents/2026-2027-Instructional-Calendar.pdf",
+ "source_title": "CBE – 2026-2027 Instructional Calendar (Amended April 6, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-31",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "National Day for Truth and Reconciliation",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Fall Break (includes Remembrance Day)",
+   "start": "2026-11-11",
+   "end": "2026-11-15"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-19",
+   "end": "2027-01-03"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break (includes Good Friday)",
+   "start": "2027-03-20",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-26",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2026-08-27",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2026-08-28",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2026-09-25",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2026-10-19",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2026-11-27",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-02-11",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2027-02-26",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-03-19",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-04-30",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-05-21",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-06-28",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-06-29",
+   "note": "Non-instruction day"
+  }
+ ],
+ "notes": "Regular instructional calendar (181 instructional days); the Oct 23 non-instruction day was moved to Oct 19, 2026 for provincial referendum polling. Unique Settings schools follow a different calendar; June 25, 2027 is a system-wide early dismissal day."
+}

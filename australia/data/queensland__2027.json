@@ -1,0 +1,82 @@
+{
+ "slug": "queensland",
+ "name": "Queensland",
+ "kind": "state",
+ "parent": "",
+ "year": "2027",
+ "source_url": "https://education.qld.gov.au/about-us/calendar/term-dates",
+ "source_title": "Queensland Department of Education – School holidays and term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-01-27",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-04-12",
+   "end": "2027-06-25"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-07-12",
+   "end": "2027-09-17"
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-10-05",
+   "end": "2027-12-10"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-03-26",
+   "end": "2027-04-11"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-06-26",
+   "end": "2027-07-11"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-09-18",
+   "end": "2027-10-04"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-12-11",
+   "end": "2028-01-23"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-01-21",
+   "note": "Staff professional development day"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "Staff professional development day"
+  },
+  {
+   "date": "2027-01-25",
+   "note": "Staff professional development day"
+  },
+  {
+   "date": "2027-04-08",
+   "note": "Staff professional development day"
+  },
+  {
+   "date": "2027-04-09",
+   "note": "Staff professional development day"
+  },
+  {
+   "date": "2027-09-03",
+   "note": "Staff professional development day"
+  }
+ ],
+ "notes": "State schools. Dates listed are the department's published term and holiday dates; Catholic and independent schools may use different dates."
+}

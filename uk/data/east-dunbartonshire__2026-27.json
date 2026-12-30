@@ -1,0 +1,109 @@
+{
+ "slug": "east-dunbartonshire",
+ "name": "East Dunbartonshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/primary-secondary-and-early-years-education/school-holidays/",
+ "source_title": "East Dunbartonshire Council – School holidays 2026/27",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-17",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-16"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-01-05",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-16"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-04-19",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend",
+   "start": "2026-09-25",
+   "end": "2026-09-28"
+  },
+  {
+   "name": "October break",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Christmas and New Year",
+   "start": "2026-12-21",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "February break",
+   "start": "2027-02-15",
+   "end": "2027-02-16"
+  },
+  {
+   "name": "Easter weekend",
+   "start": "2027-03-26",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Easter break",
+   "start": "2027-04-05",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "May Day",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "May weekend",
+   "start": "2027-05-28",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-13",
+   "note": "Teachers return (in-service day)"
+  },
+  {
+   "date": "2026-08-14",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-10-09",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-27",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-06-01",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "The council lists 'last day of term' only for December and April, so Term 3 ends on the listed last day of school, 30 June 2027. An ICS calendar file is offered on the page."
+}

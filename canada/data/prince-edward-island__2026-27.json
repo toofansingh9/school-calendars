@@ -1,0 +1,142 @@
+{
+ "slug": "prince-edward-island",
+ "name": "Prince Edward Island",
+ "kind": "province",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.princeedwardisland.ca/sites/default/files/84f6/School%20Calendar%202026-27%20%28MD%202026%2001%29%202026%20ENG.pdf",
+ "source_title": "PEI Department of Education and Early Years – 2026-2027 School Calendar (MD 2026-01)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Fall term",
+   "start": "2026-09-08",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Winter/spring term",
+   "start": "2027-01-04",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "National Day for Truth and Reconciliation",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Christmas break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Islander Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "March Break",
+   "start": "2027-03-19",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-01",
+   "note": "Staff Orientation Day"
+  },
+  {
+   "date": "2026-09-02",
+   "note": "Administrative Day"
+  },
+  {
+   "date": "2026-09-03",
+   "note": "Professional Learning Day (Provincial PD)"
+  },
+  {
+   "date": "2026-09-04",
+   "note": "Professional Learning Day (School Goals Day)"
+  },
+  {
+   "date": "2026-11-05",
+   "note": "PEITF/CUPE Annual Convention"
+  },
+  {
+   "date": "2026-11-06",
+   "note": "PEITF/CUPE Annual Convention"
+  },
+  {
+   "date": "2026-11-16",
+   "note": "Report Card Day (Teacher Administrative Day)"
+  },
+  {
+   "date": "2026-11-27",
+   "note": "Parent-Teacher Interviews K-12"
+  },
+  {
+   "date": "2026-12-21",
+   "note": "Professional Learning Day (Joint Staff PD)"
+  },
+  {
+   "date": "2027-02-01",
+   "note": "Administrative Day (PSB high school only; CSLF 7-12)"
+  },
+  {
+   "date": "2027-03-05",
+   "note": "Parent-Teacher Interviews (PSB K-9; CSLF K-6) / Professional Learning Day (PSB 10-12; CSLF 7-12)"
+  },
+  {
+   "date": "2027-04-09",
+   "note": "Parent-Teacher Interviews (PSB 10-12; CSLF 7-12) / Professional Learning Day (PSB K-9; CSLF K-6)"
+  },
+  {
+   "date": "2027-05-07",
+   "note": "Area Association/CUPE 3260 Annual Convention"
+  },
+  {
+   "date": "2027-06-28",
+   "note": "Professional Learning Day (School Goals)"
+  },
+  {
+   "date": "2027-06-29",
+   "note": "Administrative Day"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "Administrative Day, last day for staff"
+  }
+ ],
+ "notes": "One provincial calendar (Minister's Directive MD 2026-01) applies to all public schools: 195 school days, 181 instructional days; 25 June 2027 is the last day of classes for K-9, high school exams start 9 June 2027."
+}

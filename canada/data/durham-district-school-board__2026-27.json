@@ -1,0 +1,96 @@
+{
+ "slug": "durham-district-school-board",
+ "name": "Durham District School Board",
+ "kind": "school-board",
+ "parent": "Ontario",
+ "year": "2026-27",
+ "source_url": "https://www.ddsb.ca/resources/school-year-calendars/school-year-key-dates/",
+ "source_title": "DDSB – School Year Key Dates 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Board Designated Holiday",
+   "start": "2026-09-04",
+   "end": "2026-09-04"
+  },
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "March break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-02",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-09-03",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-10-26",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-06-04",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "PA day"
+  }
+ ],
+ "notes": "Regular calendar, elementary PA days; secondary students end June 28 with PA days Feb 12 and June 29 instead of Jan 22 and June 4. Modified-calendar schools (C.E. Broughton, Winchester, Brock, Henry Street, Maxwell Heights) start in August."
+}

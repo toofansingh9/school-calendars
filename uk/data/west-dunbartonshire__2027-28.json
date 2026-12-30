@@ -1,0 +1,96 @@
+{
+ "slug": "west-dunbartonshire",
+ "name": "West Dunbartonshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.west-dunbarton.gov.uk/schools-and-learning/schools/term-dates/term-dates-202728",
+ "source_title": "West Dunbartonshire Council – Term dates 2027/28",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-08-17",
+   "end": "2027-12-22",
+   "half_term": {
+    "start": "2027-10-04",
+    "end": "2027-10-15"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-16"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend",
+   "start": "2027-09-27",
+   "end": "2027-09-27"
+  },
+  {
+   "name": "October break",
+   "start": "2027-10-04",
+   "end": "2027-10-15"
+  },
+  {
+   "name": "Christmas/New Year break",
+   "start": "2027-12-23",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "Mid-term break",
+   "start": "2028-02-14",
+   "end": "2028-02-15"
+  },
+  {
+   "name": "Spring break",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May Day",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "May weekend",
+   "start": "2028-05-26",
+   "end": "2028-05-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-13",
+   "note": "Teachers return (in-service day)"
+  },
+  {
+   "date": "2027-08-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-11-22",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-05-25",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Autumn and spring term end dates are the last pupil day before the published breaks; the page gives no separate last-day dates. Schools close at 1pm on 30 June 2028; summer holiday end not published."
+}

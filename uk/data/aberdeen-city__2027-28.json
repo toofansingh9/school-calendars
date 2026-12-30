@@ -1,0 +1,96 @@
+{
+ "slug": "aberdeen-city",
+ "name": "Aberdeen City",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.aberdeencity.gov.uk/Council-Services/education-childcare-and-young-people/school-term-and-holiday-dates",
+ "source_title": "Aberdeen City Council – School term and holiday dates 2027-28",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-08-24",
+   "end": "2027-10-08",
+   "half_term": {
+    "start": "2027-09-17",
+    "end": "2027-09-20"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-10-25",
+   "end": "2027-12-21"
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-14"
+   }
+  },
+  {
+   "name": "Term 4",
+   "start": "2028-04-17",
+   "end": "2028-07-06"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September holiday",
+   "start": "2027-09-17",
+   "end": "2027-09-20"
+  },
+  {
+   "name": "October holiday",
+   "start": "2027-10-11",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-22",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "Mid-term holiday",
+   "start": "2028-02-14",
+   "end": "2028-02-14"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-14"
+  },
+  {
+   "name": "May Day holiday",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-23",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-11-12",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-15",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-05-02",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Published on the same council page as 2026-27. Dates for 2028-29 and 2029-30 are on a separate council page."
+}

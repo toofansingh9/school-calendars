@@ -1,0 +1,119 @@
+{
+ "slug": "renfrewshire",
+ "name": "Renfrewshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.renfrewshire.gov.uk/article/11856/School-term-dates-and-holidays",
+ "source_title": "Renfrewshire Council – School term dates and holidays 2026 to 2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First term",
+   "start": "2026-08-18",
+   "end": "2026-12-22",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-16"
+   }
+  },
+  {
+   "name": "Second term",
+   "start": "2027-01-06",
+   "end": "2027-04-01",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-17"
+   }
+  },
+  {
+   "name": "Third term",
+   "start": "2027-04-19",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Local holiday",
+   "start": "2026-09-25",
+   "end": "2026-09-28"
+  },
+  {
+   "name": "October holiday",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "St Andrew's Day holiday",
+   "start": "2026-11-30",
+   "end": "2026-11-30"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-23",
+   "end": "2027-01-05"
+  },
+  {
+   "name": "February holiday",
+   "start": "2027-02-15",
+   "end": "2027-02-16"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2027-04-05",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "May holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Holiday",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-01",
+   "end": "2027-08-17"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-14",
+   "note": "In-service day – staff return"
+  },
+  {
+   "date": "2026-08-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-10-19",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-04-02",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-28",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Renfrewshire runs three terms. Second term end shown as the last pupil day (1 April); 2 April is an in-service day before the spring holiday. Summer holiday end taken from the 2027/28 pupils' return on the same page."
+}

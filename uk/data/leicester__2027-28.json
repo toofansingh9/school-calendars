@@ -1,0 +1,83 @@
+{
+ "slug": "leicester",
+ "name": "Leicester",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.leicester.gov.uk/sites/default/files/2026-09/Leicester%20city%20council%20school%20term%20and%20holiday%20dates%202027-28_print.pdf",
+ "source_title": "Leicester City Council – School term and holiday dates 2027-28 (PDF)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-08-31",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-18",
+    "end": "2027-10-22"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-04-07",
+   "half_term": {
+    "start": "2028-02-21",
+    "end": "2028-02-25"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-24",
+   "end": "2028-07-14",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2027-10-18",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "February half term",
+   "start": "2028-02-21",
+   "end": "2028-02-25"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-10",
+   "end": "2028-04-21"
+  },
+  {
+   "name": "May half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-17",
+   "end": null
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-26",
+   "note": "INSET day marked on council calendar"
+  },
+  {
+   "date": "2027-08-27",
+   "note": "INSET day marked on council calendar"
+  }
+ ],
+ "notes": "Leicester City Council's 2027-28 calendar (192 pupil days) was agreed after public consultation on term dates for 2027-28 to 2031-32 and applies to maintained and voluntary controlled schools. The calendar marks INSET days on 26 and 27 August 2027 before pupils start on Tuesday 31 August; further INSET days are allocated by each school."
+}

@@ -1,0 +1,62 @@
+{
+ "slug": "manitoba",
+ "name": "Manitoba",
+ "kind": "province",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.edu.gov.mb.ca/k12/schools/docs/26-27_school_year_calendar_form.pdf",
+ "source_title": "Manitoba Education and Early Childhood Learning – 2026/2027 School Year Calendar Form",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Truth and Reconciliation Day",
+   "start": "2026-09-30",
+   "end": "2026-09-30"
+  },
+  {
+   "name": "Thanksgiving",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Louis Riel Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Spring vacation",
+   "start": "2027-03-29",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-23",
+   "note": "Special Area Groups of Educators (SAGE) Conference"
+  }
+ ],
+ "notes": "The province fixes the opening (8 September 2026) and closing (30 June 2027) dates, the statutory holidays and the spring vacation; each school division sets its own winter-vacation dates, first day of classes and up to 10 non-instructional days."
+}

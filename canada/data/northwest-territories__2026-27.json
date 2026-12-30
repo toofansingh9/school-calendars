@@ -1,0 +1,15 @@
+{
+ "slug": "northwest-territories",
+ "name": "Northwest Territories",
+ "kind": "province",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.ece.gov.nt.ca/en/services/jk-12-school-curriculum/school-calendars",
+ "source_title": "GNWT Education, Culture and Employment – School Calendars",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "There is no single territorial calendar: each education body develops its JK-12 school calendar, which ECE and the NWTTA review before it goes to the Minister for approval, and the approved calendars are posted by the education bodies. The ECE page was unavailable (server error) on the check date."
+}

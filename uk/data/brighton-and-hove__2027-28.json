@@ -1,0 +1,69 @@
+{
+ "slug": "brighton-and-hove",
+ "name": "Brighton and Hove",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.brighton-hove.gov.uk/schools-and-learning/school-information-and-support/school-term-and-holiday-dates",
+ "source_title": "Brighton & Hove City Council – School term and holiday dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-30",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Half term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "Half term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "Half term",
+   "start": "2028-05-30",
+   "end": "2028-06-02"
+  }
+ ],
+ "training_days": [],
+ "notes": "Dates are for community schools; academies and free schools may differ. The council lists term and half-term dates only; Christmas and Easter holidays here are the weekday gaps between its published terms. Five INSET days are published by each school."
+}

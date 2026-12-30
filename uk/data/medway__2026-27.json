@@ -1,0 +1,74 @@
+{
+ "slug": "medway",
+ "name": "Medway",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.medway.gov.uk/info/200137/schools_and_learning/355/school_term_dates",
+ "source_title": "Medway Council – School term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-01",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-26",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-12",
+   "end": "2027-07-21",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn break",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February break",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter break",
+   "start": "2027-03-30",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "Late spring break",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-22",
+   "end": "2027-09-05"
+  }
+ ],
+ "training_days": [],
+ "notes": "Medway runs six terms (Terms 1-6); Terms 1-2, 3-4 and 5-6 are shown here as autumn, spring and summer. The council lists the Easter break as 30 March to 9 April 2027 after the Good Friday (26 March) and Easter Monday (29 March) bank holidays; each school chooses its five staff development days."
+}

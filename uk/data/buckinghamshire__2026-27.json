@@ -1,0 +1,79 @@
+{
+ "slug": "buckinghamshire",
+ "name": "Buckinghamshire",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.buckinghamshire.gov.uk/schools-libraries-and-parks/school-admissions-and-appeals/school-term-dates/",
+ "source_title": "Buckinghamshire Council – School term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-02",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-26",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-12",
+   "end": "2027-07-21",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February half term",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May half term",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-22",
+   "end": "2027-08-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-01",
+   "note": "Proposed INSET day (council)"
+  }
+ ],
+ "notes": "Academy, voluntary aided and foundation schools set their own term dates. The council lists Tuesday 1 September 2026 as a proposed INSET day."
+}

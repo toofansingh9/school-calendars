@@ -1,0 +1,74 @@
+{
+ "slug": "somerset",
+ "name": "Somerset",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.somerset.gov.uk/children-families-and-education/school-life/school-term-dates-and-holidays/",
+ "source_title": "Somerset Council – School term dates and holidays",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term (Holiday 1)",
+   "start": "2027-10-23",
+   "end": "2027-10-31"
+  },
+  {
+   "name": "Christmas holiday (Holiday 2)",
+   "start": "2027-12-18",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "February half term (Holiday 3)",
+   "start": "2028-02-12",
+   "end": "2028-02-20"
+  },
+  {
+   "name": "Easter holiday (Holiday 4)",
+   "start": "2028-04-01",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May half term (Holiday 5)",
+   "start": "2028-05-27",
+   "end": "2028-06-04"
+  },
+  {
+   "name": "Summer holiday (Holiday 6)",
+   "start": "2028-07-24",
+   "end": "2028-08-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "Dates are for community and voluntary controlled schools in Somerset; the council lists six terms and six holidays (holiday ranges include weekends as published). Schools choose their own five INSET days."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "falkirk",
+ "name": "Falkirk",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://events.falkirk.gov.uk/schools",
+ "source_title": "Falkirk Council – school term dates",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "Council site was unreachable on 2026-12-30 (connection refused / DNS failure after repeated attempts from four different fetch routes), so no dates were read. Also tried https://www.falkirk.gov.uk/schoolholidays (redirects to events.falkirk.gov.uk) and https://events.falkirk.gov.uk/search?category=1136."
+}

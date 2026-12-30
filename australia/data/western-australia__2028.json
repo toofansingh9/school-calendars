@@ -1,0 +1,52 @@
+{
+ "slug": "western-australia",
+ "name": "Western Australia",
+ "kind": "state",
+ "parent": "",
+ "year": "2028",
+ "source_url": "https://www.education.wa.edu.au/future-term-dates",
+ "source_title": "WA Department of Education – Term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2028-02-02",
+   "end": "2028-04-07"
+  },
+  {
+   "name": "Term 2",
+   "start": "2028-04-24",
+   "end": "2028-06-30"
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-07-17",
+   "end": "2028-09-22"
+  },
+  {
+   "name": "Term 4",
+   "start": "2028-10-09",
+   "end": "2028-12-14"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2028-04-08",
+   "end": "2028-04-23"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2028-07-01",
+   "end": "2028-07-16"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2028-09-23",
+   "end": "2028-10-08"
+  }
+ ],
+ "training_days": [],
+ "notes": "Public school student dates. School development days (pupil-free) are set by each school, so none are listed state-wide. Catholic and independent schools may use different dates."
+}

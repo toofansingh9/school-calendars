@@ -1,0 +1,104 @@
+{
+ "slug": "aberdeen-city",
+ "name": "Aberdeen City",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.aberdeencity.gov.uk/Council-Services/education-childcare-and-young-people/school-term-and-holiday-dates",
+ "source_title": "Aberdeen City Council – School term and holiday dates 2026-27",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-17",
+   "end": "2026-10-09",
+   "half_term": {
+    "start": "2026-09-18",
+    "end": "2026-09-21"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2026-10-26",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-01-05",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-08",
+    "end": "2027-02-08"
+   }
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-04-12",
+   "end": "2027-07-02"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September holiday",
+   "start": "2026-09-18",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "October holiday",
+   "start": "2026-10-12",
+   "end": "2026-10-23"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "Mid term holiday",
+   "start": "2027-02-08",
+   "end": "2027-02-08"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May Day holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-14",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-05",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-09",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-10",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-04",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-05",
+   "note": "In-service day (Broomhill, Heathryburn, Stoneywood and Abbotswell schools take this day on Thursday 6 May 2027 due to polling station duty)"
+  }
+ ],
+ "notes": "The page heading gives Term 3 as 5 January to 26 March 2027, but the term-ends entry is Thursday 25 March with the spring holiday starting Friday 26 March. Four named schools take their May in-service day on 6 May instead of 5 May."
+}

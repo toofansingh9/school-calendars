@@ -1,0 +1,97 @@
+{
+ "slug": "angus",
+ "name": "Angus",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.angus.gov.uk/schools_and_young_people/school_terms_and_holidays",
+ "source_title": "Angus Council – School terms and holidays 2027-28",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-08-17",
+   "end": "2027-10-01"
+  },
+  {
+   "name": "Winter term",
+   "start": "2027-10-18",
+   "end": "2027-12-22"
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-06",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-11",
+    "end": "2028-02-14"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2027-10-04",
+   "end": "2027-10-15"
+  },
+  {
+   "name": "St Andrew's Day holiday",
+   "start": "2027-12-03",
+   "end": "2027-12-03"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-23",
+   "end": "2028-01-05"
+  },
+  {
+   "name": "Mid term holiday",
+   "start": "2028-02-11",
+   "end": "2028-02-14"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May holiday",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-03",
+   "end": "2028-08-14"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2027-12-01",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-12-02",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-10",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-05-29",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Spring holiday includes Easter Monday 17 April 2028. Published on the same council page as 2026-27."
+}

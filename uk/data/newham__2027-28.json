@@ -1,0 +1,69 @@
+{
+ "slug": "newham",
+ "name": "Newham",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.newham.gov.uk/downloads/file/11386/school-term-and-holiday-dates-calendar-2027-2028",
+ "source_title": "Newham Council – School term and holiday dates calendar 2027/2028 (PDF)",
+ "checked": "2026-12-30",
+ "status": "tentative",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Half-term holiday",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "Half-term holiday",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "Half-term holiday",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  }
+ ],
+ "training_days": [],
+ "notes": "The council calls this a proposed framework calendar; governing bodies set each school's actual dates. 5 INSET days are chosen by each school; no summer holiday dates are given."
+}

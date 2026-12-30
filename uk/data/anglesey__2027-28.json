@@ -1,0 +1,74 @@
+{
+ "slug": "anglesey",
+ "name": "Isle of Anglesey",
+ "kind": "local-authority",
+ "parent": "Wales",
+ "year": "2027-28",
+ "source_url": "https://www.gov.wales/approved-school-term-dates-2027-2028",
+ "source_title": "Welsh Government – Approved school term dates 2027 to 2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-22",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-06",
+   "end": "2028-04-07",
+   "half_term": {
+    "start": "2028-02-21",
+    "end": "2028-02-25"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-24",
+   "end": "2028-07-19",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-23",
+   "end": "2028-01-05"
+  },
+  {
+   "name": "February half term",
+   "start": "2028-02-21",
+   "end": "2028-02-25"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-10",
+   "end": "2028-04-21"
+  },
+  {
+   "name": "May half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-20",
+   "end": "2028-08-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "Dates are the Welsh Government harmonised (approved) term dates for all local authorities; individual schools add up to 6 INSET (teacher training) days on top, so check your school's calendar. The Welsh Government entry gives the autumn term start as 1 September 2027 with schools opening for learners on 2 September 2027."
+}

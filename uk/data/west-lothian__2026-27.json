@@ -1,0 +1,111 @@
+{
+ "slug": "west-lothian",
+ "name": "West Lothian",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.westlothian.gov.uk/article/85997/School-Terms-and-Holidays-2026-2027",
+ "source_title": "West Lothian Council – School Terms and Holidays 2026/2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-12",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-19",
+    "end": "2026-10-26"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-01-05",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-08",
+    "end": "2027-02-15"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-04-12",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September holiday",
+   "start": "2026-09-21",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "October holiday",
+   "start": "2026-10-19",
+   "end": "2026-10-23"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "February holiday",
+   "start": "2027-02-08",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Spring Holiday (local, most schools)",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  },
+  {
+   "name": "Bathgate Local Holiday",
+   "start": "2027-06-07",
+   "end": "2027-06-07"
+  },
+  {
+   "name": "Linlithgow Marches",
+   "start": "2027-06-15",
+   "end": "2027-06-15"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-06-28",
+   "end": "2027-08-17"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-10",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2026-08-11",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2026-10-26",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "Pupils off – staff in-service"
+  }
+ ],
+ "notes": "Local holiday: Monday 24 May 2027 for most schools; Bathgate Academy and its feeders, St Mary's Bathgate and St Columba's Blackburn and Murrayfield take Monday 7 June; Linlithgow Academy and its feeders and St Joseph's Linlithgow take Tuesday 15 June (Marches). Summer holiday end taken from the 2027/28 pupils' return."
+}

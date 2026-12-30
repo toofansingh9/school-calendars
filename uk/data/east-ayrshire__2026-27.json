@@ -1,0 +1,109 @@
+{
+ "slug": "east-ayrshire",
+ "name": "East Ayrshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.east-ayrshire.gov.uk/educationandlearning/schoolholidays.aspx",
+ "source_title": "East Ayrshire Council – School holidays 2026 to 2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-19",
+   "end": "2026-10-09",
+   "half_term": {
+    "start": "2026-09-18",
+    "end": "2026-09-21"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2026-10-20",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-01-05",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-12",
+    "end": "2027-02-15"
+   }
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-04-12",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September local holiday",
+   "start": "2026-09-18",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "October holiday",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Christmas and New Year holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "February local holiday",
+   "start": "2027-02-12",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May Day local holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-06-30",
+   "end": "2027-08-13"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-08-18",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-10-19",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-07",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "The council states the September local holiday is subject to change in alignment with Ayr Gold Cup weekend. Term end dates are the last school day before each listed holiday."
+}

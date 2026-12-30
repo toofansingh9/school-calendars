@@ -1,0 +1,109 @@
+{
+ "slug": "east-lothian",
+ "name": "East Lothian",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.eastlothian.gov.uk/children-families-and-education/schools-and-learning/school-term-dates/school-term-dates-2026-2027",
+ "source_title": "East Lothian Council – School term dates 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-12",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-16"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-01-05",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-04-20",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2026-09-11",
+   "end": "2026-09-14"
+  },
+  {
+   "name": "October holiday",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "February holiday",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2027-04-05",
+   "end": "2027-04-19"
+  },
+  {
+   "name": "May Day",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-10",
+   "note": "Staff in-service day 1"
+  },
+  {
+   "date": "2026-08-11",
+   "note": "Staff in-service day 2"
+  },
+  {
+   "date": "2026-10-19",
+   "note": "Staff in-service day 3"
+  },
+  {
+   "date": "2027-02-22",
+   "note": "Staff in-service day 4"
+  },
+  {
+   "date": "2027-02-23",
+   "note": "Additional staff in-service day (added 1 December 2026)"
+  },
+  {
+   "date": "2027-05-24",
+   "note": "Staff in-service day 5"
+  },
+  {
+   "date": "2027-05-25",
+   "note": "Additional staff in-service day (added 1 December 2026)"
+  }
+ ],
+ "notes": "Two additional staff in-service days (23 February and 25 May 2027) were added on 1 December 2026 to support national implementation of the revised curriculum, following a Scottish Government request. Holiday ranges are the school days between the listed break and resume dates."
+}

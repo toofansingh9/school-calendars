@@ -1,0 +1,91 @@
+{
+ "slug": "east-lothian",
+ "name": "East Lothian",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.eastlothian.gov.uk/children-families-and-education/schools-and-learning/school-term-dates/school-term-dates-2027-2028",
+ "source_title": "East Lothian Council – School term dates 2027-2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-08-18",
+   "end": "2027-12-21",
+   "half_term": {
+    "start": "2027-10-18",
+    "end": "2027-10-22"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-04-19",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2027-09-17",
+   "end": "2027-09-20"
+  },
+  {
+   "name": "October holiday",
+   "start": "2027-10-18",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-22",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "February holiday",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-18"
+  },
+  {
+   "name": "May Day",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "Staff in-service day 1"
+  },
+  {
+   "date": "2027-08-17",
+   "note": "Staff in-service day 2"
+  },
+  {
+   "date": "2027-10-25",
+   "note": "Staff in-service day 3"
+  },
+  {
+   "date": "2028-02-21",
+   "note": "Staff in-service day 4"
+  },
+  {
+   "date": "2028-05-22",
+   "note": "Staff in-service day 5"
+  }
+ ],
+ "notes": "Holiday ranges are the school days between the listed break and resume dates. The page says holiday and opening times vary by school."
+}

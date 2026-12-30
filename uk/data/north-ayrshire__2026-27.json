@@ -1,0 +1,15 @@
+{
+ "slug": "north-ayrshire",
+ "name": "North Ayrshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.north-ayrshire.gov.uk/education-and-learning/school-term-dates",
+ "source_title": "North Ayrshire Council – school term dates",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "Council site was unreachable on 2026-12-30 (connection refused / DNS failure after repeated attempts from four different fetch routes), so no dates were read. Also tried /Document-library/print-school-holidays-26-27-all-except-arran.pdf and -arran.pdf."
+}

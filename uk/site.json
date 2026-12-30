@@ -1,0 +1,187 @@
+{
+ "name": "UK Term Dates",
+ "tagline": "School term dates for every council",
+ "lang": "en-GB",
+ "base_url": "https://uk-term-dates.netlify.app",
+ "description": "School term dates, half terms, holidays and INSET days for every UK local authority, taken from each council’s own published calendar.",
+ "hero_h1": "School term dates, council by council",
+ "hero_line": "Half terms, holidays and INSET days, read from each council’s own calendar.",
+ "search_example": "Kent, Glasgow, Cardiff",
+ "check_line": "Every date on this site was read on the council’s own website or PDF, and each page names its source and the day we checked it.",
+ "footer_line": "Term dates for England, Scotland, Wales and Northern Ireland, from the councils that set them.",
+ "fonts": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap",
+ "favicon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><rect width=\"32\" height=\"32\" fill=\"#7a1f5c\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"17\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"5\" fill=\"#fff\"/></svg>",
+ "group_order": [
+  "England",
+  "Scotland",
+  "Wales",
+  "Northern Ireland"
+ ],
+ "vocab": {
+  "region_singular": "local authority",
+  "region_plural": "local authorities",
+  "group_singular": "nation",
+  "authority": "council",
+  "break": "holiday",
+  "training": "INSET day",
+  "year_label": "academic year",
+  "dates_word": "term dates",
+  "sets_training": "schools"
+ },
+ "group_columns": [
+  "october-half-term",
+  "christmas-holidays",
+  "february-half-term",
+  "easter-holidays",
+  "may-half-term",
+  "summer-holidays"
+ ],
+ "topics": [
+  {
+   "slug": "october-half-term",
+   "title": "October half term",
+   "match": [
+    "half term",
+    "half-term",
+    "october",
+    "mid-term",
+    "mid term"
+   ],
+   "months": [
+    10,
+    11
+   ],
+   "lead": "October half term dates for every local authority, sorted by start date."
+  },
+  {
+   "slug": "christmas-holidays",
+   "title": "Christmas holidays",
+   "match": [
+    "christmas",
+    "winter"
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "lead": "Christmas school holiday dates for every local authority."
+  },
+  {
+   "slug": "february-half-term",
+   "title": "February half term",
+   "match": [
+    "half term",
+    "half-term",
+    "february",
+    "mid-term",
+    "mid term"
+   ],
+   "months": [
+    2,
+    3
+   ],
+   "lead": "February half term dates for every local authority, sorted by start date."
+  },
+  {
+   "slug": "easter-holidays",
+   "title": "Easter holidays",
+   "match": [
+    "easter",
+    "spring"
+   ],
+   "months": [
+    3,
+    4
+   ],
+   "lead": "Easter school holiday dates for every local authority."
+  },
+  {
+   "slug": "may-half-term",
+   "title": "May half term",
+   "match": [
+    "half term",
+    "half-term",
+    "may",
+    "whitsun",
+    "mid-term",
+    "mid term"
+   ],
+   "months": [
+    5,
+    6
+   ],
+   "lead": "May half term dates for every local authority, sorted by start date."
+  },
+  {
+   "slug": "summer-holidays",
+   "title": "Summer holidays",
+   "match": [
+    "summer"
+   ],
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "lead": "When the summer holidays start and end in every local authority."
+  },
+  {
+   "slug": "inset-days",
+   "title": "INSET days",
+   "type": "training",
+   "lead": "INSET and training days where the council publishes them. Most councils leave these to schools."
+  },
+  {
+   "slug": "first-day-of-school",
+   "title": "First day of school",
+   "type": "first_day",
+   "lead": "When the school year starts in every local authority, sorted by date."
+  },
+  {
+   "slug": "last-day-of-school",
+   "title": "Last day of school",
+   "type": "last_day",
+   "lead": "When the school year ends in every local authority, sorted by date."
+  }
+ ],
+ "nav": [
+  {
+   "label": "England",
+   "href": "/england/"
+  },
+  {
+   "label": "Scotland",
+   "href": "/scotland/"
+  },
+  {
+   "label": "Wales",
+   "href": "/wales/"
+  },
+  {
+   "label": "Half terms",
+   "href": "/february-half-term/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  }
+ ],
+ "footer_nav": [
+  {
+   "label": "About",
+   "href": "/about/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact/"
+  },
+  {
+   "label": "Privacy",
+   "href": "/privacy/"
+  }
+ ]
+}

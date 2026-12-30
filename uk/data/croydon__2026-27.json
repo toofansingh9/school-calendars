@@ -1,0 +1,74 @@
+{
+ "slug": "croydon",
+ "name": "Croydon",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.croydon.gov.uk/sites/default/files/2025-09/Term-dates-2026-to-2027.pdf",
+ "source_title": "Croydon Council – Term dates 2026 to 2027 (PDF)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-02",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-26",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-12",
+   "end": "2027-07-22",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October Half Term",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas Holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February Half Term",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May Half Term",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer Holidays",
+   "start": "2027-07-23",
+   "end": "2027-08-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "Dates apply to most Croydon local-authority schools; voluntary aided schools and academies may differ. The council's PDF gives 195 school days including 5 INSET days set by each school; summer holiday end is the day before the council's published 2027-28 start."
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "midlothian",
+ "name": "Midlothian",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.midlothian.gov.uk/info/878/schools/2/school_term_dates_and_holidays/2",
+ "source_title": "Midlothian Council – School term dates 2027/28",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-08-18",
+   "end": "2027-12-21",
+   "half_term": {
+    "start": "2027-10-18",
+    "end": "2027-10-22"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-06",
+   "end": "2028-03-30",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2027-09-17",
+   "end": "2027-09-20"
+  },
+  {
+   "name": "October mid-term",
+   "start": "2027-10-18",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-22",
+   "end": "2028-01-05"
+  },
+  {
+   "name": "February mid-term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-03-31",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May Day",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2028-05-22",
+   "end": "2028-05-22"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2027-08-17",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2027-10-25",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2028-01-05",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2028-05-22",
+   "note": "Staff development day (non-pupil)"
+  }
+ ],
+ "notes": "Break-up days are the last day in school: 15 October 2027 (pupils resume 26 October) and 11 February 2028 (resume 21 February). Summer holiday starts 3 July 2028; end not published."
+}

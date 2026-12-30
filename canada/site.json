@@ -1,0 +1,135 @@
+{
+ "name": "Canada School Calendars",
+ "tagline": "School year calendars by province and board",
+ "lang": "en-CA",
+ "base_url": "https://canada-school-calendars.netlify.app",
+ "description": "School year calendars for Canadian provinces and major school boards: first and last day, winter break, March break and PA days, from each board’s own calendar.",
+ "hero_h1": "School calendars, board by board",
+ "hero_line": "First day, last day, breaks and PA days, read from each board’s own calendar.",
+ "search_example": "Toronto, Calgary, Ontario",
+ "check_line": "Every date on this site was read on the province’s or board’s own website or PDF, and each page names its source and the day we checked it.",
+ "footer_line": "School year calendars for every province and the boards that set them.",
+ "fonts": "https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap",
+ "favicon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><rect width=\"32\" height=\"32\" fill=\"#2a4bd7\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"17\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"5\" fill=\"#fff\"/></svg>",
+ "group_order": [
+  "Ontario",
+  "Quebec",
+  "British Columbia",
+  "Alberta",
+  "Manitoba",
+  "Saskatchewan",
+  "Nova Scotia",
+  "New Brunswick",
+  "Newfoundland and Labrador",
+  "Prince Edward Island",
+  "Yukon",
+  "Northwest Territories",
+  "Nunavut"
+ ],
+ "vocab": {
+  "region_singular": "school board",
+  "region_plural": "school boards",
+  "group_singular": "province",
+  "authority": "board",
+  "break": "break",
+  "training": "PA day",
+  "year_label": "school year",
+  "dates_word": "school calendar",
+  "authority_by_kind": {
+   "province": "province",
+   "school-board": "board"
+  },
+  "sets_training": "boards and schools"
+ },
+ "group_columns": [
+  "winter-break",
+  "march-break"
+ ],
+ "topics": [
+  {
+   "slug": "winter-break",
+   "title": "Winter break",
+   "match": [
+    "winter",
+    "christmas"
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "lead": "Winter break dates for every province and board listed."
+  },
+  {
+   "slug": "march-break",
+   "title": "March break",
+   "match": [
+    "march",
+    "spring"
+   ],
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "lead": "March break (spring break) dates for every province and board listed."
+  },
+  {
+   "slug": "pa-days",
+   "title": "PA days",
+   "type": "training",
+   "lead": "Professional activity and PD days as each board publishes them."
+  },
+  {
+   "slug": "first-day-of-school",
+   "title": "First day of school",
+   "type": "first_day",
+   "lead": "When the school year starts in every local authority, sorted by date."
+  },
+  {
+   "slug": "last-day-of-school",
+   "title": "Last day of school",
+   "type": "last_day",
+   "lead": "When the school year ends in every local authority, sorted by date."
+  }
+ ],
+ "nav": [
+  {
+   "label": "Ontario",
+   "href": "/ontario/"
+  },
+  {
+   "label": "Alberta",
+   "href": "/alberta/"
+  },
+  {
+   "label": "British Columbia",
+   "href": "/british-columbia/"
+  },
+  {
+   "label": "March break",
+   "href": "/march-break/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  }
+ ],
+ "footer_nav": [
+  {
+   "label": "About",
+   "href": "/about/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact/"
+  },
+  {
+   "label": "Privacy",
+   "href": "/privacy/"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "northumberland",
+ "name": "Northumberland",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.northumberland.gov.uk/education-skills/schools/school-term-and-holiday-dates",
+ "source_title": "Northumberland County Council – School term and holiday dates",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "Northumberland County Council's term dates page could not be opened on 2026-12-30 (the council site returned 404/geo-block on repeated attempts), so no dates were recorded. Re-check the council page before publishing."
+}

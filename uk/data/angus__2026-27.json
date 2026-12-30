@@ -1,0 +1,101 @@
+{
+ "slug": "angus",
+ "name": "Angus",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.angus.gov.uk/schools_and_young_people/school_terms_and_holidays",
+ "source_title": "Angus Council – School terms and holidays 2026-27",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-08-18",
+   "end": "2026-10-02"
+  },
+  {
+   "name": "Winter term",
+   "start": "2026-10-19",
+   "end": "2026-12-23"
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-07",
+   "end": "2027-03-26",
+   "half_term": {
+    "start": "2027-02-12",
+    "end": "2027-02-15"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-12",
+   "end": "2027-07-01"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2026-10-05",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "St Andrew's Day holiday",
+   "start": "2026-12-04",
+   "end": "2026-12-04"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-24",
+   "end": "2027-01-06"
+  },
+  {
+   "name": "Mid term holiday",
+   "start": "2027-02-12",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2027-03-29",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-02",
+   "end": "2027-08-16"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-12-02",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-11",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-16",
+   "note": "Additional in-service day"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "Additional in-service day (year omitted on the council page)"
+  },
+  {
+   "date": "2027-05-31",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "The council page lists no staff-resume date for August 2026. The 6 May additional in-service day is printed without a year on the page."
+}

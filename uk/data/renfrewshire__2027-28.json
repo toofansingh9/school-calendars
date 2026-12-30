@@ -1,0 +1,101 @@
+{
+ "slug": "renfrewshire",
+ "name": "Renfrewshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.renfrewshire.gov.uk/article/11856/School-term-dates-and-holidays",
+ "source_title": "Renfrewshire Council – School term dates and holidays 2027 to 2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First term",
+   "start": "2027-08-18",
+   "end": "2027-12-22",
+   "half_term": {
+    "start": "2027-10-11",
+    "end": "2027-10-15"
+   }
+  },
+  {
+   "name": "Second term",
+   "start": "2028-01-06",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-16"
+   }
+  },
+  {
+   "name": "Third term",
+   "start": "2028-04-18",
+   "end": "2028-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Local holiday",
+   "start": "2027-09-24",
+   "end": "2027-09-27"
+  },
+  {
+   "name": "October holiday",
+   "start": "2027-10-11",
+   "end": "2027-10-15"
+  },
+  {
+   "name": "St Andrew's Day holiday",
+   "start": "2027-11-30",
+   "end": "2027-11-30"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-23",
+   "end": "2028-01-05"
+  },
+  {
+   "name": "February holiday",
+   "start": "2028-02-14",
+   "end": "2028-02-15"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May holiday",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "Holiday",
+   "start": "2028-05-26",
+   "end": "2028-05-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "In-service day – staff return"
+  },
+  {
+   "date": "2027-08-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-10-18",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-05-25",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Second term end (31 March) is the working day before the published spring holiday; the page gives no separate last-day date. Summer holiday starts 30 June 2028; end date not published."
+}

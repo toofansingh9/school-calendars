@@ -1,0 +1,15 @@
+{
+ "slug": "quebec",
+ "name": "Quebec",
+ "kind": "province",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/I-13.3,%20r.%208",
+ "source_title": "Basic school regulation for preschool, elementary and secondary education (Régime pédagogique), CQLR c. I-13.3, r. 8",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "Quebec publishes no provincial calendar: the Basic school regulation caps the student calendar at 200 days with at least 180 days of educational services, and each centre de services scolaire / school board adopts its own calendar (including the roughly 20 pedagogical days). Use the local school service centre's 2026-2027 calendar."
+}

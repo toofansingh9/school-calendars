@@ -1,0 +1,91 @@
+{
+ "slug": "toronto-catholic-district-school-board",
+ "name": "Toronto Catholic District School Board",
+ "kind": "school-board",
+ "parent": "Ontario",
+ "year": "2026-27",
+ "source_url": "https://www.tcdsb.org/page/school-year-calendar/",
+ "source_title": "TCDSB – School Year Calendar 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "March break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-02",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-09-03",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-01-15",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-06-04",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "PA day"
+  }
+ ],
+ "notes": "Elementary calendar (last day of classes June 29, 2027; school year ends June 30). Secondary PA days differ (Feb 2 and June 29 instead of Jan 15 and June 4); June 1, 2027 is Ontario Day, an instructional day."
+}

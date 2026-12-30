@@ -1,0 +1,91 @@
+{
+ "slug": "waterloo-region-district-school-board",
+ "name": "Waterloo Region District School Board",
+ "kind": "school-board",
+ "parent": "Ontario",
+ "year": "2026-27",
+ "source_url": "https://schools.wrdsb.ca/school-year-information/calendars-and-important-dates/",
+ "source_title": "WRDSB – Calendars and Important Dates 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "March break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-02",
+   "note": "PD day"
+  },
+  {
+   "date": "2026-09-03",
+   "note": "PD day"
+  },
+  {
+   "date": "2026-10-26",
+   "note": "PD day"
+  },
+  {
+   "date": "2027-01-15",
+   "note": "PD day"
+  },
+  {
+   "date": "2027-04-23",
+   "note": "PD day"
+  },
+  {
+   "date": "2027-05-31",
+   "note": "PD day"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "PD day"
+  }
+ ],
+ "notes": "Elementary calendar, approved by the Ministry of Education (board post 25 Mar 2026). Secondary students end June 28 with PD days Feb 3 and June 29 instead of Jan 15 and May 31."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "dumfries-and-galloway",
+ "name": "Dumfries and Galloway",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://new.dumgal.gov.uk/schools-learning/schools/school-term-holiday-dates/2026-2027-school-year",
+ "source_title": "Dumfries and Galloway Council – 2026 to 2027 school year",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "Council pages at new.dumgal.gov.uk and www.dumgal.gov.uk/article/27295 returned HTTP 403 behind a Cloudflare bot check on 2026-12-30 (two attempts each); dates not read. Re-check manually."
+}

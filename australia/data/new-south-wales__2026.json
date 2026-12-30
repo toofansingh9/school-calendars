@@ -1,0 +1,90 @@
+{
+ "slug": "new-south-wales",
+ "name": "New South Wales",
+ "kind": "state",
+ "parent": "",
+ "year": "2026",
+ "source_url": "https://education.nsw.gov.au/schooling/calendars/2026",
+ "source_title": "NSW Department of Education – 2026 term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-02-02",
+   "end": "2026-04-02"
+  },
+  {
+   "name": "Term 2",
+   "start": "2026-04-22",
+   "end": "2026-07-03"
+  },
+  {
+   "name": "Term 3",
+   "start": "2026-07-21",
+   "end": "2026-09-25"
+  },
+  {
+   "name": "Term 4",
+   "start": "2026-10-13",
+   "end": "2026-12-17"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2026-04-07",
+   "end": "2026-04-17"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2026-07-06",
+   "end": "2026-07-17"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2026-09-28",
+   "end": "2026-10-09"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2026-12-18",
+   "end": "2027-01-27"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-01-27",
+   "note": "School development day"
+  },
+  {
+   "date": "2026-01-28",
+   "note": "School development day"
+  },
+  {
+   "date": "2026-01-29",
+   "note": "School development day"
+  },
+  {
+   "date": "2026-01-30",
+   "note": "School development day"
+  },
+  {
+   "date": "2026-04-20",
+   "note": "School development day"
+  },
+  {
+   "date": "2026-04-21",
+   "note": "School development day"
+  },
+  {
+   "date": "2026-07-20",
+   "note": "School development day"
+  },
+  {
+   "date": "2026-10-12",
+   "note": "School development day"
+  }
+ ],
+ "notes": "Eastern division student dates. Western division (far west NSW) starts Term 1 later: Monday 9 February 2026. Some schools near the Victorian and Queensland borders use different dates."
+}

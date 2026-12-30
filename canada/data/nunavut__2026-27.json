@@ -1,0 +1,67 @@
+{
+ "slug": "nunavut",
+ "name": "Nunavut",
+ "kind": "province",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.nunavutlegislation.ca/in/file-download/download/public/7816",
+ "source_title": "Government of Nunavut – Basic School Calendar Order, 2026-2027 (R-009-2024)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Qikiqtaaluk option 1",
+   "start": "2026-08-25",
+   "end": "2027-06-11"
+  },
+  {
+   "name": "Qikiqtaaluk option 2",
+   "start": "2026-09-01",
+   "end": "2027-06-18"
+  },
+  {
+   "name": "Qikiqtaaluk option 3",
+   "start": "2026-09-08",
+   "end": "2027-06-29"
+  },
+  {
+   "name": "Kivalliq and Kitikmeot option 1",
+   "start": "2026-08-18",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Kivalliq and Kitikmeot option 2",
+   "start": "2026-08-25",
+   "end": "2027-06-11"
+  },
+  {
+   "name": "Kivalliq and Kitikmeot option 3",
+   "start": "2026-09-08",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [],
+ "training_days": [
+  {
+   "date": "2027-02-15",
+   "note": "Territorial professional development days"
+  },
+  {
+   "date": "2027-02-16",
+   "note": "Territorial professional development days"
+  },
+  {
+   "date": "2027-02-17",
+   "note": "Territorial professional development days"
+  },
+  {
+   "date": "2027-02-18",
+   "note": "Territorial professional development days"
+  },
+  {
+   "date": "2027-02-19",
+   "note": "Territorial professional development days"
+  }
+ ],
+ "notes": "The Minister sets three basic calendar options per region under s. 83.1 of the Education Act; each District Education Authority chooses an option and publishes its school's detailed calendar, including holidays and breaks."
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "oxfordshire",
+ "name": "Oxfordshire",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://letstalk.oxfordshire.gov.uk/term-dates-consultation-2026-2028",
+ "source_title": "Oxfordshire County Council – Term dates consultation 2026/27 and 2027/28 (draft calendar)",
+ "checked": "2026-12-30",
+ "status": "tentative",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-06",
+   "end": "2027-12-21",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-05",
+   "end": "2028-04-07",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-24",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-22",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "February half term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-10",
+   "end": "2028-04-21"
+  },
+  {
+   "name": "May half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-24",
+   "end": "2028-08-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-09-03",
+   "note": "Proposed INSET day (draft calendar)"
+  }
+ ],
+ "notes": "Dates are from the council's 2027/28 draft calendar marked PROPOSED, with 3 September 2027 shown as the proposed INSET day. The approved calendar on the council's own site could not be reached on 2026-12-30, so check it before publishing."
+}

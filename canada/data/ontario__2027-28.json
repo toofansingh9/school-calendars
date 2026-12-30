@@ -1,0 +1,62 @@
+{
+ "slug": "ontario",
+ "name": "Ontario",
+ "kind": "province",
+ "parent": "",
+ "year": "2027-28",
+ "source_url": "https://www.ontario.ca/page/school-year-calendars",
+ "source_title": "Ontario Ministry of Education – School year calendars",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2027-09-01",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2027-09-06",
+   "end": "2027-09-06"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2027-10-11",
+   "end": "2027-10-11"
+  },
+  {
+   "name": "Christmas break",
+   "start": "2027-12-20",
+   "end": "2028-01-02"
+  },
+  {
+   "name": "Family Day",
+   "start": "2028-02-21",
+   "end": "2028-02-21"
+  },
+  {
+   "name": "Mid-winter break",
+   "start": "2028-03-13",
+   "end": "2028-03-17"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2028-04-14",
+   "end": "2028-04-14"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2028-04-17",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2028-05-22",
+   "end": "2028-05-22"
+  }
+ ],
+ "training_days": [],
+ "notes": "The ministry sets the holidays and a minimum of 194 school days (197 available between 1 September 2027 and 30 June 2028); school boards set their own first/last day and professional activity days and publish their own calendars."
+}

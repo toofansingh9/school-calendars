@@ -1,0 +1,95 @@
+{
+ "slug": "northern-ireland",
+ "name": "Northern Ireland",
+ "kind": "nation",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.education-ni.gov.uk/articles/school-holidays",
+ "source_title": "Department of Education (NI) – School holidays 2026/2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-01",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-29",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-24",
+   "half_term": {
+    "start": "2027-02-11",
+    "end": "2027-02-12"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-05",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "TransformED NI closure day",
+   "start": "2026-09-25",
+   "end": "2026-09-25"
+  },
+  {
+   "name": "Halloween",
+   "start": "2026-10-29",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas and New Year",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "TransformED NI closure day",
+   "start": "2027-01-25",
+   "end": "2027-01-25"
+  },
+  {
+   "name": "Mid-term",
+   "start": "2027-02-11",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "St Patrick's Day",
+   "start": "2027-03-17",
+   "end": "2027-03-17"
+  },
+  {
+   "name": "Easter",
+   "start": "2027-03-25",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "May Day",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "TransformED NI closure day",
+   "start": "2027-05-04",
+   "end": "2027-05-04"
+  },
+  {
+   "name": "Spring Bank Holiday",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-01",
+   "end": "2027-08-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "These are the Department of Education's listed non-operational dates for 2026/27 (schools resume 1 September 2026, summer holiday begins 1 July 2027); term start/end dates are read off those closures. Each school's board of governors sets its own calendar, schools may operate on these dates at their own discretion and add their own staff training and development days, so always check your own school's dates."
+}

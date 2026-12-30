@@ -1,0 +1,90 @@
+{
+ "slug": "new-south-wales",
+ "name": "New South Wales",
+ "kind": "state",
+ "parent": "",
+ "year": "2027",
+ "source_url": "https://education.nsw.gov.au/schooling/calendars/2027",
+ "source_title": "NSW Department of Education – 2027 term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-02-03",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-04-29",
+   "end": "2027-07-02"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-07-20",
+   "end": "2027-09-24"
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-10-11",
+   "end": "2027-12-17"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-04-12",
+   "end": "2027-04-23"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-07-05",
+   "end": "2027-07-16"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-09-27",
+   "end": "2027-10-08"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-12-21",
+   "end": "2028-01-28"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-01-28",
+   "note": "School development day"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "School development day"
+  },
+  {
+   "date": "2027-02-01",
+   "note": "School development day"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "School development day"
+  },
+  {
+   "date": "2027-04-27",
+   "note": "School development day"
+  },
+  {
+   "date": "2027-04-28",
+   "note": "School development day"
+  },
+  {
+   "date": "2027-07-19",
+   "note": "School development day"
+  },
+  {
+   "date": "2027-12-20",
+   "note": "School development day"
+  }
+ ],
+ "notes": "Eastern division student dates. Western division (far west NSW) starts Term 1 later: Wednesday 10 February 2027. Some schools near the Victorian and Queensland borders use different dates."
+}

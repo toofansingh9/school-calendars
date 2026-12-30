@@ -1,0 +1,15 @@
+{
+ "slug": "wiltshire",
+ "name": "Wiltshire",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.wiltshire.gov.uk/schools-learning-term-dates",
+ "source_title": "Wiltshire Council – Term dates",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "The council's term dates page returned HTTP 403 behind a Cloudflare human-verification check on 2026-12-30, so no dates could be read. Wiltshire's cabinet approved a 195-day 2026/27 calendar in March 2025; re-check the page manually."
+}

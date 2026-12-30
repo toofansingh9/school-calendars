@@ -1,0 +1,132 @@
+{
+ "slug": "calgary-board-of-education",
+ "name": "Calgary Board of Education",
+ "kind": "school-board",
+ "parent": "Alberta",
+ "year": "2027-28",
+ "source_url": "https://www.cbe.ab.ca/documents/2027-2028-Instructional-Calendar.pdf",
+ "source_title": "CBE – 2027-2028 Instructional Calendar (Approved Nov. 10, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2027-08-31",
+   "end": "2028-06-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2027-09-06",
+   "end": "2027-09-06"
+  },
+  {
+   "name": "National Day for Truth and Reconciliation",
+   "start": "2027-09-30",
+   "end": "2027-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2027-10-11",
+   "end": "2027-10-11"
+  },
+  {
+   "name": "Fall Break (includes Remembrance Day)",
+   "start": "2027-11-11",
+   "end": "2027-11-15"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "Family Day",
+   "start": "2028-02-21",
+   "end": "2028-02-21"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2028-03-27",
+   "end": "2028-03-31"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2028-04-14",
+   "end": "2028-04-14"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2028-05-22",
+   "end": "2028-05-22"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-26",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-08-27",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-08-30",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-09-17",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-10-01",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-10-18",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2027-11-26",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2028-01-31",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2028-02-17",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2028-02-18",
+   "note": "Teachers' Convention"
+  },
+  {
+   "date": "2028-03-10",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2028-03-24",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2028-04-28",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2028-05-19",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2028-06-29",
+   "note": "Non-instruction day"
+  },
+  {
+   "date": "2028-06-30",
+   "note": "Non-instruction day"
+  }
+ ],
+ "notes": "Regular instructional calendar approved Nov. 10, 2026 (181 instructional days); the Oct 18, 2027 non-instruction day is for the provincial election. June 28, 2028 is a system-wide early dismissal day."
+}

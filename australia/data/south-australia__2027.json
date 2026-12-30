@@ -1,0 +1,57 @@
+{
+ "slug": "south-australia",
+ "name": "South Australia",
+ "kind": "state",
+ "parent": "",
+ "year": "2027",
+ "source_url": "https://www.education.sa.gov.au/parents-and-families/term-dates-south-australian-state-schools",
+ "source_title": "SA Department for Education – Term dates for South Australian state schools",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-01-27",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-04-26",
+   "end": "2027-07-02"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-07-19",
+   "end": "2027-09-24"
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-10-11",
+   "end": "2027-12-10"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-04-10",
+   "end": "2027-04-25"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-07-03",
+   "end": "2027-07-18"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-09-25",
+   "end": "2027-10-10"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-12-11",
+   "end": "2028-01-30"
+  }
+ ],
+ "training_days": [],
+ "notes": "State schools; Catholic and independent schools may use different dates. Pupil-free days are set by each school."
+}

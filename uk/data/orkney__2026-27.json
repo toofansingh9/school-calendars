@@ -1,0 +1,92 @@
+{
+ "slug": "orkney",
+ "name": "Orkney Islands",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.orkney.gov.uk/our-services/education-and-learning/schools/about-our-schools/term-holiday-and-closure-dates",
+ "source_title": "Orkney Islands Council – Term, holiday and closure dates 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-18",
+   "end": "2026-10-09"
+  },
+  {
+   "name": "Term 2",
+   "start": "2026-10-28",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-01-05",
+   "end": "2027-03-26",
+   "half_term": {
+    "start": "2027-02-11",
+    "end": "2027-02-16"
+   }
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-04-12",
+   "end": "2027-07-02"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October holidays",
+   "start": "2026-10-12",
+   "end": "2026-10-27"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "February closure",
+   "start": "2027-02-11",
+   "end": "2027-02-16"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-03-29",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May Day holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-10-26",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-10-27",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-31",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Dates are inclusive as published by Orkney Islands Council. Summer holiday end date is not given on the 2026-27 page; the 2027-2030 calendar is published only as a calendar grid, so no 2027-28 file was written."
+}

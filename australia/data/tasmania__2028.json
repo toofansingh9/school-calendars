@@ -1,0 +1,52 @@
+{
+ "slug": "tasmania",
+ "name": "Tasmania",
+ "kind": "state",
+ "parent": "",
+ "year": "2028",
+ "source_url": "https://www.decyp.tas.gov.au/learning/term-dates/",
+ "source_title": "Tasmanian Department for Education, Children and Young People – School terms and holidays",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2028-02-10",
+   "end": "2028-04-13"
+  },
+  {
+   "name": "Term 2",
+   "start": "2028-05-03",
+   "end": "2028-07-07"
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-07-24",
+   "end": "2028-09-29"
+  },
+  {
+   "name": "Term 4",
+   "start": "2028-10-16",
+   "end": "2028-12-21"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2028-04-14",
+   "end": "2028-05-02"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2028-07-08",
+   "end": "2028-07-23"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2028-09-30",
+   "end": "2028-10-15"
+  }
+ ],
+ "training_days": [],
+ "notes": "Government school and college student dates; teachers start Monday 7 February. Professional learning days for 2028 are not yet published."
+}

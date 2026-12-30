@@ -1,0 +1,74 @@
+{
+ "slug": "luton",
+ "name": "Luton",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.luton.gov.uk/sites/default/files/2026-08/school-term-holiday-and-other-closure-dates-2027-to-2028.pdf",
+ "source_title": "Luton Borough Council – Academic Calendar for Community Schools 2027/28 (PDF)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Half term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "Half term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holidays",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "Half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2028-07-24",
+   "end": "2028-08-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "Calendar for community schools approved by the council's Executive on 20 July 2026; dates read from the shaded school-holiday grid, which has no text labels. Academies and other non-community schools set their own dates."
+}

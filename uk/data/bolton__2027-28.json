@@ -1,0 +1,74 @@
+{
+ "slug": "bolton",
+ "name": "Bolton",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.bolton.gov.uk/downloads/file/7254/school-term-dates-2027-2028",
+ "source_title": "Bolton Council – School Term Dates 2027-2028 (DOCX)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-06",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-21",
+    "end": "2028-02-25"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "February half term",
+   "start": "2028-02-21",
+   "end": "2028-02-25"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-24",
+   "end": "2028-09-03"
+  }
+ ],
+ "training_days": [],
+ "notes": "Council holiday pattern for community and voluntary controlled schools; individual schools may vary slightly. Five INSET days are allocated by each school and the next academic year starts Monday 4 September 2028."
+}

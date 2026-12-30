@@ -1,0 +1,96 @@
+{
+ "slug": "glasgow",
+ "name": "Glasgow City",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.glasgow.gov.uk/article/4276/School-Term-Dates",
+ "source_title": "Glasgow City Council – School Term Dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-08-18",
+   "end": "2027-12-21",
+   "half_term": {
+    "start": "2027-10-11",
+    "end": "2027-10-15"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-15"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-04-18",
+   "end": "2028-06-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend",
+   "start": "2027-09-24",
+   "end": "2027-09-27"
+  },
+  {
+   "name": "October week",
+   "start": "2027-10-11",
+   "end": "2027-10-15"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-22",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "February mid-term",
+   "start": "2028-02-14",
+   "end": "2028-02-15"
+  },
+  {
+   "name": "Spring break (Easter)",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May holiday",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "May weekend",
+   "start": "2028-05-26",
+   "end": "2028-05-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "In-service (teachers return)"
+  },
+  {
+   "date": "2027-08-17",
+   "note": "In-service"
+  },
+  {
+   "date": "2027-10-08",
+   "note": "In-service"
+  },
+  {
+   "date": "2028-02-16",
+   "note": "In-service"
+  },
+  {
+   "date": "2028-05-25",
+   "note": "In-service"
+  }
+ ],
+ "notes": "Schools close at 2.30pm on 21 December 2027 and 31 March 2028, and at 1.00pm on 28 June 2028. Teachers' proposed return for 2028-29 is 14 August 2028; no summer holiday end recorded."
+}

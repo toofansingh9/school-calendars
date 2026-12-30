@@ -1,0 +1,15 @@
+{
+ "slug": "doncaster",
+ "name": "Doncaster",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.doncaster.gov.uk/services/schools/school-holidays-and-term-dates",
+ "source_title": "City of Doncaster Council – School holidays and term dates",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "The council's term-dates page returned HTTP 403 and a Cloudflare bot check on 2026-12-30, so no dates could be read from the official source. Re-check the page manually."
+}

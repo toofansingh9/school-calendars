@@ -1,0 +1,91 @@
+{
+ "slug": "hamilton-wentworth-district-school-board",
+ "name": "Hamilton-Wentworth District School Board",
+ "kind": "school-board",
+ "parent": "Ontario",
+ "year": "2026-27",
+ "source_url": "https://www.hwdsb.on.ca/school-year-calendar",
+ "source_title": "HWDSB – Elementary 2026-27 Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "March break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-02",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-09-03",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-10-26",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-11-27",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-06-04",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-06-30",
+   "note": "PA day"
+  }
+ ],
+ "notes": "Elementary calendar PDF; the board says the Ministry approved the 2026-27 calendars on March 1, 2026. Secondary calendar differs (exam periods Jan 25-29 and June 21-25, 2027); June 1, 2027 is Ontario Day, a regular school day."
+}

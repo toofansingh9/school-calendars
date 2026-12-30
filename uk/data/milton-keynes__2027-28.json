@@ -1,0 +1,69 @@
+{
+ "slug": "milton-keynes",
+ "name": "Milton Keynes",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.milton-keynes.gov.uk/schools-and-lifelong-learning/information-parents/school-term-dates-september-2026-july-2028",
+ "source_title": "Milton Keynes City Council – School term dates September 2026 to July 2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn half term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas break",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "Spring half term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter break",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "Summer half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  }
+ ],
+ "training_days": [],
+ "notes": "Dates are the days community and voluntary controlled schools are open to pupils; schools allocate five training days within them. The summer break starts Monday 24 July 2028; voluntary aided, foundation and academy schools may differ."
+}

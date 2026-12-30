@@ -1,0 +1,15 @@
+{
+ "slug": "southampton",
+ "name": "Southampton",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.southampton.gov.uk/schools-learning/school-information/school-term-dates/school-year-calendar-2026-27/",
+ "source_title": "Southampton City Council – School year calendar 2026-2027",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "The council's term-dates page served only an Imperva CAPTCHA page on 2026-12-30, so no dates could be read from the official source. Re-check the page manually."
+}

@@ -1,0 +1,57 @@
+{
+ "slug": "new-south-wales",
+ "name": "New South Wales",
+ "kind": "state",
+ "parent": "",
+ "year": "2028",
+ "source_url": "https://education.nsw.gov.au/schooling/calendars/future-and-past-nsw-term-and-vacation-dates",
+ "source_title": "NSW Department of Education – Future and past NSW term dates and school holidays",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2028-01-31",
+   "end": "2028-04-07"
+  },
+  {
+   "name": "Term 2",
+   "start": "2028-04-24",
+   "end": "2028-07-07"
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-07-24",
+   "end": "2028-09-29"
+  },
+  {
+   "name": "Term 4",
+   "start": "2028-10-16",
+   "end": "2028-12-21"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2028-04-10",
+   "end": "2028-04-21"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2028-07-10",
+   "end": "2028-07-21"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2028-10-03",
+   "end": "2028-10-13"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2028-12-22",
+   "end": "2029-01-25"
+  }
+ ],
+ "training_days": [],
+ "notes": "Eastern division. Term starts are the published term dates; school development days (students do not attend) for 2028 are not yet listed, so the student start may be later. Western division Term 1 starts Monday 7 February 2028."
+}

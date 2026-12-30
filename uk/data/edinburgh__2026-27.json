@@ -1,0 +1,98 @@
+{
+ "slug": "edinburgh",
+ "name": "City of Edinburgh",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.edinburgh.gov.uk/schools/term-dates",
+ "source_title": "City of Edinburgh Council – School term dates 2026/27",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-08-12",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-19"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-06",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-20",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2026-09-14",
+   "end": "2026-09-14"
+  },
+  {
+   "name": "Mid term break",
+   "start": "2026-10-12",
+   "end": "2026-10-19"
+  },
+  {
+   "name": "Winter holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-05"
+  },
+  {
+   "name": "Mid term break",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2027-04-05",
+   "end": "2027-04-19"
+  },
+  {
+   "name": "May Day",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-02-24",
+   "note": "Staff in-service day"
+  },
+  {
+   "date": "2027-05-04",
+   "note": "Staff only day"
+  },
+  {
+   "date": "2027-05-25",
+   "note": "Staff in-service day"
+  }
+ ],
+ "notes": "The council page lists no August in-service days. The 24 February 2027 staff in-service day falls in the week after the February mid-term break."
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "leicester",
+ "name": "Leicester",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.leicester.gov.uk/schools-and-learning/school-and-colleges/term-dates",
+ "source_title": "Leicester City Council – Term dates 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-08-24",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-19",
+    "end": "2026-10-23"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-19",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-05",
+   "end": "2027-07-09",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2026-10-19",
+   "end": "2026-10-23"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February half term",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "May half term",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-12",
+   "end": "2027-08-30"
+  }
+ ],
+ "training_days": [],
+ "notes": "Leicester City Council's dates apply to all maintained and voluntary controlled schools in the city; academies and free schools can set their own. Schools open on Monday 24 August 2026 and are closed for the bank holidays on 31 August 2026 and 3 May 2027; each school chooses five INSET days."
+}

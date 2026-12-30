@@ -1,0 +1,106 @@
+{
+ "slug": "west-lothian",
+ "name": "West Lothian",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.westlothian.gov.uk/article/89271/School-Terms-and-Holidays-2027-2028",
+ "source_title": "West Lothian Council – School Terms and Holidays 2027/2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-08-18",
+   "end": "2027-12-21",
+   "half_term": {
+    "start": "2027-10-18",
+    "end": "2027-10-25"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-21"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-04-18",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September holiday",
+   "start": "2027-09-17",
+   "end": "2027-09-20"
+  },
+  {
+   "name": "October holiday",
+   "start": "2027-10-18",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-22",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "February holiday",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May holiday",
+   "start": "2028-04-28",
+   "end": "2028-05-02"
+  },
+  {
+   "name": "Spring Holiday (local, most schools)",
+   "start": "2028-05-22",
+   "end": "2028-05-22"
+  },
+  {
+   "name": "Bathgate Local Holiday",
+   "start": "2028-06-05",
+   "end": "2028-06-05"
+  },
+  {
+   "name": "Linlithgow Marches",
+   "start": "2028-06-13",
+   "end": "2028-06-13"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2027-08-17",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2027-10-25",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2028-02-21",
+   "note": "Staff resume"
+  },
+  {
+   "date": "2028-05-02",
+   "note": "Staff resume"
+  }
+ ],
+ "notes": "Local holiday: Monday 22 May 2028 for most schools; Bathgate group Monday 5 June; Linlithgow group Tuesday 13 June (Marches). Pupils break Friday 28 April for the May holiday and resume Wednesday 3 May; summer 2028 holiday end not published."
+}

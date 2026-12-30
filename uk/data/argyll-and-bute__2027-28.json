@@ -1,0 +1,91 @@
+{
+ "slug": "argyll-and-bute",
+ "name": "Argyll and Bute",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.argyll-bute.gov.uk/education-and-learning/schools/school-holidays-2027-2028",
+ "source_title": "Argyll and Bute Council – School holidays 2027-2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-08-16",
+   "end": "2027-10-08"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-10-25",
+   "end": "2027-12-22"
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-07",
+    "end": "2028-02-11"
+   }
+  },
+  {
+   "name": "Term 4",
+   "start": "2028-04-18",
+   "end": "2028-06-29",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-05-29"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October holiday",
+   "start": "2027-10-11",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-23",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "February holiday",
+   "start": "2028-02-07",
+   "end": "2028-02-11"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May holiday",
+   "start": "2028-05-29",
+   "end": "2028-05-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-12",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-08-13",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-11-22",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-14",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-05-26",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "The council publishes last-day-before-break and reopening dates; holiday ranges here are the school days between them. Dates were set by the council for 2026-2029."
+}

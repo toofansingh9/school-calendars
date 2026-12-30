@@ -1,0 +1,19 @@
+/* Hallmark · shape: Index-First · genre: modern-minimal · theme: Terrazzo (deal 3/3) · job: look up · draw: australia-school-term-dates-1335·eb606a4c·2026-12-30·r0
+ * hero: Settled · nav: edge-aligned wordmark and links · footer: mast over links · imagery: none, the term table is the page · signature: each state's four terms on a white plate with the hard offset shadow, rust on every holiday block
+ * axes: light/geometric-sans/warm · posture: restrained · contrast: pass · fold: pass · terrazzo: off-white · v2.0.0 */
+/* Hallmark · pre-emit critique: P3 H4 E4 S3 R4 V3 · weakest: P, eight states is a thin index: the per-state plates and the holiday topic pages carry the depth */
+/* Hallmark · waive 44c · the hero is a page head over a data sheet · a reference page opens on its tables, not on a visual */
+/* Hallmark · waive 79 · the page head is short on purpose · the date cards follow at once, nothing to grow */
+/* Hallmark · waive 77 · every section is a table or a card row of dates · the dates are the mass, a taller object would be padding */
+/* Hallmark · dismissed 58 · the holiday and term tables are data rows, counted as copy · a reader scans one row at a time */
+@import url("./tokens.css");
+@import url("./base.css");
+@import url("./site.css");
+.cards { gap: var(--space-lg); }
+.card, .well, .month { background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-md); }
+.card strong { color: var(--color-accent); }
+.months { gap: var(--space-xl); }
+.search input { border-radius: 0; background: var(--color-plate); }
+.days span { border-radius: 0; }
+.days .term, .legend .term { background: var(--color-paper-2); outline: none; }
+.note { background: var(--color-accent-soft); }

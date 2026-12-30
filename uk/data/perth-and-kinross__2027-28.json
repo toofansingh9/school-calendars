@@ -1,0 +1,87 @@
+{
+ "slug": "perth-and-kinross",
+ "name": "Perth and Kinross",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.pkc.gov.uk/schoolholiday",
+ "source_title": "Perth & Kinross Council – School term and holiday dates 2027/2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-08-18",
+   "end": "2027-10-08"
+  },
+  {
+   "name": "Winter term",
+   "start": "2027-10-25",
+   "end": "2027-12-21"
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2027-10-11",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-22",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "Mid-term holiday",
+   "start": "2028-02-15",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-01",
+   "end": "2028-08-15"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-08-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-11-12",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-14",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-05-26",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Mid-term holiday is four days (15-18 Feb) preceded by an in-service day on 14 Feb. Summer holiday end taken from the 2028/29 term start on the same page."
+}

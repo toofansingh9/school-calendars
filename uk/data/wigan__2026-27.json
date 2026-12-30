@@ -1,0 +1,15 @@
+{
+ "slug": "wigan",
+ "name": "Wigan",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.wigan.gov.uk/Resident/Education/Schools/School-Term-Dates.aspx",
+ "source_title": "Wigan Council – School term dates",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "The council's term-dates page returned HTTP 403 and a Cloudflare block page on 2026-12-30, so no dates could be read from the official source. Re-check the page manually."
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "peel-district-school-board",
+ "name": "Peel District School Board",
+ "kind": "school-board",
+ "parent": "Ontario",
+ "year": "2026-27",
+ "source_url": "https://www.peelschools.org/documents/2bb827ca-520e-4fc4-ae63-a06531cbb1e1/SYC_2026-2027_Regular-Elementary-and-Secondary-chart.pdf",
+ "source_title": "PDSB – Regular School Year Calendar 2026-2027 (Approved by Ministry)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "March break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-02",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-09-03",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-10-26",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-11-27",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-01-18",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-06-14",
+   "note": "PA day"
+  }
+ ],
+ "notes": "Regular calendar, elementary PA days; the board calls March 15-19 'Spring Break'. Secondary PA days are Sept 2-3, Oct 26, Feb 3, Feb 12 and June 29-30; three schools follow a separate balanced calendar."
+}

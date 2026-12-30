@@ -1,0 +1,15 @@
+{
+ "slug": "new-brunswick",
+ "name": "New Brunswick",
+ "kind": "province",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.gnb.ca/en/topic/education-training/k-12/school/calendar.html",
+ "source_title": "Government of New Brunswick – School calendar (Education and Early Childhood Development)",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "New Brunswick publishes one provincial school calendar per year on this page, with district variations shown by the school districts; the page was behind a bot-verification wall on the check date so no 2026-27 dates could be read."
+}

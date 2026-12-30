@@ -1,0 +1,74 @@
+{
+ "slug": "flintshire",
+ "name": "Flintshire",
+ "kind": "local-authority",
+ "parent": "Wales",
+ "year": "2026-27",
+ "source_url": "https://www.gov.wales/approved-school-term-dates-2026-2027-html",
+ "source_title": "Welsh Government – Approved school term dates 2026 to 2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-01",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-26",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-19",
+   "half_term": {
+    "start": "2027-02-08",
+    "end": "2027-02-12"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-05",
+   "end": "2027-07-20",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February half term",
+   "start": "2027-02-08",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "May half term",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-21",
+   "end": "2027-08-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "Dates are the Welsh Government harmonised (approved) term dates for all local authorities; individual schools add up to 6 INSET (teacher training) days on top, so check your school's calendar."
+}

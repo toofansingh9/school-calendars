@@ -1,0 +1,96 @@
+{
+ "slug": "south-ayrshire",
+ "name": "South Ayrshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.south-ayrshire.gov.uk/school-holidays",
+ "source_title": "South Ayrshire Council – School and Early Years Centre term dates 2027-2028",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First term",
+   "start": "2027-08-16",
+   "end": "2027-12-22",
+   "half_term": {
+    "start": "2027-10-11",
+    "end": "2027-10-22"
+   }
+  },
+  {
+   "name": "Second term",
+   "start": "2028-01-06",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-17",
+    "end": "2028-02-21"
+   }
+  },
+  {
+   "name": "Third term",
+   "start": "2028-04-18",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend",
+   "start": "2027-09-17",
+   "end": "2027-09-20"
+  },
+  {
+   "name": "October holiday",
+   "start": "2027-10-11",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-23",
+   "end": "2028-01-05"
+  },
+  {
+   "name": "February mid-term",
+   "start": "2028-02-18",
+   "end": "2028-02-21"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May Day",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2028-05-29",
+   "end": "2028-05-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-12",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-08-13",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-11-19",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-05-30",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Term end dates are the last pupil day before each published closure. Summer 2028 holiday end is not published."
+}

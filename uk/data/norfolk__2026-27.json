@@ -1,0 +1,15 @@
+{
+ "slug": "norfolk",
+ "name": "Norfolk",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.norfolk.gov.uk/article/38151/School-term-dates-and-school-holidays",
+ "source_title": "Norfolk County Council – School term dates and school holidays",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "The council's term dates page returned HTTP 403 behind a bot-verification wall on 30 December 2026, so no dates could be read. Re-check the source page manually."
+}

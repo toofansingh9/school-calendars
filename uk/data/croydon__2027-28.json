@@ -1,0 +1,69 @@
+{
+ "slug": "croydon",
+ "name": "Croydon",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.croydon.gov.uk/sites/default/files/2026-07/2027_28-term-dates.pdf",
+ "source_title": "Croydon Council – Term Dates 2027/28 (PDF)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October Half Term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas Holiday",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "February Half Term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May Half Term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  }
+ ],
+ "training_days": [],
+ "notes": "Dates apply to most Croydon local-authority schools; academies and voluntary aided schools may differ. 195 school days including 5 INSET days set by each school; the PDF gives no summer holiday dates."
+}

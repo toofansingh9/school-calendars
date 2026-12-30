@@ -1,0 +1,100 @@
+{
+ "slug": "highland",
+ "name": "Highland",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.highland.gov.uk/schools/school-term-dates/2",
+ "source_title": "Highland Council – School term dates 2026/2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-17",
+   "end": "2026-10-09"
+  },
+  {
+   "name": "Term 2",
+   "start": "2026-10-26",
+   "end": "2026-12-22"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-01-06",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-16"
+   }
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-04-12",
+   "end": "2027-07-01"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October holiday",
+   "start": "2026-10-12",
+   "end": "2026-10-23"
+  },
+  {
+   "name": "Christmas and New Year holiday",
+   "start": "2026-12-23",
+   "end": "2027-01-05"
+  },
+  {
+   "name": "February break",
+   "start": "2027-02-15",
+   "end": "2027-02-16"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May Day",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-02",
+   "end": "2027-08-17"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-08-18",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-09-14",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-04-12",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-04-13",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Term start dates are as the council lists them and include in-service days (17-18 August, 12-13 April), so pupils return after those. Summer holiday end taken from the council's 2027/2028 page (Term 1 starts 18 August 2027)."
+}

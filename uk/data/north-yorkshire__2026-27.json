@@ -1,0 +1,87 @@
+{
+ "slug": "north-yorkshire",
+ "name": "North Yorkshire",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.northyorks.gov.uk/education-and-learning/education-and-learning/school-term-and-holiday-dates",
+ "source_title": "North Yorkshire Council – School term and holiday dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-07",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-26",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-19",
+   "half_term": {
+    "start": "2027-02-08",
+    "end": "2027-02-12"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-05",
+   "end": "2027-07-26",
+   "half_term": {
+    "start": "2027-06-01",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February half term",
+   "start": "2027-02-08",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Easter break",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Late May half term",
+   "start": "2027-06-01",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-27",
+   "end": "2027-09-05"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-23",
+   "note": "Council-set training day"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Council-set training day"
+  },
+  {
+   "date": "2027-07-26",
+   "note": "Council-set training day"
+  }
+ ],
+ "notes": "Dates are for community and voluntary controlled schools; academy, voluntary aided and foundation schools set their own. The council sets three training days and each school sets two more; Monday 31 May 2027 is a bank holiday before the late May half term."
+}

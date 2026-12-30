@@ -1,0 +1,87 @@
+{
+ "slug": "moray",
+ "name": "Moray",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "http://www.moray.gov.uk/moray_standard/page_55829.html",
+ "source_title": "Moray Council – School Term Dates and Holidays",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-08-18",
+   "end": "2027-10-08"
+  },
+  {
+   "name": "Winter term",
+   "start": "2027-10-25",
+   "end": "2027-12-21"
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-11",
+    "end": "2028-02-14"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-17",
+   "end": "2028-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2027-10-11",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-22",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "Mid-term holiday",
+   "start": "2028-02-11",
+   "end": "2028-02-14"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-14"
+  },
+  {
+   "name": "May Day",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "In-service closure"
+  },
+  {
+   "date": "2027-08-17",
+   "note": "In-service closure"
+  },
+  {
+   "date": "2027-11-08",
+   "note": "In-service closure"
+  },
+  {
+   "date": "2027-11-09",
+   "note": "In-service closure"
+  },
+  {
+   "date": "2028-02-10",
+   "note": "In-service closure"
+  }
+ ],
+ "notes": "One further occasional day holiday per school group is still to be agreed. Summer holiday starts 30 June 2028; end not published."
+}

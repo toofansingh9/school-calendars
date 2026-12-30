@@ -1,0 +1,91 @@
+{
+ "slug": "ottawa-carleton-district-school-board",
+ "name": "Ottawa-Carleton District School Board",
+ "kind": "school-board",
+ "parent": "Ontario",
+ "year": "2026-27",
+ "source_url": "https://www.ocdsb.ca/news-events/news/post/2026-2027-calendar",
+ "source_title": "OCDSB – 2026-2027 School Year Calendar (Ministry approved)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-01",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Family Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "March break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-31",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-10-02",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "PA day"
+  },
+  {
+   "date": "2026-11-23",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-04-16",
+   "note": "PA day"
+  },
+  {
+   "date": "2027-06-04",
+   "note": "PA day"
+  }
+ ],
+ "notes": "Elementary calendar; statutory holiday dates read from the board's elementary calendar PDF (ocdsb.ca/download/556470). Secondary students end June 23 with PA days June 24-25 and no Nov 20 PA day."
+}

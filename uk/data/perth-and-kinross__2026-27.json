@@ -1,0 +1,100 @@
+{
+ "slug": "perth-and-kinross",
+ "name": "Perth and Kinross",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.pkc.gov.uk/schoolholiday",
+ "source_title": "Perth & Kinross Council – School term and holiday dates 2026/2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-08-18",
+   "end": "2026-10-09"
+  },
+  {
+   "name": "Winter term",
+   "start": "2026-10-26",
+   "end": "2026-12-23"
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-07",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-09",
+    "end": "2027-02-12"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-13",
+   "end": "2027-07-01"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2026-10-12",
+   "end": "2026-10-23"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-24",
+   "end": "2027-01-06"
+  },
+  {
+   "name": "Occasional holidays",
+   "start": "2027-02-11",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May Day holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-02",
+   "end": "2027-08-17"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-17",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-11-12",
+   "note": "In-service day"
+  },
+  {
+   "date": "2026-11-13",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-09",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-10",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-04-12",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-28",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "February half term combines two in-service days (9-10 Feb) and two occasional holidays (11-12 Feb). Summer holiday end taken from the 2027/28 term start on the same page."
+}

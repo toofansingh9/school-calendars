@@ -1,0 +1,15 @@
+{
+ "slug": "essex",
+ "name": "Essex",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.essex.gov.uk/school-terms-and-holidays",
+ "source_title": "Essex County Council – School terms and holidays",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "The council page and its 2026-27 PDF returned HTTP 403 (CloudFront/AWS WAF block) on every attempt on 30 Dec 2026, so no dates were recorded. Re-check the page manually."
+}

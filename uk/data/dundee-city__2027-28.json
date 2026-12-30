@@ -1,0 +1,92 @@
+{
+ "slug": "dundee-city",
+ "name": "Dundee City",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.dundeecity.gov.uk/service-area/children-and-families-service/education/school-term-dates",
+ "source_title": "Dundee City Council – School Term Dates 2027-28",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-08-17",
+   "end": "2027-10-08"
+  },
+  {
+   "name": "Winter term",
+   "start": "2027-10-25",
+   "end": "2027-12-22"
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-06",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-11",
+    "end": "2028-02-14"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-17",
+   "end": "2028-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2027-10-11",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-23",
+   "end": "2028-01-05"
+  },
+  {
+   "name": "Mid-term holiday",
+   "start": "2028-02-11",
+   "end": "2028-02-14"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-14"
+  },
+  {
+   "name": "May Day holiday",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "Victoria Day holiday",
+   "start": "2028-05-29",
+   "end": "2028-05-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "Staff resume, INSET day"
+  },
+  {
+   "date": "2027-11-11",
+   "note": "INSET day"
+  },
+  {
+   "date": "2027-11-12",
+   "note": "INSET day"
+  },
+  {
+   "date": "2028-02-15",
+   "note": "INSET day"
+  },
+  {
+   "date": "2028-05-26",
+   "note": "INSET day"
+  }
+ ],
+ "notes": "Published on the same council page as 2026-27."
+}

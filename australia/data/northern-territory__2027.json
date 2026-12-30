@@ -1,0 +1,57 @@
+{
+ "slug": "northern-territory",
+ "name": "Northern Territory",
+ "kind": "state",
+ "parent": "",
+ "year": "2027",
+ "source_url": "https://nt.gov.au/learning/primary-and-secondary-students/school-term-dates-in-nt",
+ "source_title": "Northern Territory Government – School term and holiday dates in NT",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-01-27",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-04-13",
+   "end": "2027-06-18"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-07-13",
+   "end": "2027-09-17"
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-10-05",
+   "end": "2027-12-09"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-04-03",
+   "end": "2027-04-12"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-06-19",
+   "end": "2027-07-12"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-09-18",
+   "end": "2027-10-04"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-12-10",
+   "end": "2028-01-24"
+  }
+ ],
+ "training_days": [],
+ "notes": "Government school student dates; teachers start 1-2 days before each term and finish the day after Term 4. Gunbalanya School runs a flexible school year; non-government schools may differ. Term-break dates are derived from the gaps between the published term dates; the department page lists term dates only."
+}

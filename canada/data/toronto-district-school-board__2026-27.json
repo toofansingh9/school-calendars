@@ -1,0 +1,15 @@
+{
+ "slug": "toronto-district-school-board",
+ "name": "Toronto District School Board",
+ "kind": "school-board",
+ "parent": "Ontario",
+ "year": "2026-27",
+ "source_url": "https://www.tdsb.on.ca/About-Us/School-Year-Calendar",
+ "source_title": "TDSB – School Year Calendar 2026-2027",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "tdsb.on.ca returned a Cloudflare block on every attempt (3 tries, 2026-12-30), so no dates could be read from the official page; the board has published a 2026-27 calendar at this URL."
+}

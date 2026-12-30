@@ -1,0 +1,57 @@
+{
+ "slug": "victoria",
+ "name": "Victoria",
+ "kind": "state",
+ "parent": "",
+ "year": "2027",
+ "source_url": "https://www.vic.gov.au/school-term-dates-and-holidays-victoria",
+ "source_title": "Victorian Government – School term dates and holidays in Victoria",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-01-28",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-04-12",
+   "end": "2027-06-25"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-07-12",
+   "end": "2027-09-17"
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-10-04",
+   "end": "2027-12-17"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holidays",
+   "start": "2027-03-26",
+   "end": "2027-04-11"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2027-06-26",
+   "end": "2027-07-11"
+  },
+  {
+   "name": "Spring holidays",
+   "start": "2027-09-18",
+   "end": "2027-10-03"
+  },
+  {
+   "name": "Summer holidays",
+   "start": "2027-12-20",
+   "end": "2028-01-27"
+  }
+ ],
+ "training_days": [],
+ "notes": "Term 1 start is the government-school student start date (teachers start the day before). Catholic and independent schools may use different dates. Term-break dates are derived from the gaps between the published term dates; the department page lists term dates only."
+}

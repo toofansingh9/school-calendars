@@ -1,0 +1,114 @@
+{
+ "slug": "midlothian",
+ "name": "Midlothian",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.midlothian.gov.uk/info/878/schools/2/school_term_dates_and_holidays",
+ "source_title": "Midlothian Council – School term dates 2026/27",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-08-13",
+   "end": "2026-12-22",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-16"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-07",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-20",
+   "end": "2027-06-29"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2026-09-11",
+   "end": "2026-09-14"
+  },
+  {
+   "name": "October mid-term",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-23",
+   "end": "2027-01-06"
+  },
+  {
+   "name": "February mid-term",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2027-04-05",
+   "end": "2027-04-19"
+  },
+  {
+   "name": "May Day",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-06-30",
+   "end": "2027-08-17"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-11",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2026-08-12",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2026-10-19",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2027-01-06",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2027-02-22",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2027-05-24",
+   "note": "Staff development day (non-pupil)"
+  },
+  {
+   "date": "2027-05-25",
+   "note": "Staff development day (non-pupil)"
+  }
+ ],
+ "notes": "Council lists break-up days as the last day in school: 9 October 2026 (pupils resume 20 October), 12 February 2027 (resume 23 February), 25 March 2027 (resume 30 March). Summer holiday end taken from the 2027/28 term start (18 August 2027) on the council's next page."
+}

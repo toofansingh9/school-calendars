@@ -1,0 +1,79 @@
+{
+ "slug": "staffordshire",
+ "name": "Staffordshire",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.staffordshire.gov.uk/schools-and-learning/school-term-dates",
+ "source_title": "Staffordshire County Council – School term dates 2027/28",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-03",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-25",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-04-07",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-24",
+   "end": "2028-07-21",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2027-10-25",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-20",
+   "end": "2027-12-31"
+  },
+  {
+   "name": "February half term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-10",
+   "end": "2028-04-21"
+  },
+  {
+   "name": "May half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-24",
+   "end": "2028-09-01"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-09-02",
+   "note": "INSET day fixed by the council; schools identify the other four"
+  }
+ ],
+ "notes": "Dates apply to Staffordshire community and voluntary controlled schools; academies, free, foundation and voluntary aided schools may differ. Thursday 2 September 2027 is fixed as an INSET day, so pupils start on Friday 3 September."
+}

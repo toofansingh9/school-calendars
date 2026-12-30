@@ -1,0 +1,15 @@
+{
+ "slug": "british-columbia",
+ "name": "British Columbia",
+ "kind": "province",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/314_2012",
+ "source_title": "School Calendar Regulation, B.C. Reg. 314/2012 (consolidation current to 22 December 2026)",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "British Columbia has had no provincial standard calendar since 2012: each board of education sets and publishes its own calendar (days in session, vacations, non-instructional days) and must provide at least 853 hours of instruction for kindergarten, 878 for grades 1-7 and 952 for grades 8-12. Parents should use their school district's 2026/27 calendar."
+}

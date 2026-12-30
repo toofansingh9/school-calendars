@@ -1,0 +1,74 @@
+{
+ "slug": "leicestershire",
+ "name": "Leicestershire",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2026-27",
+ "source_url": "https://www.leicestershire.gov.uk/education-and-children/schools-colleges-and-academies/school-term-dates",
+ "source_title": "Leicestershire County Council – School Term dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-08-24",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-19",
+    "end": "2026-10-23"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-19",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-05",
+   "end": "2027-07-06",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2026-10-19",
+   "end": "2026-10-23"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February half term",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-22",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "May half term",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-07",
+   "end": "2027-08-24"
+  }
+ ],
+ "training_days": [],
+ "notes": "Leicestershire schools open on Monday 24 August 2026, earlier than most of England, and close for summer on Tuesday 6 July 2027. INSET days are set by each school; the council says some schools follow a different pattern."
+}

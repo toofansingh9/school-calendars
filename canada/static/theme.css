@@ -1,0 +1,19 @@
+/* Hallmark · shape: Index-First · genre: modern-minimal · theme: Wayfind (deal 2/3) · job: look up · draw: canada-school-year-calendars-697b·eb606a4c·2026-12-30·r0
+ * hero: Settled · nav: edge-aligned wordmark and links · footer: mast over links · imagery: none, the board's calendar is the page · signature: the year read like a departure board: mono throughout, 2px ink borders, cobalt on every break, ink plates for PA days
+ * axes: light/mono/cool · posture: restrained · contrast: pass · fold: pass · wayfind: platform · v2.0.0 */
+/* Hallmark · pre-emit critique: P3 H4 E4 S3 R4 V3 · weakest: P, the board sign metaphor is the argument: figures big, borders square, nothing decorative */
+/* Hallmark · waive 64 · Chivo Mono is the theme's only face · the departure board reads in mono, labels included */
+/* Hallmark · waive 44c · the hero is a page head over a data sheet · a reference page opens on its tables, not on a visual */
+/* Hallmark · waive 79 · the page head is short on purpose · the date cards follow at once, nothing to grow */
+/* Hallmark · waive 77 · every section is a table or a card row of dates · the dates are the mass, a taller object would be padding */
+/* Hallmark · dismissed 58 · the holiday and term tables are data rows, counted as copy · a reader scans one row at a time */
+@import url("./tokens.css");
+@import url("./base.css");
+@import url("./site.css");
+.card, .well, .note { border: var(--rule-bar) solid var(--color-ink); padding: var(--space-md); }
+.card strong { font-weight: 800; font-size: var(--text-2xl); }
+.search input { border-radius: 0; }
+.days span { border-radius: 0; }
+.days .train, .legend .train { background: var(--color-ink); color: var(--color-accent-2); }
+.nav { border-bottom: var(--rule-bar) solid var(--color-ink); }
+tbody tr:hover td { background: var(--color-paper-2); }

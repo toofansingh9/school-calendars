@@ -1,0 +1,72 @@
+{
+ "slug": "nova-scotia",
+ "name": "Nova Scotia",
+ "kind": "province",
+ "parent": "",
+ "year": "2027-28",
+ "source_url": "https://www.ednet.ns.ca/fr/docs/school-calendar-2027-2028-en.pdf",
+ "source_title": "Nova Scotia Education and Early Childhood Development – Policy and Information Release: School Calendar (2027–2028)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Regular school term",
+   "start": "2027-09-02",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labour Day",
+   "start": "2027-09-06",
+   "end": "2027-09-06"
+  },
+  {
+   "name": "Truth and Reconciliation Day",
+   "start": "2027-09-30",
+   "end": "2027-09-30"
+  },
+  {
+   "name": "Thanksgiving Day",
+   "start": "2027-10-11",
+   "end": "2027-10-11"
+  },
+  {
+   "name": "Remembrance Day",
+   "start": "2027-11-11",
+   "end": "2027-11-11"
+  },
+  {
+   "name": "Holiday Break",
+   "start": "2027-12-22",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "Heritage Day",
+   "start": "2028-02-21",
+   "end": "2028-02-21"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2028-03-13",
+   "end": "2028-03-17"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2028-04-14",
+   "end": "2028-04-14"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2028-04-17",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "Victoria Day",
+   "start": "2028-05-22",
+   "end": "2028-05-22"
+  }
+ ],
+ "training_days": [],
+ "notes": "The province fixes the term and these mandatory holidays for all Regional Centres for Education and the CSAP; up to 10 of the 195 teaching days may be used regionally for in-service/administration, and regional centres publish the detailed calendars."
+}

@@ -1,0 +1,100 @@
+{
+ "slug": "na-h-eileanan-siar",
+ "name": "Na h-Eileanan Siar (Western Isles)",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.cne-siar.gov.uk/education-and-learning/schools/school-holiday-and-term-dates",
+ "source_title": "Comhairle nan Eilean Siar – School Holiday and Term Dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1 – Autumn",
+   "start": "2027-08-19",
+   "end": "2027-10-07"
+  },
+  {
+   "name": "Term 2 – Winter",
+   "start": "2027-10-21",
+   "end": "2027-12-22",
+   "half_term": {
+    "start": "2027-11-26",
+    "end": "2027-11-29"
+   }
+  },
+  {
+   "name": "Term 3 – Spring",
+   "start": "2028-01-05",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-11",
+    "end": "2028-02-15"
+   }
+  },
+  {
+   "name": "Term 4 – Summer",
+   "start": "2028-04-18",
+   "end": "2028-06-30",
+   "half_term": {
+    "start": "2028-04-28",
+    "end": "2028-05-01"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October holiday",
+   "start": "2027-10-08",
+   "end": "2027-10-20"
+  },
+  {
+   "name": "November mid-term holiday",
+   "start": "2027-11-26",
+   "end": "2027-11-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-23",
+   "end": "2028-01-04"
+  },
+  {
+   "name": "February mid-term holiday",
+   "start": "2028-02-11",
+   "end": "2028-02-15"
+  },
+  {
+   "name": "Easter holiday (incl. Good Friday 14 April and Easter Monday 17 April)",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May mid-term holiday",
+   "start": "2028-04-28",
+   "end": "2028-05-01"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-16",
+   "note": "In-service day (school based)"
+  },
+  {
+   "date": "2027-08-17",
+   "note": "In-service day (centre based, Uist and Barra)"
+  },
+  {
+   "date": "2027-08-18",
+   "note": "In-service day (centre based, Lewis and Harris)"
+  },
+  {
+   "date": "2027-10-20",
+   "note": "Teachers return (in-service)"
+  },
+  {
+   "date": "2028-02-16",
+   "note": "In-service day (teachers)"
+  }
+ ],
+ "notes": "Pupil dates; teachers return 16 August 2027, 20 October 2027 and 16 February 2028. National Mod 8-15 October 2027. Summer holiday starts 3 July 2028; end not published (proposed pupil start 17 August 2028)."
+}

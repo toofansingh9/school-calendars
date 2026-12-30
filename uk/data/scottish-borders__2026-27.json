@@ -1,0 +1,141 @@
+{
+ "slug": "scottish-borders",
+ "name": "Scottish Borders",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.scotborders.gov.uk/schools-learning/term-holiday-closure-dates/2",
+ "source_title": "Scottish Borders Council – School term dates for 2026-27",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-08-19",
+   "end": "2026-12-22",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-16"
+   }
+  },
+  {
+   "name": "Winter/Spring term",
+   "start": "2027-01-06",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-08",
+    "end": "2027-02-12"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-19",
+   "end": "2027-07-01"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October holiday",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "St Andrew's Day holiday",
+   "start": "2026-11-30",
+   "end": "2026-11-30"
+  },
+  {
+   "name": "Christmas holidays",
+   "start": "2026-12-23",
+   "end": "2027-01-05"
+  },
+  {
+   "name": "Mid-term holiday",
+   "start": "2027-02-08",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Good Friday holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter holidays",
+   "start": "2027-04-05",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "May Day holiday",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-02",
+   "end": "2027-08-17"
+  },
+  {
+   "name": "Casual holiday – Berwickshire cluster",
+   "start": "2027-05-24",
+   "end": "2027-05-24"
+  },
+  {
+   "name": "Casual holiday – Cheviot (Kelso and Jedburgh) cluster",
+   "start": "2026-12-01",
+   "end": "2026-12-01"
+  },
+  {
+   "name": "Casual holiday – Earlston cluster",
+   "start": "2026-12-01",
+   "end": "2026-12-01"
+  },
+  {
+   "name": "Casual holiday – Eyemouth cluster",
+   "start": "2026-12-01",
+   "end": "2026-12-01"
+  },
+  {
+   "name": "Casual holiday – Galashiels cluster",
+   "start": "2026-12-01",
+   "end": "2026-12-01"
+  },
+  {
+   "name": "Casual holiday – Hawick Common Riding",
+   "start": "2027-06-11",
+   "end": "2027-06-11"
+  },
+  {
+   "name": "Casual holiday – Selkirk Common Riding",
+   "start": "2027-06-18",
+   "end": "2027-06-18"
+  },
+  {
+   "name": "Casual holiday – Peebles cluster",
+   "start": "2026-12-01",
+   "end": "2026-12-01"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-17",
+   "note": "In-service day, staff resume"
+  },
+  {
+   "date": "2026-08-18",
+   "note": "In-service day, staff resume"
+  },
+  {
+   "date": "2026-10-19",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-05-04",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "Each school cluster takes one casual holiday, listed separately. Summer holiday end taken from the 2027-28 pupils' return on the council's 2027-28 page."
+}

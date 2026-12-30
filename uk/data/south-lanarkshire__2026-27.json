@@ -1,0 +1,124 @@
+{
+ "slug": "south-lanarkshire",
+ "name": "South Lanarkshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2026-27",
+ "source_url": "https://www.southlanarkshire.gov.uk/info/200140/education_and_learning/82/school_holidays",
+ "source_title": "South Lanarkshire Council – School holidays 2026/27 (approved)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-13",
+   "end": "2026-12-22",
+   "half_term": {
+    "start": "2026-10-12",
+    "end": "2026-10-16"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-01-06",
+   "end": "2027-04-02",
+   "half_term": {
+    "start": "2027-02-12",
+    "end": "2027-02-17"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-04-19",
+   "end": "2027-06-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend holiday",
+   "start": "2026-09-25",
+   "end": "2026-09-28"
+  },
+  {
+   "name": "October break",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-23",
+   "end": "2027-01-05"
+  },
+  {
+   "name": "February break",
+   "start": "2027-02-15",
+   "end": "2027-02-16"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Easter Monday",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-04-05",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "May Day",
+   "start": "2027-05-03",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Local holiday",
+   "start": "2027-05-28",
+   "end": "2027-05-31"
+  },
+  {
+   "name": "Lanark schools local holiday",
+   "start": "2027-06-10",
+   "end": "2027-06-11"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-06-28",
+   "end": "2027-08-16"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-08-11",
+   "note": "In-service day (all schools)"
+  },
+  {
+   "date": "2026-08-12",
+   "note": "In-service day (all schools)"
+  },
+  {
+   "date": "2026-11-09",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "In-service day (all schools)"
+  },
+  {
+   "date": "2027-02-17",
+   "note": "In-service day (all schools)"
+  },
+  {
+   "date": "2027-05-06",
+   "note": "In-service day (all schools)"
+  },
+  {
+   "date": "2027-05-07",
+   "note": "In-service day (all schools)"
+  }
+ ],
+ "notes": "Approved by the Education Resources Committee on 9 September 2025. Schools close at 2.30pm on 22 December and 2 April and at 1pm on 25 June; Lanark schools take their local holiday on 10-11 June instead of 28 and 31 May."
+}

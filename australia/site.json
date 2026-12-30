@@ -1,0 +1,148 @@
+{
+ "name": "Australia Term Dates",
+ "tagline": "School term dates for every state",
+ "lang": "en-AU",
+ "base_url": "https://australia-term-dates.netlify.app",
+ "description": "School term dates and holidays for every Australian state and territory, from each education department’s own calendar.",
+ "hero_h1": "School term dates, state by state",
+ "hero_line": "Four terms, three breaks and pupil-free days, read from each department’s page.",
+ "search_example": "Victoria, Queensland, NSW",
+ "check_line": "Every date on this site was read on the state education department’s own page, and each page names its source and the day we checked it.",
+ "footer_line": "Term dates for every state and territory, from the departments that set them.",
+ "fonts": "https://fonts.googleapis.com/css2?family=Syne:wght@700&family=Onest:wght@400;500&family=JetBrains+Mono:wght@500&display=swap",
+ "favicon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><rect width=\"32\" height=\"32\" fill=\"#b5532a\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"17\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"5\" fill=\"#fff\"/></svg>",
+ "vocab": {
+  "region_singular": "state",
+  "region_plural": "states and territories",
+  "group_singular": "",
+  "authority": "education department",
+  "break": "holidays",
+  "training": "pupil-free day",
+  "year_label": "school year",
+  "dates_word": "term dates",
+  "sets_training": "schools"
+ },
+ "group_columns": [],
+ "topics": [
+  {
+   "slug": "term-1-holidays",
+   "title": "Term 1 holidays",
+   "match": [
+    "term 1",
+    "autumn",
+    "april",
+    "easter"
+   ],
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "lead": "Autumn school holidays after Term 1 in every state."
+  },
+  {
+   "slug": "term-2-holidays",
+   "title": "Term 2 holidays",
+   "match": [
+    "term 2",
+    "winter",
+    "june",
+    "july"
+   ],
+   "months": [
+    6,
+    7
+   ],
+   "lead": "Winter school holidays after Term 2 in every state."
+  },
+  {
+   "slug": "term-3-holidays",
+   "title": "Term 3 holidays",
+   "match": [
+    "term 3",
+    "spring",
+    "september",
+    "october"
+   ],
+   "months": [
+    9,
+    10
+   ],
+   "lead": "Spring school holidays after Term 3 in every state."
+  },
+  {
+   "slug": "summer-holidays",
+   "title": "Summer holidays",
+   "match": [
+    "summer",
+    "term 4",
+    "december",
+    "christmas"
+   ],
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "lead": "Summer school holidays after Term 4 in every state."
+  },
+  {
+   "slug": "pupil-free-days",
+   "title": "Pupil-free days",
+   "type": "training",
+   "lead": "Pupil-free and student-free days where the department lists state-wide ones."
+  },
+  {
+   "slug": "first-day-of-school",
+   "title": "First day of school",
+   "type": "first_day",
+   "lead": "When the school year starts in every local authority, sorted by date."
+  },
+  {
+   "slug": "last-day-of-school",
+   "title": "Last day of school",
+   "type": "last_day",
+   "lead": "When the school year ends in every local authority, sorted by date."
+  }
+ ],
+ "nav": [
+  {
+   "label": "NSW",
+   "href": "/new-south-wales/"
+  },
+  {
+   "label": "Victoria",
+   "href": "/victoria/"
+  },
+  {
+   "label": "Queensland",
+   "href": "/queensland/"
+  },
+  {
+   "label": "Holidays",
+   "href": "/term-1-holidays/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  }
+ ],
+ "footer_nav": [
+  {
+   "label": "About",
+   "href": "/about/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact/"
+  },
+  {
+   "label": "Privacy",
+   "href": "/privacy/"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "east-dunbartonshire",
+ "name": "East Dunbartonshire",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/primary-secondary-and-early-years-education/school-holidays/",
+ "source_title": "East Dunbartonshire Council – School holidays 2027/28",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-08-16",
+   "end": "2027-12-22",
+   "half_term": {
+    "start": "2027-10-11",
+    "end": "2027-10-15"
+   }
+  },
+  {
+   "name": "Term 2",
+   "start": "2028-01-10",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-15"
+   }
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-04-18",
+   "end": "2028-06-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "September weekend",
+   "start": "2027-09-24",
+   "end": "2027-09-27"
+  },
+  {
+   "name": "October week",
+   "start": "2027-10-11",
+   "end": "2027-10-15"
+  },
+  {
+   "name": "Christmas and New Year",
+   "start": "2027-12-23",
+   "end": "2028-01-07"
+  },
+  {
+   "name": "February mid-term break",
+   "start": "2028-02-14",
+   "end": "2028-02-15"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May Day",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "May holiday weekend",
+   "start": "2028-05-26",
+   "end": "2028-05-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-12",
+   "note": "Teachers return (in-service day)"
+  },
+  {
+   "date": "2027-08-13",
+   "note": "In-service day"
+  },
+  {
+   "date": "2027-10-08",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-02-16",
+   "note": "In-service day"
+  },
+  {
+   "date": "2028-05-02",
+   "note": "In-service day"
+  }
+ ],
+ "notes": "The page gives no last day of term before the Easter holiday; Term 2 ends on the last school day before the holiday starting Monday 3 April 2028. Christmas break runs to Friday 7 January 2028 with return on Monday 10 January."
+}

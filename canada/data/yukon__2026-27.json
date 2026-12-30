@@ -1,0 +1,15 @@
+{
+ "slug": "yukon",
+ "name": "Yukon",
+ "kind": "province",
+ "parent": "",
+ "year": "2026-27",
+ "source_url": "https://yukon.ca/en/school-holiday-dates",
+ "source_title": "Government of Yukon – Find school calendar and holiday dates",
+ "checked": "2026-12-30",
+ "status": "missing",
+ "terms": [],
+ "holidays": [],
+ "training_days": [],
+ "notes": "Yukon Education publishes one 2026-27 calendar for all Yukon schools (dates for First Nation School Board and Commission scolaire francophone du Yukon schools may vary); the page and the open.yukon.ca PDF were behind a bot-verification wall on the check date, so no dates were recorded."
+}
