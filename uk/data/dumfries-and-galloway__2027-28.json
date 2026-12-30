@@ -1,0 +1,83 @@
+{
+ "slug": "dumfries-and-galloway",
+ "name": "Dumfries and Galloway",
+ "kind": "local-authority",
+ "parent": "Scotland",
+ "year": "2027-28",
+ "source_url": "https://www.dumfriesandgalloway.gov.uk/schools-learning/schools/school-term-holiday-dates/2027-2028-school-year",
+ "source_title": "Dumfries and Galloway Council – 2027 to 2028 school year",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2027-08-23",
+   "end": "2027-10-08"
+  },
+  {
+   "name": "Term 2",
+   "start": "2027-10-25",
+   "end": "2027-12-22"
+  },
+  {
+   "name": "Term 3",
+   "start": "2028-01-06",
+   "end": "2028-03-31"
+  },
+  {
+   "name": "Term 4",
+   "start": "2028-04-18",
+   "end": "2028-06-30"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Autumn holiday",
+   "start": "2027-10-11",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-23",
+   "end": "2028-01-05"
+  },
+  {
+   "name": "Spring holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May Day holiday",
+   "start": "2028-05-01",
+   "end": "2028-05-01"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2028-07-03",
+   "end": "2028-08-17"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-08-19",
+   "note": "In-service day, school closed to pupils"
+  },
+  {
+   "date": "2027-08-20",
+   "note": "In-service day, school closed to pupils"
+  },
+  {
+   "date": "2028-02-17",
+   "note": "In-service day, school closed to pupils"
+  },
+  {
+   "date": "2028-02-18",
+   "note": "In-service day, school closed to pupils"
+  },
+  {
+   "date": "2028-05-29",
+   "note": "In-service day, school closed to pupils"
+  }
+ ],
+ "notes": "Council's four-term pattern as published on the council website."
+}

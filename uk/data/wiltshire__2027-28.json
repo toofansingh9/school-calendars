@@ -1,0 +1,69 @@
+{
+ "slug": "wiltshire",
+ "name": "Wiltshire",
+ "kind": "local-authority",
+ "parent": "England",
+ "year": "2027-28",
+ "source_url": "https://www.wiltshire.gov.uk/schools-learning-term-date-calendar",
+ "source_title": "Wiltshire Council – School term dates and holidays",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2027-09-01",
+   "end": "2027-12-17",
+   "half_term": {
+    "start": "2027-10-21",
+    "end": "2027-10-29"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2028-01-04",
+   "end": "2028-03-31",
+   "half_term": {
+    "start": "2028-02-14",
+    "end": "2028-02-18"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2028-04-18",
+   "end": "2028-07-25",
+   "half_term": {
+    "start": "2028-05-29",
+    "end": "2028-06-02"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2027-10-21",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2027-12-20",
+   "end": "2028-01-03"
+  },
+  {
+   "name": "February half term",
+   "start": "2028-02-14",
+   "end": "2028-02-18"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2028-04-03",
+   "end": "2028-04-17"
+  },
+  {
+   "name": "May half term",
+   "start": "2028-05-29",
+   "end": "2028-06-02"
+  }
+ ],
+ "training_days": [],
+ "notes": "Six-term year of 195 days for community and voluntary controlled schools (Term 1 ends Wednesday 20 October 2027); all five staff development days are set by each school within the 195 days. Academies and aided schools may differ."
+}

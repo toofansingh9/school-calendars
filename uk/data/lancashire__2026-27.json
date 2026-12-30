@@ -7,9 +7,68 @@
  "source_url": "https://www.lancashire.gov.uk/children-education-families/schools/school-term-dates-and-holidays/",
  "source_title": "Lancashire County Council – School term dates and holidays",
  "checked": "2026-12-30",
- "status": "missing",
- "terms": [],
- "holidays": [],
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Autumn term",
+   "start": "2026-09-01",
+   "end": "2026-12-18",
+   "half_term": {
+    "start": "2026-10-26",
+    "end": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spring term",
+   "start": "2027-01-04",
+   "end": "2027-03-25",
+   "half_term": {
+    "start": "2027-02-15",
+    "end": "2027-02-19"
+   }
+  },
+  {
+   "name": "Summer term",
+   "start": "2027-04-12",
+   "end": "2027-07-21",
+   "half_term": {
+    "start": "2027-05-31",
+    "end": "2027-06-04"
+   }
+  }
+ ],
+ "holidays": [
+  {
+   "name": "October half term",
+   "start": "2026-10-26",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Christmas holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "February half term",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Easter holiday",
+   "start": "2027-03-26",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "May half term",
+   "start": "2027-05-31",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Summer holiday",
+   "start": "2027-07-22",
+   "end": "2027-08-31"
+  }
+ ],
  "training_days": [],
- "notes": "The council page sits behind a Cloudflare human-verification check that could not be passed automatically on 30 Dec 2026, so no dates were recorded. Re-check the page manually."
+ "notes": "Guidance framework of 195 openings for Lancashire schools; individual schools may vary and choose their five INSET days from the openings. May Day Monday 3 May 2027."
 }
