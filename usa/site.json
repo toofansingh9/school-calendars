@@ -1,0 +1,143 @@
+{
+ "name": "US School District Calendars",
+ "tagline": "School calendars for large US districts",
+ "lang": "en-US",
+ "base_url": "https://us-school-district-calendars.netlify.app",
+ "description": "First and last day of school, Thanksgiving, winter and spring break for large US school districts, read from each district's own published calendar.",
+ "hero_h1": "School calendars for US districts",
+ "hero_line": "First day, last day and every break, read from each district's own calendar.",
+ "search_example": "Austin ISD, Chicago, Denver",
+ "check_line": "Every date on this site was read on the official page of each school district's own published calendar, and each page names its source and the day we checked it.",
+ "footer_line": "School holidays for every school district, from the official sources.",
+ "fonts": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Libre+Franklin:wght@400;500&family=Red+Hat+Mono:wght@400;500&display=swap",
+ "favicon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><rect width=\"32\" height=\"32\" fill=\"#8c2f39\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"17\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"6\" y=\"9\" width=\"20\" height=\"5\" fill=\"#fff\"/></svg>",
+ "vocab": {
+  "region_singular": "school district",
+  "region_plural": "school districts",
+  "group_singular": "state",
+  "authority": "school district",
+  "break": "holiday",
+  "training": "teacher workday",
+  "year_label": "school year",
+  "dates_word": "school calendar",
+  "sets_training": "schools"
+ },
+ "group_columns": [],
+ "topics": [
+  {
+   "slug": "labor-day",
+   "title": "Labor Day",
+   "match": [
+    "labor"
+   ],
+   "months": [
+    9
+   ],
+   "lead": "Labor Day dates for every school district, sorted by start date."
+  },
+  {
+   "slug": "fall-break",
+   "title": "Fall break",
+   "match": [
+    "fall"
+   ],
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "lead": "Fall break dates for every school district, sorted by start date."
+  },
+  {
+   "slug": "thanksgiving-break",
+   "title": "Thanksgiving break",
+   "match": [
+    "thanksgiving"
+   ],
+   "months": [
+    11
+   ],
+   "lead": "Thanksgiving break dates for every school district, sorted by start date."
+  },
+  {
+   "slug": "winter-break",
+   "title": "Winter break",
+   "match": [
+    "winter",
+    "christmas"
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "lead": "Winter break dates for every school district, sorted by start date."
+  },
+  {
+   "slug": "spring-break",
+   "title": "Spring break",
+   "match": [
+    "spring"
+   ],
+   "months": [
+    3,
+    4
+   ],
+   "lead": "Spring break dates for every school district, sorted by start date."
+  },
+  {
+   "slug": "first-day-of-school",
+   "title": "First day of school",
+   "type": "first_day",
+   "lead": "When the school year starts in every school district, sorted by date."
+  },
+  {
+   "slug": "last-day-of-school",
+   "title": "Last day of school",
+   "type": "last_day",
+   "lead": "When the school year ends in every school district, sorted by date."
+  }
+ ],
+ "nav": [
+  {
+   "label": "Thanksgiving",
+   "href": "/thanksgiving-break/"
+  },
+  {
+   "label": "Winter break",
+   "href": "/winter-break/"
+  },
+  {
+   "label": "Spring break",
+   "href": "/spring-break/"
+  },
+  {
+   "label": "Last day",
+   "href": "/last-day-of-school/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  }
+ ],
+ "footer_nav": [
+  {
+   "label": "About",
+   "href": "/about/"
+  },
+  {
+   "label": "How we check",
+   "href": "/how-we-check/"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact/"
+  },
+  {
+   "label": "Privacy",
+   "href": "/privacy/"
+  }
+ ],
+ "planner_slug": "vacation-planner",
+ "planner_title": "Vacation planner",
+ "group_slug_suffix": "-school-calendars"
+}

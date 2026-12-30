@@ -1,0 +1,96 @@
+{
+ "slug": "portland-public-schools-calendar",
+ "name": "Portland Public Schools",
+ "kind": "school-district",
+ "parent": "Oregon",
+ "year": "2026-27",
+ "source_url": "https://www.pps.net/calendar",
+ "source_title": "Portland Public Schools – 2026-27 District Calendar (last updated 9/9/2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-26",
+   "end": "2027-06-08"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Veterans Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Day/Evening Conferences",
+   "start": "2026-11-23",
+   "end": "2026-11-24"
+  },
+  {
+   "name": "Fall break",
+   "start": "2026-11-25",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Presidents Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-22",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-09",
+   "note": "Statewide Inservice (schools closed)"
+  },
+  {
+   "date": "2026-10-29",
+   "note": "Staff day – grading (schools closed)"
+  },
+  {
+   "date": "2026-10-30",
+   "note": "Staff day – planning (schools closed)"
+  },
+  {
+   "date": "2027-01-25",
+   "note": "Staff day – grading (schools closed)"
+  },
+  {
+   "date": "2027-01-26",
+   "note": "Staff day – planning (schools closed)"
+  },
+  {
+   "date": "2027-04-08",
+   "note": "Staff day – grading (schools closed)"
+  },
+  {
+   "date": "2027-04-09",
+   "note": "Staff day – planning (schools closed)"
+  }
+ ],
+ "notes": "Dates read from the '2026-27 District Calendar' PDF linked on the district calendar page (Google Drive file 1QjBpmmSmRLwySCLGyvjNM_l_Ylhdn2Z4). Grades 7-8 and 10-11 at comprehensive middle and high schools begin Aug. 27 and kindergarten Aug. 31; quarters end Oct. 28, Jan. 22, Apr. 7 and June 8; June 9-11 are possible snow make-up days."
+}

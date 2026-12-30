@@ -1,0 +1,82 @@
+{
+ "slug": "seattle-public-schools-calendar",
+ "name": "Seattle Public Schools",
+ "kind": "school-district",
+ "parent": "Washington",
+ "year": "2026-27",
+ "source_url": "https://www.seattleschools.org/news/school-calendar",
+ "source_title": "Seattle Public Schools – 2026-27 School Year Dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Semester 1",
+   "start": "2026-09-02",
+   "end": "2027-01-27"
+  },
+  {
+   "name": "Semester 2",
+   "start": "2027-01-29",
+   "end": "2027-06-21"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Veterans Day Observed",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving and Native American Heritage Day",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Day between semesters",
+   "start": "2027-01-28",
+   "end": "2027-01-28"
+  },
+  {
+   "name": "Mid-winter break, including Presidents Day",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-04-12",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  },
+  {
+   "name": "Juneteenth observed",
+   "start": "2027-06-18",
+   "end": "2027-06-18"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-09",
+   "note": "State In-service Day (no school for students)"
+  }
+ ],
+ "notes": "First day is Sept. 2 for 1st-12th grade; preschool and kindergarten start Sept. 8. Nov. 23-25 are family-teacher conference days with no school for elementary and K-8 schools only; June 22-23 are potential emergency closure makeup days."
+}

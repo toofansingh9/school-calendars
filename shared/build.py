@@ -15,7 +15,9 @@ esc = html.escape
 
 def d(s): return date.fromisoformat(s)
 def fmt(s, short=False):
-    x = d(s); return x.strftime("%a %-d %b" if short else "%A %-d %B %Y")
+    x = d(s)
+    if SITE.get("lang") == "en-US": return x.strftime("%a %b %-d" if short else "%A, %B %-d, %Y")
+    return x.strftime("%a %-d %b" if short else "%A %-d %B %Y")
 def weekdays(a, b):
     a, b = d(a), d(b); n = 0
     while a <= b:
@@ -67,7 +69,8 @@ def current_year(r):
 groups = {}  # parent name -> [region]
 for r in regions.values():
     if r["parent"]: groups.setdefault(r["parent"], []).append(r)
-group_slugs = {g: slugify(g) for g in groups}
+PLAN_SLUG, PLAN_TITLE = SITE.get("planner_slug", "holiday-planner"), SITE.get("planner_title", "Holiday planner")
+group_slugs = {g: slugify(g) + SITE.get("group_slug_suffix", "") for g in groups}
 order = SITE.get("group_order") or sorted(groups)
 groups = {g: sorted(groups[g], key=lambda r: r["name"]) for g in order if g in groups}
 merged = {r["slug"] for r in regions.values() if r["slug"] in group_slugs.values()}  # region that is also a group
@@ -227,7 +230,7 @@ def region_body(r, rec, as_group=False):
 <section><h2>{esc(cap(V['break']))}s</h2>{hols_t}</section>
 <section><h2>{esc(cap(V['training']))}s</h2>{train_t}</section>
 {month_grid(rec)}
-<section class="well"><h2>Plan around these dates</h2><p class="links"><a href="/childcare-days/?r={r['slug']}">Childcare days to cover</a> <a href="/holiday-planner/?r={r['slug']}">When can we go away?</a> <a href="/compare/?r={r['slug']}">Compare with another {esc(V['region_singular'])}</a></p></section>
+<section class="well"><h2>Plan around these dates</h2><p class="links"><a href="/childcare-days/?r={r['slug']}">Childcare days to cover</a> <a href="/{PLAN_SLUG}/?r={r['slug']}">When can we go away?</a> <a href="/compare/?r={r['slug']}">Compare with another {esc(V['region_singular'])}</a></p></section>
 <section class="source"><h2>Source</h2><p>{esc(rec.get('notes','').replace('–', ' to ').replace(' - ', ' to '))}</p><p>Dates taken from <a href="{esc(rec['source_url'])}" rel="noopener">{esc((rec.get('source_title') or rec['source_url']).replace(' – ', ': ').replace('–', ' to '))}</a>, checked {fmt(rec['checked'])}. Weekday counts are ours and do not subtract public holidays.</p></section>
 {neighbours}"""
 
@@ -251,6 +254,7 @@ for r in regions.values():
         path = f"/{r['slug']}/" if y == cur else f"/{r['slug']}/{y}/"
         (DIST / r["slug"]).mkdir(parents=True, exist_ok=True)
         (DIST / r["slug"] / f"{y}.ics").write_text(ics(r, rec))
+        if y == cur: (DIST / f"{r['slug']}.ics").write_text(ics(r, rec))   # short link: /<slug>.ics = current year
         if r["slug"] in merged and y == cur: continue   # rendered with the group page
         crumbs, ld = breadcrumb([("Home", "/")] + ([(r["parent"], f"/{group_slugs[r['parent']]}/")] if r["parent"] else []) + [(r["name"], f"/{r['slug']}/")])
         title = f"{r['name']} {V['dates_word']} {y}"
@@ -322,7 +326,7 @@ TOOLS = [
      f"Pick your {RS} to count every weekday the schools are closed during the {V['year_label']}: one-off days, longer {V['break']}s and the longest stretch."),
     ("compare", "compare", f"Compare two {RP}", "Two schools, one family",
      f"Children at schools in different {RP}? See the weekdays one is off and the other is not, and the days both are off."),
-    ("holiday-planner", "planner", "Holiday planner", "When can we actually go away?",
+    (PLAN_SLUG, "planner", PLAN_TITLE, "When can we actually go away?",
      f"Pick your {RS} to see every stretch of four days or more with no school missed, and short trips that cost only one or two school days."),
 ]
 words = json.dumps({k: V[k] for k in ("region_singular", "region_plural", "year_label", "authority", "dates_word", "break")})
@@ -363,7 +367,7 @@ home = f"""<section class="hero">
 </section>
 <section><h2>Browse by {esc(V['group_singular']) if V.get('group_singular') else V['region_singular']}</h2>{browse}</section>
 <section><h2>Across every {esc(V['region_singular'])}</h2><p class="links">{topics_html}</p></section>
-<section><h2>Plan around the dates</h2><p class="links"><a href="/childcare-days/">Childcare days</a> <a href="/compare/">Compare two {esc(V['region_plural'])}</a> <a href="/holiday-planner/">Holiday planner</a></p></section>
+<section><h2>Plan around the dates</h2><p class="links"><a href="/childcare-days/">Childcare days</a> <a href="/compare/">Compare two {esc(V['region_plural'])}</a> <a href="/{PLAN_SLUG}/">{PLAN_TITLE}</a></p></section>
 <section class="well"><h2>How we check</h2><p>{esc(SITE['check_line'])} <a href="/how-we-check/">Read how we check</a></p></section>
 <script id="idx" type="application/json">{json.dumps(search, ensure_ascii=False)}</script>
 <script>

@@ -1,0 +1,87 @@
+{
+ "slug": "los-angeles-unified-school-calendar",
+ "name": "Los Angeles Unified School District",
+ "kind": "school-district",
+ "parent": "California",
+ "year": "2026-27",
+ "source_url": "https://media.edlio.net/135dff18/cc2a29d3/f0dbab90/03abacb9bbd44b1c8b86d1828e9ad968?_=2026-27%20Instructional%20Cal_Eng_Month_rev%206.9.26.pdf",
+ "source_title": "LAUSD – Instructional School Calendar 2026-2027 (Board Approved 3/11/2025)",
+ "checked": "2026-12-30",
+ "status": "tentative",
+ "terms": [
+  {
+   "name": "Fall semester",
+   "start": "2026-08-12",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Spring semester",
+   "start": "2027-01-11",
+   "end": "2027-06-04"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Admission Day",
+   "start": "2026-09-04",
+   "end": "2026-09-04"
+  },
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Unassigned Day (No School)",
+   "start": "2026-09-21",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "Veterans' Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Unassigned Days (No School)",
+   "start": "2026-11-23",
+   "end": "2026-11-25"
+  },
+  {
+   "name": "Thanksgiving Holiday",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Recess",
+   "start": "2026-12-21",
+   "end": "2027-01-08"
+  },
+  {
+   "name": "Dr. Martin L. King Jr. Birthday",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Presidents' Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Recess",
+   "start": "2027-03-22",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Farm Workers Day",
+   "start": "2027-03-31",
+   "end": "2027-03-31"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "PDF linked from lausd.org Instructional Calendars page; it says the Board's adoption is tentative, subject to union negotiations. Pupil Free Days are August 11, 2026 and June 7, 2027, both outside the instructional year."
+}

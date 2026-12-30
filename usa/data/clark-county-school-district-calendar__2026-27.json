@@ -1,0 +1,98 @@
+{
+ "slug": "clark-county-school-district-calendar",
+ "name": "Clark County School District",
+ "kind": "school-district",
+ "parent": "Nevada",
+ "year": "2026-27",
+ "source_url": "https://www.ccsd.net/documents/employees/calendars/2026-2027-student-calendar/32990702",
+ "source_title": "Clark County School District – 2026-2027 School Calendar for Students (English PDF, dated 9/4/25)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First semester",
+   "start": "2026-08-10",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Second semester",
+   "start": "2027-01-05",
+   "end": "2027-05-20"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Nevada Day Observed",
+   "start": "2026-10-30",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Veterans Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "No School (first contingency day if needed)",
+   "start": "2026-11-25",
+   "end": "2026-11-25"
+  },
+  {
+   "name": "Thanksgiving Day and Family Day",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "President's Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "No School (second contingency day if needed)",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-21",
+   "note": "Staff Development Day"
+  },
+  {
+   "date": "2026-10-12",
+   "note": "Elementary School Parent-Teacher Conferences (no school for elementary students only)"
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Election Day, Staff Development Day"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Staff Development Day"
+  },
+  {
+   "date": "2027-03-29",
+   "note": "Staff Development Day"
+  }
+ ],
+ "notes": "The calendar is marked subject to change. It lists the second semester as beginning January 4 (staff development day) with classes resuming January 5; May 21 is a third contingency day if needed."
+}

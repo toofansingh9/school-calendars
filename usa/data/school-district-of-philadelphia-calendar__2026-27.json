@@ -1,0 +1,149 @@
+{
+ "slug": "school-district-of-philadelphia-calendar",
+ "name": "The School District of Philadelphia",
+ "kind": "school-district",
+ "parent": "Pennsylvania",
+ "year": "2026-27",
+ "source_url": "https://www.philasd.org/calendar/",
+ "source_title": "The School District of Philadelphia – 2026-2027 Academic Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Term 1",
+   "start": "2026-08-24",
+   "end": "2026-11-05"
+  },
+  {
+   "name": "Term 2",
+   "start": "2026-11-06",
+   "end": "2027-01-25"
+  },
+  {
+   "name": "Term 3",
+   "start": "2027-01-26",
+   "end": "2027-04-06"
+  },
+  {
+   "name": "Term 4",
+   "start": "2027-04-07",
+   "end": "2027-06-09"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Yom Kippur",
+   "start": "2026-09-21",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "Indigenous Peoples' Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Election Day",
+   "start": "2026-11-03",
+   "end": "2026-11-03"
+  },
+  {
+   "name": "Veterans Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving recess",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter recess",
+   "start": "2026-12-23",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Dr. Martin Luther King Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Presidents' Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Eid al-Fitr",
+   "start": "2027-03-10",
+   "end": "2027-03-10"
+  },
+  {
+   "name": "Spring recess",
+   "start": "2027-03-22",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Eid al-Adha",
+   "start": "2027-05-17",
+   "end": "2027-05-17"
+  },
+  {
+   "name": "Election Day (tentative)",
+   "start": "2027-05-18",
+   "end": "2027-05-18"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-18",
+   "note": "Staff professional development; school closed for students"
+  },
+  {
+   "date": "2026-10-09",
+   "note": "Staff professional development; school closed for students"
+  },
+  {
+   "date": "2026-11-16",
+   "note": "Report card conferences; school closed for students"
+  },
+  {
+   "date": "2026-11-25",
+   "note": "Staff professional development; school closed for students"
+  },
+  {
+   "date": "2027-01-15",
+   "note": "Staff professional development; school closed for students"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "Report card conferences; school closed for students"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "Staff professional development; school closed for students"
+  },
+  {
+   "date": "2027-03-29",
+   "note": "Staff professional development; school closed for students"
+  },
+  {
+   "date": "2027-04-16",
+   "note": "Report card conferences; school closed for students"
+  }
+ ],
+ "notes": "August 24 is the first day for grades 1-12; kindergarten starts August 27. Board approved 2/26/2026."
+}

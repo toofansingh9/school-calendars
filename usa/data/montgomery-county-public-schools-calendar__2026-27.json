@@ -1,0 +1,98 @@
+{
+ "slug": "montgomery-county-public-schools-calendar",
+ "name": "Montgomery County Public Schools",
+ "kind": "school-district",
+ "parent": "Maryland",
+ "year": "2026-27",
+ "source_url": "https://www.montgomeryschoolsmd.org/siteassets/district/calendar/2026/0775.26_2026-27_SchoolCalendar.pdf",
+ "source_title": "MCPS – 2026–2027 School Calendar (0775.26, 5/26)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-25",
+   "end": "2027-06-11"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Non-instructional day",
+   "start": "2026-09-21",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "Election Day",
+   "start": "2026-11-03",
+   "end": "2026-11-03"
+  },
+  {
+   "name": "Thanksgiving holiday",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-24",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Dr. Martin Luther King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Presidents' Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-03-26",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Non-instructional day",
+   "start": "2027-04-22",
+   "end": "2027-04-22"
+  },
+  {
+   "name": "Non-instructional day",
+   "start": "2027-05-17",
+   "end": "2027-05-17"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-16",
+   "note": "Professional development day for staff"
+  },
+  {
+   "date": "2026-11-02",
+   "note": "Grading and planning for the end of term"
+  },
+  {
+   "date": "2027-01-25",
+   "note": "Grading and planning for the end of term"
+  },
+  {
+   "date": "2027-03-09",
+   "note": "Professional development day for staff"
+  },
+  {
+   "date": "2027-04-12",
+   "note": "Grading and planning for the end of term"
+  }
+ ],
+ "notes": "August 24 is a Student Transition Day for some grades; August 25 is the first day for all students and June 11 is an early-release last day. April 22, May 17 and June 14-17 are possible make-up days if schools close three or more days. MCPS documents disagree on the last day: the district's December 2025 announcement gave 16 June 2027, while the later calendar PDF used here (0775.26, May 2026) gives 11 June 2027. Confirm the last day with your school."
+}

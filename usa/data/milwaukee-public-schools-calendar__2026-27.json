@@ -1,0 +1,89 @@
+{
+ "slug": "milwaukee-public-schools-calendar",
+ "name": "Milwaukee Public Schools",
+ "kind": "school-district",
+ "parent": "Wisconsin",
+ "year": "2026-27",
+ "source_url": "https://www.milwaukeepublicschools.org/about/calendar",
+ "source_title": "Milwaukee Public Schools – 2026–27 District Calendar: Dates to Know (revised September 22, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-01",
+   "end": "2027-06-15"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Parent-Teacher Conference Day",
+   "start": "2026-10-23",
+   "end": "2026-10-23"
+  },
+  {
+   "name": "October Break",
+   "start": "2026-10-26",
+   "end": "2026-10-26"
+  },
+  {
+   "name": "Thanksgiving Break",
+   "start": "2026-11-25",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "MLK Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "February Break",
+   "start": "2027-02-22",
+   "end": "2027-02-22"
+  },
+  {
+   "name": "Parent-Teacher Conference Day",
+   "start": "2027-03-25",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-26",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-11-03",
+   "note": "Professional Development Day (students do not report)"
+  },
+  {
+   "date": "2026-11-24",
+   "note": "Professional Development Day (students do not report)"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "Record Day (students do not report)"
+  },
+  {
+   "date": "2027-04-30",
+   "note": "Professional Development Day (students do not report)"
+  }
+ ],
+ "notes": "Classes resume Jan. 4, 2027 after winter break; June 21-22 are emergency makeup days if needed. Individual schools may have additional non-attendance days."
+}

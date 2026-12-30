@@ -1,0 +1,93 @@
+{
+ "slug": "fulton-county-schools-calendar",
+ "name": "Fulton County Schools",
+ "kind": "school-district",
+ "parent": "Georgia",
+ "year": "2026-27",
+ "source_url": "https://resources.finalsite.net/images/v1746132446/fultonschoolsorg/kqqxnm6hmqm6q5glavcj/2026-27_Year_at_a_GlanceCalendar_TEXTVERSION.pdf",
+ "source_title": "Fulton County Schools – 2026-27 School Year Calendar (text version; calendar approved 12/19/2024)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First Semester",
+   "start": "2026-08-03",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Second Semester",
+   "start": "2027-01-05",
+   "end": "2027-05-27"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-09-21",
+   "end": "2026-09-23"
+  },
+  {
+   "name": "Holiday (Columbus Day)",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Thanksgiving Holidays",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King Jr. Holiday",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Winter Break (February)",
+   "start": "2027-02-15",
+   "end": "2027-02-17"
+  },
+  {
+   "name": "Holiday",
+   "start": "2027-03-15",
+   "end": "2027-03-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-04-05",
+   "end": "2027-04-09"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-24",
+   "note": "Professional Development/Teacher Workday (student holiday)"
+  },
+  {
+   "date": "2026-09-25",
+   "note": "Professional Development/Teacher Workday (student holiday)"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Professional Development/Teacher Workday (student holiday)"
+  },
+  {
+   "date": "2027-02-18",
+   "note": "Professional Development/Teacher Workday (student holiday)"
+  },
+  {
+   "date": "2027-02-19",
+   "note": "Professional Development/Teacher Workday (student holiday)"
+  }
+ ],
+ "notes": "179 instructional days: 88 in the first semester and 91 in the second. November 3 (Election Day) is a remote learning day, not a day off; the text version labels February 15-17 'Fall Break' while the graphic calendar calls it Winter Break, and the October 12 holiday is unnamed on the calendar."
+}

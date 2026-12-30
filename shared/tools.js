@@ -9,7 +9,8 @@
   function t(s) { return Date.parse(s + 'T00:00:00Z'); }
   function iso(ms) { return new Date(ms).toISOString().slice(0, 10); }
   function wd(ms) { var x = new Date(ms).getUTCDay(); return x > 0 && x < 6; }
-  function fmt(s) { var x = new Date(t(s)); return NAMES[x.getUTCDay()] + ' ' + x.getUTCDate() + ' ' + MONTHS[x.getUTCMonth()] + ' ' + x.getUTCFullYear(); }
+  var US = document.documentElement.lang === 'en-US';
+  function fmt(s) { var x = new Date(t(s)), dd = x.getUTCDate(), mm = MONTHS[x.getUTCMonth()]; return NAMES[x.getUTCDay()] + ' ' + (US ? mm + ' ' + dd + ',' : dd + ' ' + mm) + ' ' + x.getUTCFullYear(); }
   function span(a, b) { return a === b ? fmt(a) : fmt(a) + ' to ' + fmt(b); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function table(head, rows) {

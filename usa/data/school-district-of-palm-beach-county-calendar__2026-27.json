@@ -1,0 +1,88 @@
+{
+ "slug": "school-district-of-palm-beach-county-calendar",
+ "name": "School District of Palm Beach County",
+ "kind": "school-district",
+ "parent": "Florida",
+ "year": "2026-27",
+ "source_url": "https://www.palmbeachschools.org/studentsparents/school-calendar/2026-2027-key-dates",
+ "source_title": "Palm Beach County School District – 2026-2027 Key Dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "1st Semester",
+   "start": "2026-08-10",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "2nd Semester",
+   "start": "2027-01-05",
+   "end": "2027-05-27"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall Holiday",
+   "start": "2026-09-21",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "Fall Holiday",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving Holiday",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "M. L. King's Birthday",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Spring Holiday",
+   "start": "2027-03-10",
+   "end": "2027-03-10"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-22",
+   "end": "2027-03-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-12",
+   "note": "Secondary Duty Day/Elementary PDD"
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Secondary PDD/Elementary Duty Day"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Secondary Duty Day/Elementary PDD"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Secondary PDD/Elementary Duty Day"
+  },
+  {
+   "date": "2027-03-29",
+   "note": "Secondary Duty Day/Elementary PDD"
+  }
+ ],
+ "notes": "Semesters are the secondary-school semesters; elementary schools use trimesters starting August 10, November 4 and February 16. May 28, 2027 is a teacher duty day after the last student day."
+}

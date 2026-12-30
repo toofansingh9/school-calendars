@@ -1,0 +1,83 @@
+{
+ "slug": "tucson-unified-school-district-calendar",
+ "name": "Tucson Unified School District",
+ "kind": "school-district",
+ "parent": "Arizona",
+ "year": "2026-27",
+ "source_url": "https://www.tusd1.org/_theme/files/calendar/26-27/26-27%20TUSD%20Calendar%20ENG.pdf",
+ "source_title": "Tucson Unified School District – School Calendar 2026-2027 (board approved 9/16/2025)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-06",
+   "end": "2027-05-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Veteran's Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving Break",
+   "start": "2026-11-25",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Rodeo Break",
+   "start": "2027-02-25",
+   "end": "2027-02-26"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-22",
+   "end": "2027-03-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-09",
+   "note": "Grading Day (no school)"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "Grading Day (no school)"
+  },
+  {
+   "date": "2027-01-27",
+   "note": "Professional Learning Day Staff (no school)"
+  },
+  {
+   "date": "2027-03-03",
+   "note": "Professional Learning Day Staff (no school)"
+  },
+  {
+   "date": "2027-03-19",
+   "note": "Grading Day (no school)"
+  }
+ ],
+ "notes": "176 school days (first semester 85, second semester 91). Parent/teacher conference half days are Sept. 16-18 and Feb. 11-12; students are released one hour early every Wednesday."
+}

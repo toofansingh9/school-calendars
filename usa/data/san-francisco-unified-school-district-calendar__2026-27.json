@@ -1,0 +1,77 @@
+{
+ "slug": "san-francisco-unified-school-district-calendar",
+ "name": "San Francisco Unified School District",
+ "kind": "school-district",
+ "parent": "California",
+ "year": "2026-27",
+ "source_url": "https://www.sfusd.edu/sites/default/files/2026-01/ENGLISH%20%28Approved%29%20-%20SFUSD%202026-27%20SY%20Academic%20Calendar.pdf",
+ "source_title": "SFUSD – 2026-27 SY District-Wide Calendar (approved)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Fall semester",
+   "start": "2026-08-17",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Spring semester",
+   "start": "2027-01-04",
+   "end": "2027-06-02"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day Holiday",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Indigenous People's Day Holiday",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Veteran's Day Holiday",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Fall Recess",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Recess",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King Holiday",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Lunar New Year Observance",
+   "start": "2027-02-05",
+   "end": "2027-02-05"
+  },
+  {
+   "name": "President's Day Holiday",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Recess",
+   "start": "2027-03-26",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Memorial Day Holiday",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "180 instructional days (fall 82, spring 98). Professional development days Aug. 11-13 and a teacher work day Aug. 14 fall before the first day; Cesar Chavez Day is observed March 31 within Spring Recess."
+}

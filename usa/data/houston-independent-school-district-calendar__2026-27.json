@@ -1,0 +1,77 @@
+{
+ "slug": "houston-independent-school-district-calendar",
+ "name": "Houston Independent School District",
+ "kind": "school-district",
+ "parent": "Texas",
+ "year": "2026-27",
+ "source_url": "https://www.houstonisd.org/fs/resource-manager/view/86c8b85e-6fff-4100-ab1b-14fcfedb2783",
+ "source_title": "HISD – Yearly Calendar 2026-2027 (updated 4/6/2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-10",
+   "end": "2027-05-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Recess (Thanksgiving)",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Recess and New Year's Day",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "MLK Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Recess",
+   "start": "2027-03-08",
+   "end": "2027-03-12"
+  },
+  {
+   "name": "Recess",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-21",
+   "note": "Staff PD Day (no classes)"
+  },
+  {
+   "date": "2026-10-09",
+   "note": "Staff PD Day (no classes)"
+  },
+  {
+   "date": "2026-11-06",
+   "note": "Staff PD Day (no classes)"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Staff PD Day (no classes)"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Staff PD Day (no classes)"
+  },
+  {
+   "date": "2027-04-16",
+   "note": "Staff PD Day (no classes)"
+  }
+ ],
+ "notes": "Grading cycles: Aug. 10-Sep. 18, Sep. 22-Oct. 30, Nov. 2-Dec. 18, Jan. 5-Feb. 19, Feb. 22-Apr. 15, Apr. 19-May 28. Last day for teachers is June 1, 2027."
+}

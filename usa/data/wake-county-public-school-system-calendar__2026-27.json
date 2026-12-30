@@ -1,0 +1,103 @@
+{
+ "slug": "wake-county-public-school-system-calendar",
+ "name": "Wake County Public School System",
+ "kind": "school-district",
+ "parent": "North Carolina",
+ "year": "2026-27",
+ "source_url": "https://resources.finalsite.net/images/v1778096919/wcpssnet/dkqqczo2zmmq4j9gaay1/26-27TRADupdated5-6-26.pdf",
+ "source_title": "WCPSS – 2026-2027 Traditional Calendar (updated 5-6-26)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-24",
+   "end": "2027-06-09"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Holiday (Labor Day)",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Holiday (Veterans Day)",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving break",
+   "start": "2026-11-25",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Holiday (Martin Luther King Jr. Day)",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-03-29",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Holiday (Memorial Day)",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-21",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2026-10-12",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2026-12-21",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2026-12-22",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2027-01-19",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2027-03-10",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2027-04-05",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2027-05-17",
+   "note": "Teacher workday"
+  }
+ ],
+ "notes": "Traditional calendar only; year-round and modified schools differ. The calendar marks days only as holiday, vacation day or teacher workday; Dec 21-22 are teacher workdays, and Oct 12, Feb 15 and Apr 5 are listed as weather make-up days. The last student day was read from the calendar grid of the district's PDF, which has no written list of dates; confirm it with your school."
+}

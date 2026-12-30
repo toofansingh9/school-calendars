@@ -1,0 +1,88 @@
+{
+ "slug": "jefferson-county-public-schools-calendar",
+ "name": "Jefferson County Public Schools",
+ "kind": "school-district",
+ "parent": "Kentucky",
+ "year": "2026-27",
+ "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4298/Jcps/bd47a88b-6538-4e35-89fc-027ec5ec98b4/26-27-ParentCalendar.pdf",
+ "source_title": "Jefferson County Public Schools – School Calendar 2026-27 (Parent Calendar, linked from jefferson.kyschools.us Calendar at a Glance)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-06",
+   "end": "2027-05-24"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-09-28",
+   "end": "2026-10-02"
+  },
+  {
+   "name": "Election Day",
+   "start": "2026-11-03",
+   "end": "2026-11-03"
+  },
+  {
+   "name": "Thanksgiving Break",
+   "start": "2026-11-25",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-29",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Oaks Day",
+   "start": "2027-04-30",
+   "end": "2027-04-30"
+  },
+  {
+   "name": "Election Day",
+   "start": "2027-05-18",
+   "end": "2027-05-18"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-23",
+   "note": "Family-Teacher Conferences (teacher attendance only)"
+  },
+  {
+   "date": "2026-11-02",
+   "note": "Professional-Development Gold Day (teacher attendance only)"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Professional-Development Gold Day (teacher attendance only)"
+  },
+  {
+   "date": "2027-02-16",
+   "note": "Family-Teacher Conferences (teacher attendance only)"
+  },
+  {
+   "date": "2027-03-26",
+   "note": "Professional-Development Flex Day (teacher attendance only)"
+  }
+ ],
+ "notes": "First and last days for students are 8/6 and 5/24; make-up days for students are 5/25, 5/26, 5/27, 5/28, 6/1 and 6/2, and Memorial Day (5/31) is listed as no school. The calendar also lists 9/28 as a Professional-Development Flex Day, which falls inside Fall Break."
+}

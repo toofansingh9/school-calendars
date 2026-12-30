@@ -1,0 +1,9 @@
+/* theme: Varsity: warm paper, navy ink, oxblood accent, tall condensed heads */
+@import url("./tokens.css");
+@import url("./base.css");
+@import url("./site.css");
+.card strong { color: var(--color-accent); }
+.note { background: var(--color-accent-soft); }
+.page-head h1, .hero h1 { text-transform: uppercase; }
+.card { border-bottom: 4px solid var(--color-accent); background: var(--color-plate); }
+.well { background: var(--color-paper-2); }

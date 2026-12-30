@@ -1,0 +1,105 @@
+{
+ "slug": "chicago-public-schools-calendar",
+ "name": "Chicago Public Schools",
+ "kind": "school-district",
+ "parent": "Illinois",
+ "year": "2026-27",
+ "source_url": "https://cdn.bfldr.com/MXCD21SV/as/pw6ckf4sckrxgv5xk9j59hsw/EDUC_District_Calendar_626857_Calend_Fam_SY26-27_D_EN_SP_02222026",
+ "source_title": "2026–2027 CPS Family Calendar – Elementary and High Schools (last update 3.5.2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-24",
+   "end": "2027-06-11"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Indigenous Peoples' Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "General Election (observed in lieu of Veterans Day)",
+   "start": "2026-11-03",
+   "end": "2026-11-03"
+  },
+  {
+   "name": "No students or teachers in school",
+   "start": "2026-11-23",
+   "end": "2026-11-25"
+  },
+  {
+   "name": "Thanksgiving Holiday",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter vacation",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Presidents' Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring vacation",
+   "start": "2027-03-22",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-25",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2026-11-02",
+   "note": "Parent-Teacher Conference Day (non-attendance day)"
+  },
+  {
+   "date": "2026-11-11",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2027-02-23",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2027-04-06",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2027-04-12",
+   "note": "Parent-Teacher Conference Day (non-attendance day)"
+  }
+ ],
+ "notes": "PDF linked from cps.edu/calendar. Quarters end October 23, January 22, April 2 and June 11; preschool runs August 25 to June 10. Professional development days August 17-21 and June 14 fall outside the student year."
+}

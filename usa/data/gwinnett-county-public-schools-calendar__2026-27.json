@@ -1,0 +1,67 @@
+{
+ "slug": "gwinnett-county-public-schools-calendar",
+ "name": "Gwinnett County Public Schools",
+ "kind": "school-district",
+ "parent": "Georgia",
+ "year": "2026-27",
+ "source_url": "https://www.gcpsk12.org/fs/resource-manager/view/b645b53e-9028-4f72-93f9-edead1c24753",
+ "source_title": "Gwinnett County Public Schools – 2026-27 School Year Calendar (approved)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "1st Semester",
+   "start": "2026-08-05",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "2nd Semester",
+   "start": "2027-01-05",
+   "end": "2027-05-26"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Thanksgiving Break",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "MLK Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Student/Teacher Holidays",
+   "start": "2027-02-12",
+   "end": "2027-02-16"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-04-05",
+   "end": "2027-04-09"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-01-04",
+   "note": "Teacher Planning/Staff Development (Student Holiday)"
+  }
+ ],
+ "notes": "Digital Learning Days are September 18, November 3 and March 19. Teacher pre-planning (July 27-August 4) and post-planning (May 27-28) fall outside the student year."
+}

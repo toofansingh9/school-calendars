@@ -1,0 +1,82 @@
+{
+ "slug": "long-beach-unified-school-district-calendar",
+ "name": "Long Beach Unified School District",
+ "kind": "school-district",
+ "parent": "California",
+ "year": "2026-27",
+ "source_url": "https://www.lbschools.net/fs/resource-manager/view/2b1319b2-d6ec-460a-88d5-98598d6f3ba5",
+ "source_title": "Long Beach Unified School District – 2026-2027 School Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Fall semester",
+   "start": "2026-08-25",
+   "end": "2027-01-22"
+  },
+  {
+   "name": "Spring semester",
+   "start": "2027-01-25",
+   "end": "2027-06-10"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Veterans Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "M. L. King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Lincoln's Day",
+   "start": "2027-02-08",
+   "end": "2027-02-08"
+  },
+  {
+   "name": "Washington's Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Admission Day",
+   "start": "2027-04-02",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-04-05",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-11-02",
+   "note": "Professional Development – no school for students"
+  }
+ ],
+ "notes": "First quarter ends Oct. 27 and third quarter ends March 30. This is the traditional calendar; CAMS and Sato have a separate calendar."
+}

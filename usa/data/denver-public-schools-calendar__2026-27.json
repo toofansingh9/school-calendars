@@ -1,0 +1,78 @@
+{
+ "slug": "denver-public-schools-calendar",
+ "name": "Denver Public Schools",
+ "kind": "school-district",
+ "parent": "Colorado",
+ "year": "2026-27",
+ "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4086/Dps/7213239b-4f99-4fa5-be53-886b3b5158f2/DPS-Calendar-2026-27_ENGLISH.pdf",
+ "source_title": "Denver Public Schools – School Year Calendar 2026-27",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-24",
+   "end": "2027-06-04"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Thanksgiving break",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Dr. Martin Luther King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "President's Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-03-29",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-28",
+   "note": "Planning and professional learning day"
+  },
+  {
+   "date": "2026-10-30",
+   "note": "Planning and professional learning day"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Planning and professional learning day"
+  },
+  {
+   "date": "2027-02-26",
+   "note": "Planning and professional learning day"
+  },
+  {
+   "date": "2027-04-30",
+   "note": "Planning and professional learning day"
+  }
+ ],
+ "notes": "Calendar PDF is linked from https://www.dpsk12.org/calendars/. First day is for K-12 (ECE starts August 25); the last day, June 4, is an early release, and October 12 is marked as a conference day."
+}

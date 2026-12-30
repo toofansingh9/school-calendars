@@ -1,0 +1,97 @@
+{
+ "slug": "cypress-fairbanks-isd-school-calendar",
+ "name": "Cypress-Fairbanks Independent School District",
+ "kind": "school-district",
+ "parent": "Texas",
+ "year": "2026-27",
+ "source_url": "https://resources.finalsite.net/images/v1762825381/cfisdnet/d3lxf3jlmr8lbbismnu7/DistrictCalendar2026-27-V1.pdf",
+ "source_title": "Cypress-Fairbanks ISD – 2026-2027 District Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Grading period 1",
+   "start": "2026-08-12",
+   "end": "2026-10-08"
+  },
+  {
+   "name": "Grading period 2",
+   "start": "2026-10-19",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Grading period 3",
+   "start": "2027-01-05",
+   "end": "2027-03-11"
+  },
+  {
+   "name": "Grading period 4",
+   "start": "2027-03-22",
+   "end": "2027-05-27"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Student/staff holiday (Labor Day)",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall break",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Thanksgiving break",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Student/staff holiday (Martin Luther King Jr. Day)",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Student/staff holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-09",
+   "note": "Teacher work day / school closure make-up day; student holiday"
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Teacher work day / school closure make-up day; student holiday"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Professional day; student holiday"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Professional day; student holiday"
+  },
+  {
+   "date": "2027-03-12",
+   "note": "Teacher work day / school closure make-up day; student holiday"
+  },
+  {
+   "date": "2027-04-26",
+   "note": "Professional day; student holiday"
+  }
+ ],
+ "notes": "The calendar labels all breaks 'Student/Staff Holiday'. Oct 9 and Mar 12 are also inclement weather days; grading periods are the same for elementary and secondary."
+}

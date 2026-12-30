@@ -1,0 +1,83 @@
+{
+ "slug": "baltimore-county-public-schools-calendar",
+ "name": "Baltimore County Public Schools",
+ "kind": "school-district",
+ "parent": "Maryland",
+ "year": "2026-27",
+ "source_url": "https://cdnsm5-ss3.sharpschool.com/UserFiles/Servers/Server_2744/File/Calendars/2026-2027/26-27%20BCPS%20Pre-Labor%20Day%20Calendar.pdf",
+ "source_title": "Baltimore County Public Schools – 2026-2027 School Year Calendar (Pre-Labor Day Start), adopted 11/04/25",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-31",
+   "end": "2027-06-17"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Election Day",
+   "start": "2026-11-03",
+   "end": "2026-11-03"
+  },
+  {
+   "name": "Thanksgiving Holiday",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-24",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Dr. Martin Luther King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Presidents' Day, Washington's Birthday",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-22",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-21",
+   "note": "Systemwide Professional Development Day – schools closed for students (Yom Kippur)"
+  },
+  {
+   "date": "2026-10-16",
+   "note": "Systemwide Professional Development Day / MSEA Convention – schools closed for students"
+  },
+  {
+   "date": "2027-01-19",
+   "note": "Systemwide Professional Development Day – schools closed for students"
+  },
+  {
+   "date": "2027-03-10",
+   "note": "Systemwide Professional Development Day – schools closed for students (Eid al-Fitr)"
+  },
+  {
+   "date": "2027-05-17",
+   "note": "Systemwide Professional Development Day – schools closed for students (Eid al-Adha)"
+  }
+ ],
+ "notes": "June 17 is the last day only if all three inclement weather make-up days (June 15-17) are used; with no emergency closures the year ends for students on June 14. Schools are also closed for elementary students on November 16 (conference day), and schools close 3 hours early on Nov 25 and Dec 23."
+}

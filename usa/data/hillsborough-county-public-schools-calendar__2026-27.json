@@ -1,0 +1,92 @@
+{
+ "slug": "hillsborough-county-public-schools-calendar",
+ "name": "Hillsborough County Public Schools",
+ "kind": "school-district",
+ "parent": "Florida",
+ "year": "2026-27",
+ "source_url": "https://www.hillsboroughschools.org/page/calendar26-27/",
+ "source_title": "Hillsborough County Public Schools – 2026-2027 Student Academic Calendar (Board Approved 6/17/2025, updated 3/24/26)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "1st Semester",
+   "start": "2026-08-10",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "2nd Semester",
+   "start": "2027-01-05",
+   "end": "2027-05-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Non-Student Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Veterans Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Non-Student Day",
+   "start": "2027-01-04",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "Martin Luther King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Florida State Fair",
+   "start": "2027-02-12",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Presidents' Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Strawberry Festival",
+   "start": "2027-03-08",
+   "end": "2027-03-08"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-22",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Non-Student Day",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Non-Student Day",
+   "start": "2027-04-16",
+   "end": "2027-04-16"
+  }
+ ],
+ "training_days": [],
+ "notes": "Grading periods end October 9, December 18, March 12 and May 28. Tentative hurricane make-up days if needed: October 12, November 11, November 23-25 and January 4; students are released early every Monday."
+}

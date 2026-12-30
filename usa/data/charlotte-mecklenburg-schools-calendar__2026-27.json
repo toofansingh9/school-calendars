@@ -1,0 +1,95 @@
+{
+ "slug": "charlotte-mecklenburg-schools-calendar",
+ "name": "Charlotte-Mecklenburg Schools",
+ "kind": "school-district",
+ "parent": "North Carolina",
+ "year": "2026-27",
+ "source_url": "https://resources.finalsite.net/images/v1787851005/cmsk12ncus/fiiv2h4ezrdlgrofzqvh/CMSTraditionalCalendar26-27.pdf",
+ "source_title": "CMS – 2026-2027 Calendar Key Dates",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-25",
+   "end": "2027-06-09"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Veterans Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving break",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "MLK, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-03-29",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-21",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2026-10-02",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2026-11-02",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2026-11-25",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Teacher workday"
+  },
+  {
+   "date": "2027-03-25",
+   "note": "Teacher workday"
+  }
+ ],
+ "notes": "Quarters end Oct 30, Jan 21, Mar 24 and Jun 9. Makeup days in order are Jan 18, Feb 15, Mar 25, Jun 10 and Jun 11; calendar approved by the Board of Education on April 8, 2025."
+}

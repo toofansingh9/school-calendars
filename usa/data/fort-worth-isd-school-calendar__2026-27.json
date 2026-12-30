@@ -1,0 +1,88 @@
+{
+ "slug": "fort-worth-isd-school-calendar",
+ "name": "Fort Worth Independent School District",
+ "kind": "school-district",
+ "parent": "Texas",
+ "year": "2026-27",
+ "source_url": "https://resources.finalsite.net/images/v1789593116/fwisdorg/jucfh8l7efkl4n1nio8g/Calendar-2026-2027_Traditional-English.pdf",
+ "source_title": "Fort Worth ISD 2026-2027 Traditional Calendar (Board approved 4/28/26; linked from fwisd.org/calendars)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Fall semester",
+   "start": "2026-08-10",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Spring semester",
+   "start": "2027-01-05",
+   "end": "2027-05-21"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-10-09",
+   "end": "2026-10-09"
+  },
+  {
+   "name": "Indigenous Peoples' Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Thanksgiving Break",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "MLK Jr Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-21",
+   "note": "Staff day (no students)"
+  },
+  {
+   "date": "2026-10-08",
+   "note": "Staff day (no students)"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Staff day (no students)"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Staff day (no students)"
+  },
+  {
+   "date": "2027-03-29",
+   "note": "Staff day (no students)"
+  }
+ ],
+ "notes": "Traditional calendar; dates are marked subject to change. Six-week grading periods: Aug. 10-Sep. 18, Sep. 22-Oct. 30, Nov. 2-Dec. 18, Jan. 5-Feb. 12, Feb. 16-Apr. 9, Apr. 12-May 21; ADSY, intersessional and Early College High School at TCC campuses follow separate calendars."
+}

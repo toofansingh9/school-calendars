@@ -1,0 +1,76 @@
+{
+ "slug": "fresno-unified-school-district-calendar",
+ "name": "Fresno Unified School District",
+ "kind": "school-district",
+ "parent": "California",
+ "year": "2026-27",
+ "source_url": "https://www.fresnounified.org/fs/resource-manager/view/41403710-a712-4ea9-ae64-5e371c9d794d",
+ "source_title": "Fresno Unified School District – Academic Calendar for the 2026/2027 School Year (board revised/approved March 11, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-17",
+   "end": "2027-06-10"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Veteran's Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-08"
+  },
+  {
+   "name": "M.L. King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Lincoln's Birthday (observed)",
+   "start": "2027-02-08",
+   "end": "2027-02-08"
+  },
+  {
+   "name": "Presidents' Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-22",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-12",
+   "note": "District Buy Back Day (non-student day)"
+  },
+  {
+   "date": "2027-03-08",
+   "note": "District Buy Back Day (non-student day)"
+  }
+ ],
+ "notes": "180 teaching days; semesters end Dec. 18, 2026 (82 days) and June 10, 2027 (98 days). Reporting periods end Oct. 16, Dec. 18, March 19 and June 10; many Tuesdays are early release."
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "pinellas-county-schools-calendar",
+ "name": "Pinellas County Schools",
+ "kind": "school-district",
+ "parent": "Florida",
+ "year": "2026-27",
+ "source_url": "https://resources.finalsite.net/images/v1793382706/pcsborg/gowdjb0bu2slnndunnzt/2026-27PreK-12StudentCalendar.pdf",
+ "source_title": "Pinellas County Schools – 2026-2027 PreK-12 Student Calendar (linked from pcsb.org 2026-2027 Student Calendar page)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First Semester",
+   "start": "2026-08-11",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Second Semester",
+   "start": "2027-01-05",
+   "end": "2027-05-27"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Schools closed for students (Hurricane Makeup Day)",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Schools closed for students (Veterans Day; Hurricane Makeup Day)",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving Holidays",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Schools closed for students (Hurricane Makeup Day)",
+   "start": "2027-01-04",
+   "end": "2027-01-04"
+  },
+  {
+   "name": "Martin Luther King, Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Presidents' Day (Hurricane Makeup Day)",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Holidays",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Holiday – schools closed for students (Hurricane Makeup Day)",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Schools closed for students (Hurricane Makeup Day)",
+   "start": "2027-04-23",
+   "end": "2027-04-23"
+  }
+ ],
+ "training_days": [],
+ "notes": "First day for students is August 11 and last day is May 27 (released 2 hours early); quarters end Oct 9, Dec 18, Mar 12 and May 27. Seven of the closed days are marked as hurricane makeup days, and the calendar lists the breaks including weekends (Nov 21-29, Dec 19-Jan 3, Mar 13-21)."
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "cobb-county-school-district-calendar",
+ "name": "Cobb County School District",
+ "kind": "school-district",
+ "parent": "Georgia",
+ "year": "2026-27",
+ "source_url": "https://media.cobbk12.org/media/WWWCobb/medialib/2026-2027-staff-use-calendar.6d50b7128535.pdf",
+ "source_title": "Cobb County School District – 2026-2027 Staff Use Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First semester",
+   "start": "2026-08-03",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Second semester",
+   "start": "2027-01-05",
+   "end": "2027-05-19"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall break",
+   "start": "2026-09-21",
+   "end": "2026-09-25"
+  },
+  {
+   "name": "Thanksgiving holidays",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter holidays",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "MLK, Jr. Holiday",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Winter break",
+   "start": "2027-02-15",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-04-05",
+   "end": "2027-04-09"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-11-03",
+   "note": "Election Day: student holiday; local school professional learning day"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Student holiday; teacher workday"
+  }
+ ],
+ "notes": "Dates are from the district's staff-use calendar dated 4/23/26. Dec 17-18 and May 17-19 are early release days."
+}

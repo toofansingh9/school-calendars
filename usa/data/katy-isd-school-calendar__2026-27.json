@@ -1,0 +1,92 @@
+{
+ "slug": "katy-isd-school-calendar",
+ "name": "Katy Independent School District",
+ "kind": "school-district",
+ "parent": "Texas",
+ "year": "2026-27",
+ "source_url": "https://resources.finalsite.net/images/v1783527580/katyisdorg/katyisdorg/vkse9zls1cuhirrrbcfy/instructional_calendar_2026-27.pdf",
+ "source_title": "Katy ISD Instructional Calendar 2026-2027 (approved by the Board of Trustees January 20, 2026; linked from katyisd.org/our-district/our-calendar)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "Fall Semester",
+   "start": "2026-08-12",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Spring Semester",
+   "start": "2027-01-05",
+   "end": "2027-05-26"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Holiday (Labor Day)",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-10-09",
+   "end": "2026-10-13"
+  },
+  {
+   "name": "Holiday (Thanksgiving)",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Holiday (Martin Luther King Jr. Day)",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Holiday (Presidents' Day)",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-08",
+   "end": "2027-03-12"
+  },
+  {
+   "name": "Holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-29"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-09-18",
+   "note": "Campus Professional Learning Day – no students"
+  },
+  {
+   "date": "2026-10-23",
+   "note": "Campus Professional Learning Day – no students"
+  },
+  {
+   "date": "2026-11-02",
+   "note": "Campus Professional Learning Day – no students"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Campus Day – no students"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "Campus Professional Learning Day – no students"
+  },
+  {
+   "date": "2027-04-09",
+   "note": "Campus Professional Learning Day – no students"
+  }
+ ],
+ "notes": "First day of school is August 12; December 18 (end of semester) and May 26 (last day of school) are early dismissal days. 172 days of instruction; the calendar lists most holidays only as 'Holiday • Students and Staff', so the names in brackets are added."
+}

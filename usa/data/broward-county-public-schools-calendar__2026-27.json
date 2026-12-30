@@ -1,0 +1,89 @@
+{
+ "slug": "broward-county-public-schools-calendar",
+ "name": "Broward County Public Schools",
+ "kind": "school-district",
+ "parent": "Florida",
+ "year": "2026-27",
+ "source_url": "https://www.browardschools.com/bcps-departments/office-of-communications/accessible-school-year-calendar/202627-school-calendar",
+ "source_title": "Broward County Public Schools – 2026/27 School Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First semester",
+   "start": "2026-08-10",
+   "end": "2027-01-07"
+  },
+  {
+   "name": "Second semester",
+   "start": "2027-01-11",
+   "end": "2027-05-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Schools closed",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2026-09-21",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Schools closed (Winter Break)",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2027-03-10",
+   "end": "2027-03-10"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2027-03-22",
+   "end": "2027-03-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-12",
+   "note": "Employee Planning Day"
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Employee Planning Day"
+  },
+  {
+   "date": "2027-01-08",
+   "note": "Employee Planning Day"
+  },
+  {
+   "date": "2027-03-19",
+   "note": "Employee Planning Day"
+  }
+ ],
+ "notes": "Revised by the School Board on December 8, 2026: January 4 became a school day, the planning day moved to January 8, the first semester runs through January 7 and the third quarter begins January 11. Early release days are October 9, December 18, February 12, March 18, April 30 and May 28."
+}

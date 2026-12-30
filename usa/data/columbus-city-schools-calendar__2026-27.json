@@ -1,0 +1,73 @@
+{
+ "slug": "columbus-city-schools-calendar",
+ "name": "Columbus City Schools",
+ "kind": "school-district",
+ "parent": "Ohio",
+ "year": "2026-27",
+ "source_url": "https://www.ccsoh.us/fs/resource-manager/view/725b571e-bf85-43dc-b73e-388e69b9744b",
+ "source_title": "Columbus City Schools – 2026-2027 Traditional School Year Calendar",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-20",
+   "end": "2027-05-27"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Wellness Week",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "MLK Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Compensatory Day for Parent Conferences (students not in attendance)",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-26",
+   "end": "2027-04-02"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-16",
+   "note": "Teacher Workday & PD Day (students not in attendance)"
+  },
+  {
+   "date": "2026-10-19",
+   "note": "Records Day (students not in attendance)"
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Teacher Workday & PD Day (students not in attendance)"
+  },
+  {
+   "date": "2027-01-15",
+   "note": "Records Day (students not in attendance)"
+  },
+  {
+   "date": "2027-03-25",
+   "note": "Records Day (students not in attendance)"
+  }
+ ],
+ "notes": "First day is Aug. 20 for grades 1-12, Aug. 25 for Kindergarten and Sept. 8 for Pre-K. Quarters end Oct. 15, Jan. 14, March 24 and May 27; this is the traditional calendar (year-round schools have their own)."
+}

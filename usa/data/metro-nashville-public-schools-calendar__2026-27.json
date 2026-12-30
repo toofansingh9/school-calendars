@@ -1,0 +1,95 @@
+{
+ "slug": "metro-nashville-public-schools-calendar",
+ "name": "Metro Nashville Public Schools",
+ "kind": "school-district",
+ "parent": "Tennessee",
+ "year": "2026-27",
+ "source_url": "https://www.mnps.org/fs/resource-manager/view/38f5aa70-b3f4-4c94-89fd-4fd7e5d31c68",
+ "source_title": "Metro Nashville Public Schools – 2026-2027 District Calendar (revised 2/9/26)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "First quarter",
+   "start": "2026-08-11",
+   "end": "2026-10-08"
+  },
+  {
+   "name": "Second quarter",
+   "start": "2026-10-19",
+   "end": "2026-12-18"
+  },
+  {
+   "name": "Third quarter",
+   "start": "2027-01-05",
+   "end": "2027-03-05"
+  },
+  {
+   "name": "Fourth quarter",
+   "start": "2027-03-08",
+   "end": "2027-05-25"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Fall Break",
+   "start": "2026-10-12",
+   "end": "2026-10-16"
+  },
+  {
+   "name": "Parent conference day",
+   "start": "2026-11-03",
+   "end": "2026-11-03"
+  },
+  {
+   "name": "Veterans Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving holiday",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break holiday",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "MLK holiday",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-22",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Spring Holiday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-09",
+   "note": "Stockpiled PD Day (students do not report)"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Stockpiled PD Day (students do not report)"
+  },
+  {
+   "date": "2027-02-15",
+   "note": "Stockpiled PD Day (students do not report)"
+  }
+ ],
+ "notes": "Aug. 11-12 are full days for grades 1-12 and half days for Pre-K and K. Dec. 18, March 19 and May 25 are half days for all students; stockpiled PD days and holidays are potential snow make-up days."
+}

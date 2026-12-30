@@ -1,0 +1,97 @@
+{
+ "slug": "duval-county-public-schools-calendar",
+ "name": "Duval County Public Schools",
+ "kind": "school-district",
+ "parent": "Florida",
+ "year": "2026-27",
+ "source_url": "https://www.duvalschools.org/page/calendar2627/",
+ "source_title": "Duval County Public Schools – Academic Calendar 2026-2027",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-10",
+   "end": "2027-05-28"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Schools closed (Labor Day)",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Schools closed (Veterans Day)",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving break",
+   "start": "2026-11-23",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Schools closed (Martin Luther King Jr. Day)",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Schools closed (Presidents' Day)",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Spring break",
+   "start": "2027-03-15",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Schools closed",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Weather day",
+   "start": "2027-03-29",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Weather day",
+   "start": "2027-04-26",
+   "end": "2027-04-26"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-12",
+   "note": "Employee planning/inservice"
+  },
+  {
+   "date": "2026-10-13",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "Employee planning/inservice"
+  },
+  {
+   "date": "2027-01-05",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2027-03-11",
+   "note": "Professional development day"
+  },
+  {
+   "date": "2027-03-12",
+   "note": "Employee planning/inservice"
+  }
+ ],
+ "notes": "The page lists closures only as 'Schools Closed' or 'Schools/Admin Offices Closed' without naming them. Grading periods end Oct 9, Dec 18, Mar 10 and May 28."
+}

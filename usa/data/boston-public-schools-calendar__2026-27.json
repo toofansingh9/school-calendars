@@ -1,0 +1,87 @@
+{
+ "slug": "boston-public-schools-calendar",
+ "name": "Boston Public Schools",
+ "kind": "school-district",
+ "parent": "Massachusetts",
+ "year": "2026-27",
+ "source_url": "https://www.bostonpublicschools.org/district-calendar",
+ "source_title": "Boston Public Schools – SY26-27 BPS District Calendar (reviewed 03/23/2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-09-08",
+   "end": "2027-06-22"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Indigenous Peoples Day",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Veterans Day",
+   "start": "2026-11-11",
+   "end": "2026-11-11"
+  },
+  {
+   "name": "Thanksgiving Recess",
+   "start": "2026-11-26",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Recess",
+   "start": "2026-12-24",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "M.L. King Jr. Day",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Presidents Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "February Recess",
+   "start": "2027-02-16",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Good Friday",
+   "start": "2027-03-26",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Patriots' Day",
+   "start": "2027-04-19",
+   "end": "2027-04-19"
+  },
+  {
+   "name": "Spring Recess",
+   "start": "2027-04-20",
+   "end": "2027-04-23"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  },
+  {
+   "name": "Juneteenth (observed)",
+   "start": "2027-06-18",
+   "end": "2027-06-18"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2027-01-04",
+   "note": "Teachers/paras report from winter recess; students return January 5"
+  }
+ ],
+ "notes": "Dates read from the 'Download SY26-27 District Calendar' PDF linked on the district calendar page (Google Drive file 1KtPFtg3OGpbM87Po8HYEO8NgV9tmyN6j). Grades 1-12 start Sept. 8, Pre-K and Kindergarten Sept. 10; June 22 is the last day (180 days) if no days are lost to cancellations; last day for seniors is June 7."
+}

@@ -1,0 +1,112 @@
+{
+ "slug": "loudoun-county-public-schools-calendar",
+ "name": "Loudoun County Public Schools",
+ "kind": "school-district",
+ "parent": "Virginia",
+ "year": "2026-27",
+ "source_url": "https://www.lcps.org/o/hr/page/school-calendar/",
+ "source_title": "Loudoun County Public Schools – School Calendar, 2026-27 School Year (approved February 2025, last updated July 10, 2026)",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-17",
+   "end": "2027-06-11"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Student Holiday",
+   "start": "2026-09-04",
+   "end": "2026-09-04"
+  },
+  {
+   "name": "Holiday (Labor Day)",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Holiday (Yom Kippur)",
+   "start": "2026-09-21",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "Holiday (Indigenous Peoples' Day)",
+   "start": "2026-10-12",
+   "end": "2026-10-12"
+  },
+  {
+   "name": "Student Holiday",
+   "start": "2026-10-29",
+   "end": "2026-10-30"
+  },
+  {
+   "name": "Student Holiday",
+   "start": "2026-11-02",
+   "end": "2026-11-03"
+  },
+  {
+   "name": "Holiday (Diwali)",
+   "start": "2026-11-09",
+   "end": "2026-11-09"
+  },
+  {
+   "name": "Thanksgiving Break",
+   "start": "2026-11-25",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Winter Break",
+   "start": "2026-12-21",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Holiday (Martin Luther King Jr. Day)",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Student Holiday",
+   "start": "2027-01-25",
+   "end": "2027-01-25"
+  },
+  {
+   "name": "Holiday (Lunar New Year)",
+   "start": "2027-02-05",
+   "end": "2027-02-05"
+  },
+  {
+   "name": "Holiday (Presidents' Day)",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Student Holiday",
+   "start": "2027-03-08",
+   "end": "2027-03-08"
+  },
+  {
+   "name": "Holiday (Eid al Fitr)",
+   "start": "2027-03-09",
+   "end": "2027-03-09"
+  },
+  {
+   "name": "Spring Break",
+   "start": "2027-03-22",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Student Holiday",
+   "start": "2027-04-12",
+   "end": "2027-04-12"
+  },
+  {
+   "name": "Holiday (Memorial Day)",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [],
+ "notes": "First day of school is August 17, 2026 and last day is June 11, 2027 (180 days). Quarters end October 28, January 22, April 9 and June 11; the page lists student holidays without saying which are staff development days."
+}

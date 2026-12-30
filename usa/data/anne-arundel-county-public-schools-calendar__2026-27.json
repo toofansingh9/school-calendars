@@ -1,0 +1,100 @@
+{
+ "slug": "anne-arundel-county-public-schools-calendar",
+ "name": "Anne Arundel County Public Schools",
+ "kind": "school-district",
+ "parent": "Maryland",
+ "year": "2026-27",
+ "source_url": "https://www.aacps.org/o/aacps/page/school-calendar",
+ "source_title": "AACPS School Calendar – 2026-2027 School Year",
+ "checked": "2026-12-30",
+ "status": "verified",
+ "terms": [
+  {
+   "name": "School year",
+   "start": "2026-08-24",
+   "end": "2027-06-11"
+  }
+ ],
+ "holidays": [
+  {
+   "name": "Labor Day",
+   "start": "2026-09-07",
+   "end": "2026-09-07"
+  },
+  {
+   "name": "Yom Kippur",
+   "start": "2026-09-21",
+   "end": "2026-09-21"
+  },
+  {
+   "name": "Election Day",
+   "start": "2026-11-03",
+   "end": "2026-11-03"
+  },
+  {
+   "name": "Parent/Teacher Conferences (schools closed for all students)",
+   "start": "2026-11-23",
+   "end": "2026-11-24"
+  },
+  {
+   "name": "Thanksgiving Holiday",
+   "start": "2026-11-25",
+   "end": "2026-11-27"
+  },
+  {
+   "name": "Christmas/Winter Break",
+   "start": "2026-12-24",
+   "end": "2026-12-31"
+  },
+  {
+   "name": "New Year's Day",
+   "start": "2027-01-01",
+   "end": "2027-01-01"
+  },
+  {
+   "name": "Martin Luther King, Jr. Birthday Commemoration",
+   "start": "2027-01-18",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Semester break",
+   "start": "2027-01-20",
+   "end": "2027-01-20"
+  },
+  {
+   "name": "Presidents Day",
+   "start": "2027-02-15",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Eid al-Fitr",
+   "start": "2027-03-09",
+   "end": "2027-03-09"
+  },
+  {
+   "name": "Easter/Spring Break",
+   "start": "2027-03-26",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Memorial Day",
+   "start": "2027-05-31",
+   "end": "2027-05-31"
+  }
+ ],
+ "training_days": [
+  {
+   "date": "2026-10-26",
+   "note": "Teacher workday – schools closed for all students"
+  },
+  {
+   "date": "2027-01-19",
+   "note": "Teacher workday – schools closed for all students"
+  },
+  {
+   "date": "2027-04-05",
+   "note": "Teacher workday – schools closed for all students"
+  }
+ ],
+ "notes": "Schools open August 24 for grades 1-5, 6 and 9 only and August 25 for grades 1-12; ECSE, Pre-K and Kindergarten have staggered openings August 24-31. November 2 is a non-student day for elementary and middle schools only; three make-up days are built into the end of the year and unused ones are deducted from the June closing date."
+}
