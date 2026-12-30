@@ -4,12 +4,38 @@
  "kind": "province",
  "parent": "",
  "year": "2026-27",
- "source_url": "https://www.ece.gov.nt.ca/en/services/jk-12-school-curriculum/school-calendars",
- "source_title": "GNWT Education, Culture and Employment – School Calendars",
+ "source_url": "https://www.yk1.nt.ca/school-calendars",
+ "source_title": "Yellowknife Education District No. 1 – 2026-2027 School Calendar, Junior Kindergarten to Grade 8 (Important Dates at a Glance)",
  "checked": "2026-12-30",
- "status": "missing",
- "terms": [],
- "holidays": [],
- "training_days": [],
- "notes": "There is no single territorial calendar: each education body develops its JK-12 school calendar, which ECE and the NWTTA review before it goes to the Minister for approval, and the approved calendars are posted by the education bodies. The ECE page was unavailable (server error) on the check date."
+ "status": "verified",
+ "terms": [
+  {"name": "School year", "start": "2026-08-27", "end": "2027-06-23"}
+ ],
+ "holidays": [
+  {"name": "Labour Day", "start": "2026-09-07", "end": "2026-09-07"},
+  {"name": "National Day for Truth and Reconciliation", "start": "2026-09-30", "end": "2026-09-30"},
+  {"name": "Thanksgiving", "start": "2026-10-12", "end": "2026-10-12"},
+  {"name": "Remembrance Day", "start": "2026-11-11", "end": "2026-11-11"},
+  {"name": "Winter break", "start": "2026-12-21", "end": "2027-01-01"},
+  {"name": "Spring break", "start": "2027-03-15", "end": "2027-03-26"},
+  {"name": "Good Friday", "start": "2027-03-26", "end": "2027-03-26"},
+  {"name": "Easter Monday", "start": "2027-03-29", "end": "2027-03-29"},
+  {"name": "Victoria Day", "start": "2027-05-24", "end": "2027-05-24"},
+  {"name": "National Indigenous Peoples Day", "start": "2027-06-21", "end": "2027-06-21"}
+ ],
+ "training_days": [
+  {"date": "2026-10-09", "note": "PD day (STIP)"},
+  {"date": "2026-10-23", "note": "PD day"},
+  {"date": "2026-11-02", "note": "PD day (STIP)"},
+  {"date": "2026-11-27", "note": "PD day (time in lieu of parent/student/teacher conferences)"},
+  {"date": "2027-01-15", "note": "PD day"},
+  {"date": "2027-02-05", "note": "PD day (STIP)"},
+  {"date": "2027-02-15", "note": "PD day (STIP)"},
+  {"date": "2027-03-12", "note": "PD day (time in lieu of parent/student/teacher conferences)"},
+  {"date": "2027-03-30", "note": "PD day (STIP)"},
+  {"date": "2027-04-23", "note": "PD day (STIP)"},
+  {"date": "2027-05-14", "note": "PD day (cultural orientation)"},
+  {"date": "2027-06-07", "note": "PD day (STIP)"}
+ ],
+ "notes": "The NWT has no territory-wide calendar: each education body sets its own JK-12 calendar, reviewed by ECE and the NWTTA and approved by the Minister (gnwt.ca/education-training-and-employment/school-jk-grade-12/school-calendars), so this file records Yellowknife Education District No. 1's JK-Grade 8 calendar. Grades 9-12 (Ecole Sir John Franklin High School) finish on 22 Jun 2027; staff PD days also fall on 24-26 Aug 2026 and 24 Jun 2027, outside the student year."
 }

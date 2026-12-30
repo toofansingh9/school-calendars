@@ -5,11 +5,24 @@
  "parent": "",
  "year": "2026-27",
  "source_url": "https://www.gnb.ca/en/topic/education-training/k-12/school/calendar.html",
- "source_title": "Government of New Brunswick – School calendar (Education and Early Childhood Development)",
+ "source_title": "Government of New Brunswick – School calendar 2026-2027 (Education and Early Childhood Development)",
  "checked": "2026-12-30",
- "status": "missing",
- "terms": [],
- "holidays": [],
+ "status": "verified",
+ "terms": [
+  {"name": "School year", "start": "2026-09-08", "end": "2027-06-25"}
+ ],
+ "holidays": [
+  {"name": "Labour Day", "start": "2026-09-07", "end": "2026-09-07"},
+  {"name": "National Day for Truth and Reconciliation", "start": "2026-09-30", "end": "2026-09-30"},
+  {"name": "Thanksgiving Day", "start": "2026-10-12", "end": "2026-10-12"},
+  {"name": "Remembrance Day", "start": "2026-11-11", "end": "2026-11-11"},
+  {"name": "Winter break", "start": "2026-12-21", "end": "2027-01-01"},
+  {"name": "Family Day", "start": "2027-02-15", "end": "2027-02-15"},
+  {"name": "March Break", "start": "2027-03-01", "end": "2027-03-05"},
+  {"name": "Good Friday", "start": "2027-03-26", "end": "2027-03-26"},
+  {"name": "Easter Monday", "start": "2027-03-29", "end": "2027-03-29"},
+  {"name": "Victoria Day", "start": "2027-05-24", "end": "2027-05-24"}
+ ],
  "training_days": [],
- "notes": "New Brunswick publishes one provincial school calendar per year on this page, with district variations shown by the school districts; the page was behind a bot-verification wall on the check date so no 2026-27 dates could be read."
+ "notes": "Provincial calendar for all K-12 schools; the winter break is derived from the last day of classes (18 Dec 2026) and first day back (4 Jan 2027), and the second semester for grades 9-12 starts 3 Feb 2027. The page lists no professional-development or administration days for 2026-27 and says the calendar may be subject to change; see the Anglophone and Francophone school district sites for local variations."
 }
